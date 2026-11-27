@@ -38,3 +38,13 @@ Repository: ScrollPrize/villa cloned to `~/Projects/villa`.
 **Assessment:** on a Mac, the tutorial's `uv sync --extra models` needs three things the tutorial does not mention: the Homebrew packages, Homebrew's compiler, and LLVM's archive tools. All three are already known to the project's VC3D Mac build but are not applied to the Python build.
 
 **Next:** `scripts/mac-uv-sync.sh` in this repository applies those settings and runs the setup.
+
+## 2026-11-27 — fourth attempt: setup completes (drafted by Claude)
+
+**Step:** `bash scripts/mac-uv-sync.sh` (Homebrew compiler, LLVM `ar`/`ranlib`, Homebrew sqlite and openssl on the search path).
+
+**Result:** success. `volume-cartographer` built in 2 min 45 s; 113 packages installed, including `torch 2.12.1`, `vc-reader`, `vc-object-store`, `volume-cartographer 3.0.3` and `vesuvius 0.2.4`.
+
+**Summary so far:** on macOS 27 / Apple Silicon, the tutorial's one-line setup needed (1) about 30 Homebrew packages, (2) Homebrew's LLVM compiler instead of Apple's, and (3) LLVM's archive tools. Time from first attempt to working environment: about one hour.
+
+**Next:** confirm PyTorch can use the Mac's GPU (MPS), then download a pretrained model and a scroll segment.
