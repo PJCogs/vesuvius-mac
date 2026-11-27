@@ -1,0 +1,33 @@
+Command (run in ~/Projects/villa/vesuvius, 2026-11-27, villa commit a7d4f8849):
+  PATH="/opt/homebrew/opt/llvm/bin:$PATH" CC=/opt/homebrew/opt/llvm/bin/clang CXX=/opt/homebrew/opt/llvm/bin/clang++ SDKROOT="$(xcrun --show-sdk-path)" uv sync --extra models
+
+Condensed from about 1,200 lines of output.
+
+      Built vc-object-store
+      Built vc-reader
+error: Failed to build `volume-cartographer`
+         -- The C compiler identification is Clang 23.1.6
+         -- The CXX compiler identification is Clang 23.1.6
+         -- Configuring done (40.0s)
+         *** Building project with Ninja...
+         [44/355] Linking CXX static library reader/libvc_reader_sftp.a
+         ranlib: warning: could not get target triple from bitcode file 'reader/libvc_reader_sftp.a(sftp.cpp.o)'
+         ... (the same ranlib warning for every object in every static library) ...
+         [195/355] Linking CXX shared library reader/libvc_reader_native.dylib
+         FAILED: [code=1] reader/libvc_reader_native.dylib
+         : && /opt/homebrew/opt/llvm/bin/clang++ -O3 -DNDEBUG -arch arm64 -isysroot .../MacOSX.sdk -dynamiclib -Wl,-headerpad_max_install_names -flto=thin -o reader/libvc_reader_native.dylib ... reader/libvc_reader_thinning.a ... _deps/vc_delta3d-build/libvc_delta3d.a ... reader/third_party/volcomp/libvc_reader_volcomp.a reader/libvc_reader_sftp.a reader/libvc_reader_catalog.a ...
+         Undefined symbols for architecture arm64:
+           "vcr::s3::parseListPage(...)", referenced from: ...
+           "vcr::sftp::Fetcher::read(...)", referenced from: ...
+           "vcr::catalog::loadCatalog(...)", referenced from: ...
+           "_vc_compress", "_vc_decompress", "_volcomp_lib_decode", "_volcomp_lib_encode", ...
+           (every missing symbol is defined in one of the static libraries named on the link line)
+         ld: symbol(s) not found for architecture arm64
+         clang++: error: linker command failed with exit code 1 (use -v to see invocation)
+         ninja: build stopped: subcommand failed.
+
+         CMake Warning at vc_object_store/CMakeLists.txt:40 (message):
+           vc_object_store links the system SQLite (.../MacOSX.sdk/usr/lib/libsqlite3.tbd),
+           which cannot open sealed or copied stores read-only.  Install Homebrew's ...
+
+         *** CMake build failed

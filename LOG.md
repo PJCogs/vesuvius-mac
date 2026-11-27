@@ -26,3 +26,15 @@ Repository: ScrollPrize/villa cloned to `~/Projects/villa`.
 **Assessment:** a real obstacle for anyone following the tutorial on a Mac. Already reported upstream (#2728), so not ours to claim. Possible contributions: confirm the report with our details, and document the working command.
 
 **Next:** rerun with Homebrew's LLVM compiler selected for that one command.
+
+## 2026-11-27 — third attempt, Homebrew compiler selected (drafted by Claude)
+
+**Step:** the same setup command with `CC`/`CXX` pointing at Homebrew's LLVM clang 23.1.6.
+
+**Result:** the OpenMP error is gone and 194 of 355 build steps complete. The build then fails linking `libvc_reader_native.dylib` with dozens of "Undefined symbols". Condensed text in `errors/003-volume-cartographer-link.txt`. (No screenshot was taken of error 002; it can be reproduced at any time by running the plain tutorial command.)
+
+**Cause:** the compiler builds with `-flto=thin`, which writes LLVM 23 bitcode into the object files. The static libraries were then indexed by Apple's `ranlib`, which cannot read that bitcode (the repeated warning "could not get target triple from bitcode file"). The libraries end up with no usable symbol table, so the linker cannot find anything defined in them. The project's own Mac preset (`volume-cartographer/CMakePresets.json`, `macos-homebrew-llvm`) sets `CMAKE_AR` and `CMAKE_RANLIB` to LLVM's tools for this reason; `uv sync` does not use that preset.
+
+**Assessment:** on a Mac, the tutorial's `uv sync --extra models` needs three things the tutorial does not mention: the Homebrew packages, Homebrew's compiler, and LLVM's archive tools. All three are already known to the project's VC3D Mac build but are not applied to the Python build.
+
+**Next:** `scripts/mac-uv-sync.sh` in this repository applies those settings and runs the setup.
