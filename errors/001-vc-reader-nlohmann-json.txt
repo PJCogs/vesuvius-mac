@@ -1,0 +1,36 @@
+Command (run in ~/Projects/villa/vesuvius, 2026-11-27):
+  uv sync --extra models
+
+Using CPython 3.14.10 interpreter at: /opt/homebrew/opt/python@3.14/bin/python3.14
+Creating virtual environment at: .venv
+Resolved 257 packages in 21ms
+      Built vesuvius @ file:///Users/philipcognettajr/Projects/villa/vesuvius
+      Built villa-gpu-manager @ file:///Users/philipcognettajr/Projects/villa/gpu_manager
+      Built acvl-utils==0.2.6
+error: Failed to build `vc-reader @ file:///Users/philipcognettajr/Projects/villa/vc_reader`
+  cause: The build backend returned an error
+  cause: Call to `scikit_build_core.build.build_editable` failed (exit status: 1)
+
+         [stdout]
+         *** scikit-build-core 1.1.2 using CMake 4.4.5 (editable)
+         *** Configuring CMake...
+         loading initial cache file build/cp314-cp314-macosx_27_0_arm64/CMakeInit.txt
+         -- The C compiler identification is AppleClang 21.0.0.21000401
+         -- The CXX compiler identification is AppleClang 21.0.0.21000401
+         -- Looking for a CUDA compiler
+         -- Looking for a CUDA compiler - NOTFOUND
+         -- Configuring incomplete, errors occurred!
+
+         [stderr]
+         CMake Error at CMakeLists.txt:45 (find_package):
+           Could not find a package configuration file provided by "nlohmann_json"
+           with any of the following names:
+
+             nlohmann_json.cps
+             nlohmann_jsonConfig.cmake
+             nlohmann_json-config.cmake
+
+         *** CMake configuration failed
+
+hint: `vc-reader` was included because `vesuvius[models]` depends on `vc-reader`
+(Compiler-detection lines between the two identification lines and the CUDA lines are omitted.)
