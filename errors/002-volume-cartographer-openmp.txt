@@ -1,0 +1,27 @@
+Command (run in ~/Projects/villa/vesuvius, 2026-11-27, villa commit a7d4f8849, after installing the Homebrew packages):
+  uv sync --extra models
+
+Resolved 257 packages in 19ms
+error: Failed to build `volume-cartographer @ file:///Users/philipcognettajr/Projects/villa/volume-cartographer`
+  cause: The build backend returned an error
+  cause: Call to `scikit_build_core.build.build_editable` failed (exit status: 1)
+
+         [stdout]
+         *** scikit-build-core 1.1.2 using CMake 4.5.1 (editable)
+         *** Configuring CMake...
+         -- The C compiler identification is AppleClang 21.0.0.21000401
+         -- The CXX compiler identification is AppleClang 21.0.0.21000401
+         ... (SuiteSparse, Ceres, OpenCV 5.1.0, nlohmann_json 3.12.0, PkgConfig, Python 3.14.10 all found) ...
+         -- Configuring incomplete, errors occurred!
+
+         [stderr]
+         CMake Error at /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:290 (message):
+           Could NOT find OpenMP_C (missing: OpenMP_C_FLAGS OpenMP_C_LIB_NAMES)
+         Call Stack (most recent call first):
+           /opt/homebrew/share/cmake/Modules/FindPackageHandleStandardArgs.cmake:654 (_FPHSA_FAILURE_MESSAGE)
+           /opt/homebrew/share/cmake/Modules/FindOpenMP.cmake:737 (find_package_handle_standard_args)
+           CMakeLists.txt:596 (find_package)
+
+         *** CMake configuration failed
+
+hint: `volume-cartographer` was included because `vesuvius[models]` depends on `volume-cartographer`

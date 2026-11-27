@@ -14,3 +14,15 @@ Repository: ScrollPrize/villa cloned to `~/Projects/villa`.
 **Assessment:** not a defect in the code. It is a gap in the tutorial for Mac users. Worth recording for the walkthrough; not a pull request on its own.
 
 **Next:** install the Homebrew packages, rerun, and screenshot the result.
+
+## 2026-11-27 — second attempt, after installing Homebrew packages (drafted by Claude)
+
+**Step:** `brew install` of the package list in `volume-cartographer/scripts/build_macos.sh` (30 packages, all installed), then `uv sync --extra models` again.
+
+**Result:** `vc-reader` now builds. `volume-cartographer` fails at configure: `Could NOT find OpenMP_C`. Full text in `errors/002-volume-cartographer-openmp.txt`. This matches the title of upstream issue #2728.
+
+**Cause (read from `volume-cartographer/CMakeLists.txt`, lines 584–597):** the build uses a built-in no-op OpenMP substitute when the compiler identifies as `Clang`, and otherwise requires a real OpenMP installation. Apple's compiler identifies as `AppleClang`, not `Clang`, so it takes the second path, and Apple's compiler ships no OpenMP. `uv sync` uses Apple's compiler by default. The project's own Mac build script avoids this by using Homebrew's LLVM compiler, which identifies as `Clang`.
+
+**Assessment:** a real obstacle for anyone following the tutorial on a Mac. Already reported upstream (#2728), so not ours to claim. Possible contributions: confirm the report with our details, and document the working command.
+
+**Next:** rerun with Homebrew's LLVM compiler selected for that one command.
