@@ -1,0 +1,110 @@
+=================== PHerc0800/segments/20251028213516-auto_grown_20251028213516907/
+                           PRE ink-detection/
+                           PRE mesh/
+                           PRE surface-volumes/
+--- ink-detection/
+                           PRE downsampled/
+2026-11-18 08:30:35    1637186 PHerc0800-20251028213516-8.64um-1.2m-116keV-volume-20250521135224-20260814010243-ink9um-hybrid3d2d-s43-20k-tile128-stride64.tif
+2026-11-18 08:31:50    1169084 PHerc0800-20251028213516-8.64um-1.2m-116keV-volume-20250521135224-20261019111505-reader-v3-tile384-stride192.tif
+2026-11-18 08:31:48    1309298 PHerc0800-20251028213516-8.64um-1.2m-116keV-volume-20250521135224-20261117205746-argus-v3-tile384-stride192.tif
+--- mesh/
+                           PRE 20251028213516-on-20250521135224-8.64um.tifxyz/
+                           PRE intermediate/
+--- surface-volumes/
+                           PRE 8.64um-1.2m-116keV-volume-20250521135224.zarr/
+=================== PHerc0800/segments/20251028220042-auto_grown_20251028220042762/
+                           PRE ink-detection/
+                           PRE mesh/
+                           PRE surface-volumes/
+--- ink-detection/
+                           PRE downsampled/
+2026-11-18 08:30:47    1501170 PHerc0800-20251028220042-8.64um-1.2m-116keV-volume-20250521135224-20260814010243-ink9um-hybrid3d2d-s43-20k-tile128-stride64.tif
+2026-11-18 08:30:52    1308083 PHerc0800-20251028220042-8.64um-1.2m-116keV-volume-20250521135224-20261019111505-reader-v3-tile384-stride192.tif
+2026-11-18 08:30:47    1522329 PHerc0800-20251028220042-8.64um-1.2m-116keV-volume-20250521135224-20261117205746-argus-v3-tile384-stride192.tif
+--- mesh/
+                           PRE 20251028220042-on-20250521135224-8.64um.tifxyz/
+                           PRE intermediate/
+--- surface-volumes/
+                           PRE 8.64um-1.2m-116keV-volume-20250521135224.zarr/
+=================== PHerc0800/segments/20251028220955-auto_grown_20251028220955262/
+                           PRE ink-detection/
+                           PRE mesh/
+                           PRE surface-volumes/
+--- ink-detection/
+                           PRE downsampled/
+2026-11-18 08:30:52    1566660 PHerc0800-20251028220955-8.64um-1.2m-116keV-volume-20250521135224-20260814010243-ink9um-hybrid3d2d-s43-20k-tile128-stride64.tif
+2026-11-18 08:30:52    1129275 PHerc0800-20251028220955-8.64um-1.2m-116keV-volume-20250521135224-20261019111505-reader-v3-tile384-stride192.tif
+2026-11-18 08:30:47    1291021 PHerc0800-20251028220955-8.64um-1.2m-116keV-volume-20250521135224-20261117205746-argus-v3-tile384-stride192.tif
+--- mesh/
+                           PRE 20251028220955-on-20250521135224-8.64um.tifxyz/
+                           PRE intermediate/
+--- surface-volumes/
+                           PRE 8.64um-1.2m-116keV-volume-20250521135224.zarr/
+=================== PHerc0800/segments/20251028222030-auto_grown_20251028222030940/
+                           PRE ink-detection/
+                           PRE mesh/
+                           PRE surface-volumes/
+--- ink-detection/
+                           PRE downsampled/
+2026-11-18 08:30:34    2173089 PHerc0800-20251028222030-8.64um-1.2m-116keV-volume-20250521135224-20260814010243-ink9um-hybrid3d2d-s43-20k-tile128-stride64.tif
+2026-11-18 08:30:40    1419492 PHerc0800-20251028222030-8.64um-1.2m-116keV-volume-20250521135224-20261019111505-reader-v3-tile384-stride192.tif
+2026-11-18 08:31:55    1506187 PHerc0800-20251028222030-8.64um-1.2m-116keV-volume-20250521135224-20261117205746-argus-v3-tile384-stride192.tif
+--- mesh/
+                           PRE 20251028222030-on-20250521135224-8.64um.tifxyz/
+                           PRE intermediate/
+--- surface-volumes/
+                           PRE 8.64um-1.2m-116keV-volume-20250521135224.zarr/
+=================== PHerc0800/segments/20251028225813-auto_grown_20251028225813045/
+                           PRE ink-detection/
+                           PRE mesh/
+                           PRE surface-volumes/
+--- ink-detection/
+                           PRE downsampled/
+2026-11-18 08:30:52    1708841 PHerc0800-20251028225813-8.64um-1.2m-116keV-volume-20250521135224-20260814010243-ink9um-hybrid3d2d-s43-20k-tile128-stride64.tif
+2026-11-18 08:30:51    1040891 PHerc0800-20251028225813-8.64um-1.2m-116keV-volume-20250521135224-20261019111505-reader-v3-tile384-stride192.tif
+2026-11-18 08:31:50    1052669 PHerc0800-20251028225813-8.64um-1.2m-116keV-volume-20250521135224-20261117205746-argus-v3-tile384-stride192.tif
+--- mesh/
+                           PRE 20251028225813-on-20250521135224-8.64um.tifxyz/
+                           PRE intermediate/
+--- surface-volumes/
+                           PRE 8.64um-1.2m-116keV-volume-20250521135224.zarr/
+=================== PHerc0800/segments/20251029010146-auto_grown_20251029010146642/
+                           PRE ink-detection/
+                           PRE mesh/
+                           PRE surface-volumes/
+--- ink-detection/
+                           PRE downsampled/
+2026-11-18 08:31:46     377046 PHerc0800-20251029010146-8.64um-1.2m-116keV-volume-20250521135224-20260814010243-ink9um-hybrid3d2d-s43-20k-tile128-stride64.tif
+2026-11-18 08:31:47     226024 PHerc0800-20251029010146-8.64um-1.2m-116keV-volume-20250521135224-20261019111505-reader-v3-tile384-stride192.tif
+2026-11-18 08:31:50     251197 PHerc0800-20251029010146-8.64um-1.2m-116keV-volume-20250521135224-20261117205746-argus-v3-tile384-stride192.tif
+--- mesh/
+                           PRE 20251029010146-on-20250521135224-8.64um.tifxyz/
+                           PRE intermediate/
+--- surface-volumes/
+                           PRE 8.64um-1.2m-116keV-volume-20250521135224.zarr/
+=================== PHerc1203/segments/raw/ (first 40)
+                           PRE auto_grown_20250923163217042/
+                           PRE auto_grown_20250923163219195/
+                           PRE auto_grown_20250923163223390/
+                           PRE auto_grown_20250923163227956/
+                           PRE auto_grown_20250923163230146/
+                           PRE auto_grown_20250923163231537/
+                           PRE auto_grown_20250923163331524/
+                           PRE auto_grown_20250923164241632/
+                           PRE auto_grown_20250923164608661/
+                           PRE auto_grown_20250923164615417/
+                           PRE auto_grown_20250923164713356/
+                           PRE auto_grown_20250925165041633/
+                           PRE auto_grown_20250925223153537/
+                           PRE auto_grown_20250929222256117/
+                           PRE auto_grown_20250930000321811/
+                           PRE auto_grown_20250930104534929/
+                           PRE auto_grown_20251005221856743/
+                           PRE auto_grown_20251005230118636/
+                           PRE auto_grown_20251005230830030/
+                           PRE auto_grown_20251005230830031/
+                           PRE auto_grown_20251005231446963/
+                           PRE auto_grown_20251005231446965/
+=================== PHerc0800/representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/

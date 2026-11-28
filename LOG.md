@@ -94,3 +94,22 @@ Repository: ScrollPrize/villa cloned to `~/Projects/villa`.
 - The author offers to open a pull request for the documentation change.
 
 **Assessment:** our three setup findings were already reported, two days before we started, by someone who has offered to fix them. They are not ours to claim. What we add: independent confirmation on different hardware and OS (M5, macOS 27, CMake 4.5.1, via `uv sync --extra models`, 2 min 45 s build), the Homebrew package prerequisite, and the first recorded ink-detection timings on Apple Silicon.
+
+## 2026-11-27 — First Letters: what is published for the eligible scrolls (drafted by Claude)
+
+Listings saved in `notes/eligible-scrolls-s3.txt` and `notes/pherc0800-segments-s3.txt`.
+
+- 17 scrolls are eligible (list from the site source at villa commit a7d4f8849). All have a scan, photos and machine predictions on the open-data server.
+- Only PHerc. 0800 has finished segments: six "auto_grown" segments from October 2025, each with a mesh (`.tifxyz`), a rendered surface volume at 8.64 um, and an `ink-detection/` folder.
+- PHerc. 1203 has at least 22 raw auto-grown segment folders under `segments/raw/` (contents not yet examined) and is the only eligible scroll with a second, 2.4 um scan.
+- **The organizers have already run three ink models on all six PHerc. 0800 segments** and published the outputs on 2026-11-18: `ink9um-hybrid3d2d-s43-20k`, `reader-v3`, and `argus-v3`. So running the public 9 um model on these segments ourselves would repeat their work.
+
+## 2026-11-27 — PHerc. 0800: organizers' predictions and a checkpoint sweep (drafted by Claude)
+
+**Organizers' predictions** (18 TIFFs, copied to `vesuvius-data/pherc0800/team-ink`; side-by-side sheets in `vesuvius-data/pherc0800/sheets`). Each segment is a diamond-shaped patch about 2 cm across (roughly 2000 to 2600 px at 8.64 um; the sixth is 980 px). Claude viewed two of the six sheets: the public 9 um model gives scattered dots; `reader-v3` and `argus-v3` give broad smears, in one segment forming three or four horizontal bands. No letter shapes.
+
+**Sweep** (`scripts/run-0800-sweep.sh`): six public `ink_9um` checkpoints (seeds 42 and 43 at steps 20k, 50k, 75k), both depth directions, all six segments. 36 runs, 50 to 68 s each on MPS, no failures; about 37 minutes in total. Surface volumes are 30 to 162 MB each. Outputs in `vesuvius-data/pherc0800/sweep`, sheets in `vesuvius-data/pherc0800/sweep-sheets` (rescaled for display with (p - 0.25) / 0.5).
+
+**Result (Claude viewed two of six sheets): negative.** Speckle only. The bright spots move between checkpoints and between directions, which is what noise does; real ink should stay put. One exception: in segment 20251028222030 a bright cluster in the bottom corner appears with all six checkpoints in the forward direction, and matches the bright corner in the organizers' `reader-v3`/`argus-v3` outputs. It is at the edge of the patch and has no letter shape; it may be damage or dense material.
+
+**Conclusion:** the public 9 um model does not reveal writing on the published PHerc. 0800 segments under any checkpoint or direction tried. Progress on this scroll needs new segments or a different model.

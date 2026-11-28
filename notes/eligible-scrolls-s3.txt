@@ -1,0 +1,256 @@
+=================== PHerc0125
+--- top level
+                           PRE photos/
+                           PRE projections/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250821151825-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151825-9.362um-1.2m-113keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+                           PRE umbilicus/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0175A
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250521115057-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521115057-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0175B
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250521125822-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521125822-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0191
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250821151635-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151635-9.362um-1.2m-113keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0257
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250821151750-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151750-9.362um-1.2m-113keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0268
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20251110183117-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20251110183117-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0358
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250821151737-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151737-9.362um-1.2m-113keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+                           PRE umbilicus/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0483A
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250521140913-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521140913-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0483B
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20251124083638-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20251124083638-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0490A
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250521151210-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521151210-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0490B
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250521151215-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521151215-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0800
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE segments/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250521135224-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521135224-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+                           PRE 20251028213516-auto_grown_20251028213516907/
+                           PRE 20251028220042-auto_grown_20251028220042762/
+                           PRE 20251028220955-auto_grown_20251028220955262/
+                           PRE 20251028222030-auto_grown_20251028222030940/
+                           PRE 20251028225813-auto_grown_20251028225813045/
+                           PRE 20251029010146-auto_grown_20251029010146642/
+--- representations/ (first 40)
+                           PRE predictions/
+                           PRE umbilicus/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       6
+=================== PHerc0813
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250821151723-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151723-9.362um-1.2m-113keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+                           PRE umbilicus/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc0826
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250821151701-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151701-9.362um-1.2m-113keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+                           PRE umbilicus/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc1203
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE segments/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250820131727-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250820131727-9.362um-1.2m-113keV-masked.zarr/
+                           PRE 20260319130212-2.403um-0.2m-77keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20260319130212-2.403um-0.2m-77keV-masked.zarr/
+--- segments/ (first 40)
+                           PRE raw/
+--- representations/ (first 40)
+                           PRE predictions/
+                           PRE umbilicus/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       1
+=================== PHerc1218
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250521120456-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521120456-8.640um-1.2m-116keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
+=================== PHerc1545
+--- top level
+                           PRE photos/
+                           PRE representations/
+                           PRE volumes/
+--- volumes/ (first 40)
+                           PRE 20250821151648-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151648-9.362um-1.2m-113keV-masked.zarr/
+--- segments/ (first 40)
+--- representations/ (first 40)
+                           PRE predictions/
+--- predictions/ (first 40)
+--- number of entries in segments/
+       0
