@@ -76,3 +76,21 @@ Repository: ScrollPrize/villa cloned to `~/Projects/villa`.
 **Note:** Claude's estimate before the run was 10 to 30 minutes. The actual time was under 2 minutes. The tutorial's "about an hour on one GPU" refers to a much larger segment and a different model.
 
 **Next:** time the same run on CPU only for comparison; then write the walkthrough.
+
+## 2026-11-27 — CPU comparison and upstream issue #2728 (drafted by Claude)
+
+**CPU run:** same whole-segment command with `--device cpu`: 6,458 patches in **7 min 4 s** wall time (903 s of CPU time across cores). The Mac's GPU (MPS) took 1 min 38 s, so about 4.3 times faster.
+
+| Device | Wall time, whole w035 segment (5820 x 5240, 6,458 patches) |
+|---|---|
+| MPS (M5 GPU) | 1 min 38 s |
+| CPU only | 7 min 4 s |
+
+**Issue #2728** (read by Philip in the browser; opened 2026-11-25 by contributor campbelltron1, status Backlog, no pull request linked):
+- Reports the same OpenMP configure error with Apple's clang and gives the same cause (`CMakeLists.txt:584` tests for compiler ID `Clang`; Apple's reports `AppleClang`).
+- Reports that setting only `CC`/`CXX` then fails at `ranlib`, and gives a working command using LLVM's `ar`/`ranlib`/`nm`/`install_name_tool` through `CMAKE_ARGS`. Our `scripts/mac-uv-sync.sh` is equivalent (ours lacks `CMAKE_INSTALL_NAME_TOOL`, and adds the sqlite and openssl search paths).
+- Tested on M4 Pro, macOS 15, CMake 4.4.5, clang 23.1.6; built in 16 min with 2 jobs.
+- Reports a further problem we have not tested: importing `vc.volume` and `torch` in the same process aborts with `OMP: Error #15` because two copies of the OpenMP runtime get loaded. Workaround given: `DYLD_LIBRARY_PATH=/opt/homebrew/opt/libomp/lib`.
+- The author offers to open a pull request for the documentation change.
+
+**Assessment:** our three setup findings were already reported, two days before we started, by someone who has offered to fix them. They are not ours to claim. What we add: independent confirmation on different hardware and OS (M5, macOS 27, CMake 4.5.1, via `uv sync --extra models`, 2 min 45 s build), the Homebrew package prerequisite, and the first recorded ink-detection timings on Apple Silicon.
