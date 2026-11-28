@@ -1,0 +1,34 @@
+VC3D stable release crashes at launch on macOS 27 (2026-11-27)
+
+File: VC3D-f7756c7-2026-11-03-macos-arm64.dmg (109 MB), release tag "stable"
+sha256 verified: 712be33b6d922f73f95b9fd21fb4a66981f30abf1534fc0880e29106304b2b86
+Machine: MacBook Pro M5, macOS 27 (Darwin 27.2.0)
+Installed by dragging VC3D.app to /Applications; launched with right-click > Open.
+
+Symptom: "VC3D quit unexpectedly" within a second or two, every time.
+From Terminal:
+  /Applications/VC3D.app/Contents/MacOS/VC3D
+  zsh: trace trap
+
+Crash report: ~/Library/Logs/DiagnosticReports/VC3D-2026-11-27-214305.ips
+  exception: EXC_BREAKPOINT / SIGTRAP, "(Breakpoint) pointer authentication trap DA"
+  faulting thread 0 (main thread), frames from the top:
+    __CF_IS_OBJC
+    CFGetTypeID
+    CGColorSpaceGetType
+    valid_image_colorspace
+    verify_image_parameters
+    CGImageCreate
+    QImage::toCGImage() const
+    (Qt, unnamed frame)
+    (Qt platform plugin, unnamed frame)
+    QGuiApplication::setWindowIcon(QIcon const&)
+    main
+    start
+  CFBundleVersion f7756c7-2026-11-03, CFBundleIdentifier org.scrollprize.VC3D
+
+Reading: the crash happens while the app sets its window icon
+(volume-cartographer/apps/VC3D/VCAppMain.cpp:324), inside the bundled Qt, when
+Qt hands an image to macOS's CoreGraphics. The release workflow builds on a
+macOS 15 runner with Homebrew libraries built for macOS 15
+(.github/workflows/vc3d-macos.yml).

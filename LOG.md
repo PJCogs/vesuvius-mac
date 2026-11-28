@@ -113,3 +113,13 @@ Listings saved in `notes/eligible-scrolls-s3.txt` and `notes/pherc0800-segments-
 **Result (Claude viewed two of six sheets): negative.** Speckle only. The bright spots move between checkpoints and between directions, which is what noise does; real ink should stay put. One exception: in segment 20251028222030 a bright cluster in the bottom corner appears with all six checkpoints in the forward direction, and matches the bright corner in the organizers' `reader-v3`/`argus-v3` outputs. It is at the edge of the patch and has no letter shape; it may be damage or dense material.
 
 **Conclusion:** the public 9 um model does not reveal writing on the published PHerc. 0800 segments under any checkpoint or direction tried. Progress on this scroll needs new segments or a different model.
+
+## 2026-11-27 — VC3D: release build crashes on macOS 27, source build works (drafted by Claude)
+
+**Release build.** `VC3D-f7756c7-2026-11-03-macos-arm64.dmg` from the `stable` release (checksum verified) crashes at launch every time: "VC3D quit unexpectedly" / `zsh: trace trap`. The crash report shows a pointer-authentication trap on the main thread in `main -> QGuiApplication::setWindowIcon -> QImage::toCGImage -> CGImageCreate` (setting the window icon, `apps/VC3D/VCAppMain.cpp:324`). Details in `errors/004-vc3d-launch-crash.txt`, screenshot `screenshots/007-vc3d-quit-unexpectedly.png`. The release workflow builds on a macOS 15 runner. Claude searched the issue tracker for seven phrases (setWindowIcon, toCGImage, "macOS 27", "quit unexpectedly", and similar) and found no matching report; the search was not exhaustive.
+
+**Source build.** `scripts/build_macos.sh --jobs 8` at villa commit a7d4f884 (116 commits after the release), with the Homebrew packages installed earlier: built without errors in 325 s, 3.9 GB in `volume-cartographer/build-macos`. Log in `notes/vc3d-build.log`.
+
+**Result.** `build-macos/bin/VC3D` launches and stays open on macOS 27; the Open Data Catalog loads and lists 45 samples. Screenshot `screenshots/008-vc3d-source-build-runs.png`. On start it prints "memory cache budget is 10 gigabytes" and creates a download cache at `~/.VC3D/remote_cache`.
+
+**Not yet known:** whether the fix is the newer source, the newer Homebrew Qt, or building on macOS 27 itself.
