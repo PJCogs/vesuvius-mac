@@ -64,3 +64,15 @@ Repository: ScrollPrize/villa cloned to `~/Projects/villa`.
 **Assessment:** inference with the pretrained 9 um model works on Apple Silicon as written once the environment is built. No defect found at this step.
 
 **Next:** run the whole segment on MPS and time it; compare against the tutorial's published result for w035.
+
+## 2026-11-27 — whole segment on the Mac's GPU (drafted by Claude)
+
+**Step:** the same inference command without `--roi` (whole of w035, `--device mps --batch-size 4`).
+
+**Result:** success. 6,458 patches, output 5820 x 5240, **1 min 38 s wall time in total** (model load at 19:46:20, finished about 19:47:58). Screenshot `screenshots/006-full-segment-mps.png`.
+
+**What the image shows:** a few bold, clean letters and, across the rest of the sheet, rows of fainter blobs that follow the lines of writing. w035 is one of the segments this model was trained on, so the bold letters are most likely the strokes it was given as labels. This run shows the pipeline works on a Mac; it is not a new reading.
+
+**Note:** Claude's estimate before the run was 10 to 30 minutes. The actual time was under 2 minutes. The tutorial's "about an hour on one GPU" refers to a much larger segment and a different model.
+
+**Next:** time the same run on CPU only for comparison; then write the walkthrough.
