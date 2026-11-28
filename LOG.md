@@ -48,3 +48,19 @@ Repository: ScrollPrize/villa cloned to `~/Projects/villa`.
 **Summary so far:** on macOS 27 / Apple Silicon, the tutorial's one-line setup needed (1) about 30 Homebrew packages, (2) Homebrew's LLVM compiler instead of Apple's, and (3) LLVM's archive tools. Time from first attempt to working environment: about one hour.
 
 **Next:** confirm PyTorch can use the Mac's GPU (MPS), then download a pretrained model and a scroll segment.
+
+## 2026-11-27 — first ink prediction on the Mac (drafted by Claude)
+
+**Checks:** `torch 2.12.1`, `cuda: False`, `mps: True`; `import vesuvius, vc_reader` works; 2.6 TB free.
+
+**Data** (kept outside git in `~/Projects/vesuvius-data`):
+- Pretrained model `scrollprize/ink_9um`, `hybrid_3d2d-seed42/step-075000.pth` (138 MB, Hugging Face).
+- Segment w035 of PHerc. 0139, published surface volume `9.362um-1.2m-113keV-volume-20250728140407.zarr` (969 MB, open-data S3 bucket). Shape: 28 slices of 5820 x 5240.
+
+**Step:** the tutorial's flat inference command with `--device mps --batch-size 4 --roi 2000 3000 2000 3000`.
+
+**Result:** success on the first try, no errors. 289 patches, 1000 x 1000 output, 1 min 9 s wall time in total including model load and compilation. One warning from PyTorch ("Not enough SMs to use max_autotune_gemm mode"), harmless. Output saved as `results/w035_roi_mps.tif`; screenshot `screenshots/005-first-ink-roi.png` shows clear letter-shaped strokes.
+
+**Assessment:** inference with the pretrained 9 um model works on Apple Silicon as written once the environment is built. No defect found at this step.
+
+**Next:** run the whole segment on MPS and time it; compare against the tutorial's published result for w035.
