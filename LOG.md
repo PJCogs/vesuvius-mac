@@ -123,3 +123,55 @@ Listings saved in `notes/eligible-scrolls-s3.txt` and `notes/pherc0800-segments-
 **Result.** `build-macos/bin/VC3D` launches and stays open on macOS 27; the Open Data Catalog loads and lists 45 samples. Screenshot `screenshots/008-vc3d-source-build-runs.png`. On start it prints "memory cache budget is 10 gigabytes" and creates a download cache at `~/.VC3D/remote_cache`.
 
 **Not yet known:** whether the fix is the newer source, the newer Homebrew Qt, or building on macOS 27 itself.
+
+## 2026-11-27 (late) — VC3D: first segment on PHerc. 0813 (drafted by Claude; done by Claude through computer use, with Philip's permission to take over the screen)
+
+**App wrapper.** `~/Projects/VC3D.app` (moved by Philip to /Applications): the project's `Info.plist` and `logo.icns` around a launcher script that runs `build-macos/bin/VC3D` and logs to `~/Library/Logs/VC3D-source-build.log`. Launch-tested once.
+
+**Settings changed by Philip:** RAM cache 4 GB, surface geometry cache 4 GB, remote Zarr cache maximum 50 GiB, download parallelism 8.
+
+**PHerc. 0813** (eligible for First Letters; no submissions listed on 2026-11-26; scan `20250821151723`, 9.362 um; no published segments).
+- Opened from the Open Data Catalog in about 25 s.
+- **Mac difference from the tutorial:** the tutorial says `ctrl+right click` for the volume actions menu. On this Mac, Control + right-click only placed a marker; **Command + right-click** opened the menu.
+- Create Segment (GrowPatch) at scan position (5842, 4685, 8496), volume set to the surface prediction (`...surface-m7-L0-th0.2.zarr`), iterations changed from the default 200 to 35 as the tutorial says. `vc_grow_seg_from_seed` finished in under 2 minutes: 4,620 points, **1.58 cm2**.
+- Segment `auto_grown_20261127222522291`, surface uuid `bde25956-c754-46d6-b524-8c9b9e928028`. The flattened view shows clear horizontal and vertical papyrus fibers, the tutorial's sign of a segment that follows one sheet. Screenshot `screenshots/010-pherc0813-first-segment.jpg`.
+- Render segment (defaults: scale 1, 31 slices): `vc_render_tifxyz` finished in about 15 s, 1440 x 1440. Output under `~/Library/Application Support/Vesuvius Challenge/VC3D/exports/bde25956-c754-46d6-b524-8c9b9e928028/`.
+- VC3D's Ink Detection panel only displays existing detections; it does not run a model. Inference has to be run from Terminal: `scripts/run-ink-on-export.sh`.
+- Resource use at the end: RAM 352 MB of the 4 GB cap, 332 MB downloaded.
+
+**Not done:** ink detection on the new segment (needs a Terminal command, which Claude cannot type).
+
+## 2026-11-28 — PHerc. 0813 seg01: render to Zarr and ink sweep (drafted by Claude)
+
+- VC3D's "Render segment" with default settings writes TIFF slices (`layers/00.tif` ...), not the Zarr the ink tool reads. VC3D stores segments in a project store (`~/Library/Application Support/Vesuvius Challenge/VC3D/projects/open_data/PHerc0813.vcobj`), not as tifxyz folders.
+- `scripts/render-and-ink.sh <surface-uuid> <label>` renders from the store with the source-built `vc_render_tifxyz --store ... --surface <uuid> --zarr-output ...` (28 slices, scale 1): 1440 x 1440, 65 MB, about 1 s once chunks are cached. It worked with VC3D's store on the first try.
+- Ink sweep: six `ink_9um` checkpoints, both directions, 54 to 77 s each on MPS.
+- **Result (Claude viewed the 12-panel sheet and the six-checkpoint forward average): no legible letters.** The model responds more strongly here than on PHerc. 0800: large bright blobs across the patch, loosely arranged in a grid that resembles the papyrus weave. The blobs change shape between checkpoints; a few persist in the average (for example a short diagonal stroke low in the centre), but none has a letter form. Sheets in `results/pherc0813-seg01/`.
+- One patch of 1.58 cm2, chosen by eye, is not evidence about the scroll either way.
+
+## 2026-11-28 — Systematic search on PHerc. 0813: built and first batch (drafted by Claude)
+
+**Machine:** 18 cores (6 performance, 12 efficiency), 128 GB memory.
+
+**How it works** (`scripts/search-run.sh`, `scripts/search_report.py`):
+- `vc_grow_seg_from_seed` in its random-seed mode picks a spot on the surface-prediction volume (`...surface-m7-L0-th0.2.zarr`) that no earlier patch covers and grows a tifxyz patch there (50 generations, one thread each, several in parallel). Parameters match what VC3D passes for GrowPatch, including the project's normal-grid path.
+- `vc_render_tifxyz` renders each patch to a 28-slice Zarr.
+- Two `ink_9um` checkpoints (seed 42 step 75k, seed 43 step 50k) run in both depth directions.
+- The report scores each patch by how well the two checkpoints agree (correlation away from the border), discounted where more than 20% of the patch is bright. Output: `search/report.csv`, `search/top-sheet.jpg`. Rendered volumes are kept only for the best 40 patches; any can be re-rendered from its segment.
+- Suspend: a file `search/SUSPEND` stops the run before the next batch.
+
+**First batch (4 patches, 12 min 37 s):** all four grew (3.30 to 3.95 cm2, 2040 x 2040 px), rendered (121 to 137 MB each) and were scored. Growing took 2 min 42 s in parallel; rendering about 1 min; ink detection 9 min for 8 runs, two at a time, of which roughly 40 s per direction was model compilation. The script now passes `--no-compile`.
+
+**What the sheet shows (Claude viewed it): no letters.** The model lights up 12% to 49% of each patch. Where the two checkpoints agree, they agree on long straight or diagonal lines that look like creases, folds and cracks, and on general texture. Baseline agreement on the seven earlier patches judged empty: 0.24 to 0.43; these four: 0.35 to 0.58 before the brightness discount.
+
+**Assessment:** the public model responds to the structure of this scroll rather than to anything letter-shaped. A larger search may find a region that behaves differently, or may confirm that this model does not transfer to PHerc. 0813. Either result is worth having; the second would point to training a scroll-specific model as the next step.
+
+**Positive control:** `scripts/search-calibrate.sh` scores w035 (known letters) the same way, for comparison.
+
+## 2026-11-28 — Lesson 1: what the labels are (drafted by Claude)
+
+- Positive control for the search score: w035 scores 0.645 agreement (forward) with 8% of the area bright; reverse 0.39. The best search patch scored 0.519 with 12% bright. The score does not separate known writing from creases well enough to be used without looking.
+- Downloaded w035's published labels (`ink_9um` dataset, `native9-scrollprizeorg-21slices/w035`, 10 MB each). Arrays are 28 x 5820 x 5240.
+- **Ink labels cover 1.30% of the segment; the supervision mask covers 3.51%; inside the mask, 31% is ink.**
+- `lessons/lesson1-w035.jpg` (scan slice | labels in red, supervision mask in green | Friday's prediction): the bold letters in the published model's prediction are exactly the labelled strokes. Outside the labelled regions the model shows rows of blobs, not legible letters. The ink is not visible by eye in the raw slice.
+- The Mac's `vesuvius` environment has no `zarr` Python module (the project reads Zarr through `vc_reader`), so the overlay was drawn from Claude's side.

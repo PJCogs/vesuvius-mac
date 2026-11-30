@@ -1,0 +1,1 @@
+2026-11-28 16:16:08 [20261128-160331] finished run: 4 patches attempted in 12 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/top-sheet.jpg

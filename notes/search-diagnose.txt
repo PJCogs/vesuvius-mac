@@ -1,0 +1,158 @@
+== machine
+18
+6
+12
+137438953472
+== project file
+{
+  "format": "vcproj",
+  "lasagna_datasets": [
+    {
+      "location": "/Users/philipcognettajr/.VC3D/remote_cache/s3/vesuvius-challenge-open-data/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813.lasagna.json",
+      "tags": [
+        "vc-remote-auth:anonymous"
+      ]
+    }
+  ],
+  "name": "PHerc0813",
+  "normal_grids": [
+    {
+      "location": "/Users/philipcognettajr/.VC3D/remote_cache/s3/vesuvius-challenge-open-data/PHerc0813/representations/predictions/surfaces/20250821151723-surface-20260413222639-surface-m7-L0-th0.2.normal-grids",
+      "tags": []
+    }
+  ],
+  "open_data": {
+    "sample": "PHerc0813",
+    "store": "4d62965c-6ff8-4526-b1dd-ab2a63e88c53"
+  },
+  "selections": {
+    "fiber": "4d62965c-6ff8-4526-b1dd-ab2a63e88c53",
+    "point_collection": "4d62965c-6ff8-4526-b1dd-ab2a63e88c53",
+    "surface": "4d62965c-6ff8-4526-b1dd-ab2a63e88c53",
+    "umbilicus": "4d62965c-6ff8-4526-b1dd-ab2a63e88c53",
+    "volume_transform": "4d62965c-6ff8-4526-b1dd-ab2a63e88c53"
+  },
+  "stores": [
+    {
+      "id": "4d62965c-6ff8-4526-b1dd-ab2a63e88c53",
+      "location": "PHerc0813.vcobj",
+      "read_only": false
+    }
+  ],
+  "version": 1,
+  "view": {
+    "current_volume": "20250821151723",
+    "selected_lasagna_dataset": "/Users/philipcognettajr/.VC3D/remote_cache/s3/vesuvius-challenge-open-data/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813.lasagna.json"
+  },
+  "volumes": [
+    {
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked.zarr",
+      "tags": [
+        "vc-remote-auth:anonymous"
+      ]
+    },
+    {
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/representations/predictions/surfaces/20250821151723-surface-20260413222639-surface-m7-L0-th0.2.zarr",
+      "tags": [
+        "vc-remote-auth:anonymous"
+      ]
+    },
+    {
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr",
+      "tags": [
+        "vc-remote-auth:anonymous"
+      ]
+    },
+    {
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813_cos.ome.zarr",
+      "tags": [
+        "vc-lasagna-manifest:/Users/philipcognettajr/.VC3D/remote_cache/s3/vesuvius-challenge-open-data/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813.lasagna.json",
+        "vc-lasagna-group:cos",
+        "vc-remote-auth:anonymous"
+      ]
+    },
+    {
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813_grad_mag.ome.zarr",
+      "tags": [
+        "vc-lasagna-manifest:/Users/philipcognettajr/.VC3D/remote_cache/s3/vesuvius-challenge-open-data/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813.lasagna.json",
+        "vc-lasagna-group:grad_mag",
+        "vc-remote-auth:anonymous"
+      ]
+    },
+    {
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813_nx.ome.zarr",
+      "tags": [
+        "vc-lasagna-manifest:/Users/philipcognettajr/.VC3D/remote_cache/s3/vesuvius-challenge-open-data/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813.lasagna.json",
+        "vc-lasagna-group:nx",
+        "vc-remote-auth:anonymous"
+      ]
+    },
+    {
+      "location": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813_ny.ome.zarr",
+      "tags": [
+        "vc-lasagna-manifest:/Users/philipcognettajr/.VC3D/remote_cache/s3/vesuvius-challenge-open-data/PHerc0813/representations/predictions/lasagna/20250821151723-lasagna-20260419180421/PHerc0813.lasagna.json",
+        "vc-lasagna-group:ny",
+        "vc-remote-auth:anonymous"
+      ]
+    }
+  ]
+}
+
+== projects dir
+/Users/philipcognettajr/Library/Application Support/Vesuvius Challenge/VC3D/projects:
+total 0
+drwxr-xr-x  3 philipcognettajr  staff   96 Nov 27 22:21 .
+drwxr-xr-x  5 philipcognettajr  staff  160 Nov 27 22:28 ..
+drwxr-xr-x  7 philipcognettajr  staff  224 Nov 27 22:21 open_data
+
+/Users/philipcognettajr/Library/Application Support/Vesuvius Challenge/VC3D/projects/open_data:
+total 2016
+drwxr-xr-x  7 philipcognettajr  staff     224 Nov 27 22:21 .
+drwxr-xr-x  3 philipcognettajr  staff      96 Nov 27 22:21 ..
+-rw-r--r--  1 philipcognettajr  staff  462848 Nov 27 22:21 PHerc0813.vcobj
+-rw-r--r--  1 philipcognettajr  staff       0 Nov 27 22:21 PHerc0813.vcobj-owner
+-rw-r--r--  1 philipcognettajr  staff   32768 Nov 27 22:21 PHerc0813.vcobj-shm
+-rw-r--r--  1 philipcognettajr  staff  482072 Nov 28 15:16 PHerc0813.vcobj-wal
+-rw-r--r--  1 philipcognettajr  staff    4266 Nov 27 22:21 PHerc0813.vcproj
+== remote cache (top)
+s3
+2.7G	/Users/philipcognettajr/.VC3D/remote_cache
+== normal grids anywhere
+== grow tool help
+Allowed options:
+  -h [ --help ]           produce help message
+  -v [ --volume ] arg     OME-Zarr volume path
+  -t [ --target-dir ] arg Target directory for output (tifxyz mode)
+  -p [ --params ] arg     JSON parameters file
+  -s [ --seed ] arg       Seed coordinates (x y z)
+  --resume arg            Path to a tifxyz surface to resume from
+  --rewind-gen arg        Generation to rewind to
+  --correct arg           JSON file with point-based corrections for resume 
+                          mode
+  --inpaint               perform automatic inpainting on all detected holes.
+  --resume-opt arg        Resume optimization option (skip, local, global)
+  --segment-name arg      Output segment name (uses target-dir directly instead
+                          of creating subfolder)
+  --rng-seed arg          Seed every random choice of the run (seed search, 
+                          expansion order and the offsets GrowPatch adds to new
+                          points), so the same inputs give the same surface. 
+                          Without it the clock is used.
+  --store arg             Object store holding input and output surfaces; 
+                          --surface is the stored surface to resume from or to 
+                          project
+  --volume-uuid arg       Volume whose voxels stored surfaces are read in, 
+                          through the store's view of them, and that new 
+                          surfaces are bound to (store mode)
+  --voxel-scale arg       Scale of those voxels to the volume's own, 2^-N at 
+                          working level N (with --volume-uuid; default 1)
+  --surface arg           Stored input surface UUID (store mode, repeatable)
+  --tag arg               Tag for the created surfaces (store mode, repeatable)
+
+== predictions on server
+                           PRE lasagna/
+                           PRE surfaces/
+-- lasagna/
+                           PRE 20250821151723-lasagna-20260419180421/
+-- surfaces/
+                           PRE 20250821151723-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151723-surface-20260413222639-surface-m7-L0-th0.2.zarr/

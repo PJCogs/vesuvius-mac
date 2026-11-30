@@ -1,0 +1,11 @@
+16:03:31 start: up to 4 patches, 1 h, 4 grow workers, 2 ink workers, 50 generations
+16:03:31 batch 1: growing 4 patches
+16:06:13 batch 1: 4 new patches; rendering
+16:07:12 batch 1: ink detection (2 checkpoints x 2 directions)
+report: 4 patches, 4 on the sheet
+   auto_grown_20261128160333450 0.584 2040x2040
+   auto_grown_20261128160332800 0.519 2040x2040
+   auto_grown_20261128160333167 0.457 2040x2040
+   auto_grown_20261128160333330 0.352 2040x2040
+16:16:08 batch 1 done: 4 of 4 patches this run; 4 patches in total
+16:16:08 finished run: 4 patches attempted in 12 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/top-sheet.jpg
