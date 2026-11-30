@@ -175,3 +175,40 @@ Listings saved in `notes/eligible-scrolls-s3.txt` and `notes/pherc0800-segments-
 - **Ink labels cover 1.30% of the segment; the supervision mask covers 3.51%; inside the mask, 31% is ink.**
 - `lessons/lesson1-w035.jpg` (scan slice | labels in red, supervision mask in green | Friday's prediction): the bold letters in the published model's prediction are exactly the labelled strokes. Outside the labelled regions the model shows rows of blobs, not legible letters. The ink is not visible by eye in the raw slice.
 - The Mac's `vesuvius` environment has no `zarr` Python module (the project reads Zarr through `vc_reader`), so the overlay was drawn from Claude's side.
+
+## 2026-11-30 — Pull request #2813 and lesson 2 (drafted by Claude)
+
+**Pull request.** Philip opened https://github.com/ScrollPrize/villa/pull/2813, "Ink tutorial: add a macOS (Apple Silicon) note": one file, 24 added lines after the tutorial's GPU check, description in the repository's template with two screenshots. campbelltron1 had replied on #2728 confirming the nlohmann_json prerequisite and that `--device auto` selects MPS, and asked Philip to open the tutorial PR himself. State at 12:15: open; reviewers pmh47 and skyward7187 requested as code owners; Vercel preview needs team authorization; one workflow awaiting maintainer approval; required CI pending. (Philip's first save of the file had reworded the whole tutorial; that version is kept in `notes/07_tutorial5-full-rewrite-backup.md` and only the note was submitted.)
+
+**Lesson 2: a first training run** (`lessons/lesson2-train-small.sh`): the published hybrid recipe cut down to w035 only, batch 16, 600 iterations, `mixed_precision: no`, on MPS. 1,247 training patches. **371 s** including a full-segment prediction; 1.6 to 2.6 iterations per second. Checkpoints at 200, 400 and 600 (277 MB each).
+- Loss fell from about 0.69 to about 0.61 in the first 100 iterations and then stayed flat (`lessons/lesson2-loss.png`).
+- The model's output is nearly the same everywhere: raw value 0.417 on labelled ink, 0.414 on labelled blank papyrus, standard deviation 0.02. It learned the average answer (about 31% of the supervised area is ink, which with the recipe's label smoothing gives a target average near 0.40) and nothing about where ink is. The published model gives 0.763 on labelled ink and 0.235 on labelled blank papyrus.
+- Comparison image: `lessons/lesson2-compare.jpg`.
+
+## 2026-11-30 (afternoon) — PR review and the 6,000-iteration run (drafted by Claude)
+
+**PR #2813.** `villa-review[bot]` reviewed it, pushed one commit to the branch (`dcfad2d`: note moved before the first `uv sync`, three native packages instead of two, a download command for the published w035 volume, batch size 4 stated, training caveat tightened), recommended merging and assigned erdpx. Philip replied confirming the edits match what he ran. At 3:30 pm: open, no human maintainer activity yet.
+
+**6,000 iterations on w035** (`lesson2-train-small.sh 6000 16`): 58 min at 1.5 to 2.5 it/s. Average loss per 500 iterations: 0.627, 0.612, 0.606, 0.597, 0.583, 0.562, 0.540, 0.525, 0.516, 0.510, 0.505, 0.502. The loss stayed near the "guess the average" level for about 2,000 iterations and then started falling.
+
+| Model | Output on labelled ink | On labelled blank | Finds (threshold 0.5) | Of its marks, ink |
+|---|---|---|---|---|
+| 600 iterations | 0.417 | 0.414 | 0% | n/a |
+| 6,000 iterations | 0.473 | 0.328 | 41% | 67% |
+| Published, 75,000 | 0.763 | 0.235 | 97% | 98% |
+
+By eye (`lessons/lesson2-600-vs-6000.jpg`) the 6,000-iteration prediction is a field of blobs with no recognisable letters, even though its numbers have moved towards the labels.
+
+**Lesson 3 prepared:** `w035h` (regions 3 and 5 of the seven labelled regions removed from the supervision mask, 29% of the labelled area), `lessons/lesson3-train-holdout.sh`, `lessons/lesson_eval.py`.
+
+## 2026-11-30 (evening) — Lesson 3: a held-out test (drafted by Claude)
+
+Two models, same recipe, 6,000 iterations each (about 59 min each on MPS). Model A trained on all seven labelled regions of w035 (1,247 patches). Model B trained with regions 3 and 5 hidden (908 patches). Final training loss: A 0.503, B 0.497.
+
+| | Regions B trained on | | Regions hidden from B | |
+|---|---|---|---|---|
+| | ink vs blank output | finds / precision | ink vs blank output | finds / precision |
+| Model A (saw everything) | 0.451 vs 0.327 | 36% / 65% | 0.538 vs 0.329 | 59% / 71% |
+| Model B (two regions hidden) | 0.605 vs 0.318 | 76% / 77% | 0.390 vs 0.354 | 27% / 37% |
+
+About 31% of the supervised area is ink, so marking pixels at random would be right about 31% of the time. On the regions it never saw, model B is right 37% of the time: barely above chance. On the same regions, model A, which was shown them, is right 71% of the time. At this stage the model is memorising its labelled letters, not learning what ink looks like. The training loss does not show this: B's loss is slightly lower than A's. Image: `lessons/lesson3-holdout.jpg`.
