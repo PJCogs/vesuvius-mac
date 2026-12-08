@@ -1,0 +1,203 @@
+=================== PHerc0125
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250821151825-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151825-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151825-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250821151825-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151825-9.362um-1.2m-113keV-masked.zarr/
+--- segments: 0
+=================== PHerc0175A
+--- representations/predictions/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250521115057-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521115057-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250521115057-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250521115057-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521115057-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc0175B
+--- representations/predictions/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250521125822-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521125822-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250521125822-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250521125822-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521125822-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc0191
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250821151635-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151635-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151635-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250821151635-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151635-9.362um-1.2m-113keV-masked.zarr/
+--- segments: 0
+=================== PHerc0257
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250821151750-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151750-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151750-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250821151750-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151750-9.362um-1.2m-113keV-masked.zarr/
+--- segments: 0
+=================== PHerc0268
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20251110183117-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20251110183117-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20251110183117-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20251110183117-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20251110183117-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc0358
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250821151737-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151737-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151737-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250821151737-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151737-9.362um-1.2m-113keV-masked.zarr/
+--- segments: 0
+=================== PHerc0483A
+--- representations/predictions/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250521140913-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521140913-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250521140913-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250521140913-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521140913-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc0483B
+--- representations/predictions/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20251124083638-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20251124083638-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20251124083638-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20251124083638-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20251124083638-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc0490A
+--- representations/predictions/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250521151210-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521151210-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250521151210-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250521151210-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521151210-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc0490B
+--- representations/predictions/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250521151215-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521151215-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250521151215-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250521151215-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521151215-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc0800
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250521135224-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521135224-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250521135224-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250521135224-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521135224-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 6
+=================== PHerc0813
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250821151723-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151723-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151723-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250821151723-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151723-9.362um-1.2m-113keV-masked.zarr/
+--- segments: 0
+=================== PHerc0826
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250821151701-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151701-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151701-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250821151701-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151701-9.362um-1.2m-113keV-masked.zarr/
+--- segments: 0
+=================== PHerc1203
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250820131727-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250820131727-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250820131727-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+                           PRE 20260319130212-surface-20260413222639-surface-m7-L2-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20260319130212-surface-20260413222639-surface-m7-L2-th0.2.normal-grids/
+                           PRE 20260319130212-surface-20260413222639-surface-m7-L2-th0.2.zarr/
+--- volumes/
+                           PRE 20250820131727-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250820131727-9.362um-1.2m-113keV-masked.zarr/
+                           PRE 20260319130212-2.403um-0.2m-77keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20260319130212-2.403um-0.2m-77keV-masked.zarr/
+--- segments: 1
+=================== PHerc1218
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250521120456-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521120456-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250521120456-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250521120456-8.640um-1.2m-116keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250521120456-8.640um-1.2m-116keV-masked.zarr/
+--- segments: 0
+=================== PHerc1545
+--- representations/predictions/
+                           PRE lasagna/
+                           PRE surfaces/
+--- representations/predictions/surfaces/
+                           PRE 20250821151648-surface-20260413222639-surface-m7-L0-th0.2-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151648-surface-20260413222639-surface-m7-L0-th0.2.normal-grids/
+                           PRE 20250821151648-surface-20260413222639-surface-m7-L0-th0.2.zarr/
+--- volumes/
+                           PRE 20250821151648-9.362um-1.2m-113keV-masked-fast-q1-c64-v0.3.2.vcd3d.zarr/
+                           PRE 20250821151648-9.362um-1.2m-113keV-masked.zarr/
+--- segments: 0
