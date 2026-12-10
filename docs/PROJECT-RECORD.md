@@ -9,6 +9,7 @@
 
 | Rev | Date | Change |
 |---|---|---|
+| 1.1 | 2026-12-10 | Adds scouting across scrolls, the four-model check, the PHerc. 0125 candidate, the PHerc. 0813 negative result, the withdrawn fine-tuning idea, and two corrections (sections 1.4, 4.5, 5.6 to 5.10, 6, 7, 8, 9, 10). |
 | 1.0 | 2026-12-05 | First full record. Replaces the three November notes (`vesuvius-challenge-survey.md`, `vesuvius-mac-setup-notes.md`, `vesuvius-mac-status-2026-11-27.md`) as the starting point for any new working session. |
 
 How to revise: add a row above, change the affected sections, and add a dated entry to section 9 (Journey). Do not delete superseded findings; mark them superseded and say why. Negative results stay in.
@@ -31,7 +32,7 @@ The working principle that came out of the first two: prefer problems with a def
 
 The Vesuvius Challenge is an open competition, run by Scroll Prize, Inc., to read the carbonised papyrus scrolls of Herculaneum from X-ray CT scans without opening them. Code and data are public (`github.com/ScrollPrize/villa`, `scrollprize.org`).
 
-**Our goal: a First Letters prize.** $50,000 for the first 10 legible letters within a 4 cm² area of an eligible, previously unread scroll. Deadline 2027-06-25. As read on scrollprize.org on 2026-12-04, five such prizes had been awarded in October and November 2026 (PHerc. 343, 306B, 211, 846A, 846B). Our target scroll so far is **PHerc. 0813**.
+**Our goal: a First Letters prize.** $50,000 for the first 10 legible letters within a 4 cm² area of an eligible, previously unread scroll. Deadline 2027-06-25. As read on scrollprize.org on 2026-12-04, five such prizes had been awarded in October and November 2026 (PHerc. 343, 306B, 211, 846A, 846B). Our first target was **PHerc. 0813**; since 2026-12-07 the work has moved to scouting other eligible scrolls, with **PHerc. 0125** the current candidate (section 5.9). The prize page, re-read on 2026-12-08, still lists 17 eligible volumes including PHerc. 0125, with up to five more awards.
 
 A submission needs: our own surface mesh (tifxyz format), a programmatically generated image, no overlap with model training data, false-positive controls, held-out validation, and a reproducible method. **A discovery must not be made public before the organisers announce it.**
 
@@ -39,9 +40,16 @@ A submission needs: our own surface mesh (tifxyz format), a programmatically gen
 
 Show that this work can be done on one Apple Silicon laptop by a newcomer to the command line, and record how. This produced the project's first open-source contribution (section 9, 2026-11-30).
 
-### 1.4 Where things stand (2026-12-05)
+### 1.4 Where things stand (2026-12-10)
 
-**No ink has been found on PHerc. 0813.** The pipeline is verified end to end on a scroll with known letters. About 581 confirmed patches of real papyrus sheet (roughly 760 cm², a ballpark figure) have been examined with the standard model and show only papyrus grain. A stronger community model (reader-v3) is being run over all of them today.
+**No legible letters have been found.** What we have:
+
+- A verified pipeline, and four working ink models that all read known letters on our own render.
+- A negative result on PHerc. 0813: about 1,030 confirmed patches, three models, no ink-like response.
+- A candidate on PHerc. 0125: a 12 mm cluster of ink-like marks (the "row with the ring") and one two-row patch, each confirmed by four models, in one depth direction only, confined to a layer about 0.1 mm thick, and reproduced in five separate tracings. Not legible, and so far isolated: a 57 mm continuous view shows no lines of writing around it.
+- A fast scouting method that covers a new scroll in about 1.5 hours. Scouting of PHerc. 0191 and 0257 began on 2026-12-10.
+
+**This candidate is confidential** under the prize rules (section 7).
 
 ---
 
@@ -103,14 +111,33 @@ Our pipeline: automatic surface growing → render 28 layers → texture gate (i
 |---|---|---|---|
 | `ink_9um` hybrid_3d2d, seeds 42 and 43 | `scrollprize/ink_9um` | Nightly search | 79% / 87% |
 | reader-v3 | `domenicor046/reader-v3` (132 MB) | Second opinion; today's full run | 85% / 87% |
-| Hecate | `scrollprize/hecate` (498 MB) | Under test | Not working yet (section 6) |
+| Hecate | `scrollprize/hecate` (498 MB) | Third opinion; strictest of the models | 0.85 separation score with half-overlapping tiles (section 5.6) |
+| dense_native | `Nieuwlaar/ink9um-dense-native` (273 MB, safetensors, checksum verified) | Fourth opinion; part of a winning ensemble | 0.92 separation score (reader-v3 0.92, standard 0.91) |
 | Our own retrained models | this Mac | Learning exercise | Did not generalise (section 5.2) |
 
 Third-party model files are checked with a restricted load (`torch.load(…, weights_only=True)`) before use, because the standard loader would otherwise execute whatever the file contains.
 
 **Depth direction.** Our renders stack layers in the opposite order to the organisers'. The models read the known letters only in the "reversed" direction on our renders, so both directions are always run.
 
-### 4.4 Ranking and inspection
+### 4.4 Scouting a new scroll
+
+`scripts/scout.sh <scroll>` reads the volume and surface-prediction names from a saved bucket listing, downloads the scroll's normal grids if absent (15 to 19 GB), grows 24 patches at random places, keeps those that pass the texture gate, grows 24 more outward from the keepers, and runs reader-v3 in both directions. `scripts/scout-night.sh <scroll> <hours>` repeats expansion rounds until a time limit and holds the "search running" marker so no other search starts. All 17 eligible scrolls have a surface prediction and normal grids; 15 have no published segments.
+
+### 4.5 Tests applied to a candidate mark
+
+A mark is treated as ink-like only if it passes all of these. Each was added after a specific false alarm.
+
+| Test | What it rules out |
+|---|---|
+| Several independent models respond at the same place | An artefact of one model |
+| One depth direction only | Structure running through the sheet (weave, grains) |
+| Response peaks at the traced surface and vanishes about 0.1 mm either side (64-layer depth sweep) | Cracks, dense particles, a misplaced surface |
+| Same mark in separately grown patches, compared after aligning them by 3D position | An artefact of one tracing |
+| Not parallel to the fibre directions in the bare scan | Papyrus weave |
+
+Ranking by bright area alone favours weave and blotches; shape and the tests above are needed.
+
+### 4.6 Ranking and inspection
 
 `scripts/search_report.py` ranks confirmed patches by agreement between the two model seeds, counted only inside the fibre map. The **Scroll Patch Viewer** (`/Applications/Scroll Patch Viewer.app`, local only) shows each patch with a depth slider, drag-pan, wheel and click zoom, contrast controls, model and known-ink overlays, a letter-size reference box and exportable marks. It was built keyboard-accessible with labelled controls and visible focus. Training pages show real letters from PHerc. 0139 so the eye learns what ink looks like. As of this revision it still shows the 162 v1 patches, not the v2 set.
 
@@ -144,16 +171,59 @@ A sweep of 12 depth windows across 64-layer renders of 8 confirmed patches, both
 
 reader-v3 on 8 confirmed patches: clean dark background, no letters.
 
+### 5.6 Hecate (2026-12-05 to 12-06)
+
+The checkerboard output was caused by our own setting: tiles placed edge to edge (`--stride 64`) with no overlap. With the script's default half-overlap, Hecate scores 0.85 on our render of known letters and 0.84 on the organisers' render, and 0.53 in the wrong direction. The Mac GPU and our rendering were not at fault. Cost on this Mac: about 15 minutes per 19 mm patch per direction.
+
+### 5.7 PHerc. 0813: negative (2026-12-05 to 12-10)
+
+| Model | Coverage | Finding |
+|---|---|---|
+| Standard (`ink_9um`) | about 1,030 confirmed patches | Grain only |
+| reader-v3 | 581 patches, both directions | Highest high-confidence share 1.5% (known letters: 7.2%); blotches and weave |
+| Hecate | 10 strongest patches, both directions | Speckle |
+
+The nightly search on this scroll was switched off on 2026-12-10.
+
+### 5.8 PHerc. 0800 (2026-12-07)
+
+The six published segments show blurred horizontal bands under the organisers' reader-v3 and argus-v3 outputs. Our own reader-v3 run with half-overlapping tiles did not resolve them into strokes. Set aside as probable fibre texture.
+
+### 5.9 PHerc. 0125: candidate, confidential (2026-12-07 to 12-10)
+
+Scouting: 1,435 patches kept over two nights, keeping 40 to 45 of every 48 grown. Of 1,472 reader-v3 pictures after the first night, 95 exceeded 0.5% high-confidence area.
+
+| Feature | Models agreeing | One direction | Thin layer | Repeats across tracings | Status |
+|---|---|---|---|---|---|
+| Row with ring (12 mm cluster: blob pair, ring about 1.7 mm across, dot, blob) | 4 of 4 | Yes | Yes | 5 of 5, correlation 0.79 to 0.93 | Best candidate |
+| Two-row patch | reader-v3 and dense_native | Yes | Not tested | Not tested | Candidate |
+| Long stroke | 3; dense_native weaker | Mostly | Yes | Not tested | Uncertain |
+| Zigzag strokes | Partial | No | Yes | Not tested | Probably weave: parallel to the fibres |
+| Branching figure | Partial | No | Yes | Seen in 2 patches | Probably structural |
+| Lattice and banded patches | n/a | n/a | Peak off-surface | n/a | Weave |
+
+Depth profile typical of the row (high-confidence response at nine depths): 0.25, 0.25, 0.25, 0.47, 0.69, 0.66, 0.26, 0.26, 0.26.
+
+Limits of this finding:
+- No letter can be named. Mark size (ring 1.7 mm, spacing about 3 mm) is consistent with letters on the known-letters control, which is suggestive only.
+- Averaging overlapping tracings and averaging the models did not sharpen the marks. The softness is how these models render ink on a scroll they were not trained on, not noise.
+- A 37.8 cm² continuous patch centred on the ring shows the row but no lines of writing around it. Only the central third of that patch stays on one sheet.
+- All four models share training data, so they can share a blind spot.
+
+### 5.10 Fine-tuning on the target scroll: withdrawn (2026-12-09)
+
+We considered fine-tuning a reader on its own confident marks from PHerc. 0125. Two findings ended that: the public write-up of the PHerc. 343 submission states that none of its four models was trained on the target scroll, and the dense_native repository reports single-scroll fine-tuning as a negative result (held-out scores falling from 0.84 to 0.80 and from 0.89 to 0.82 as training continued). The same sources describe what did work: an ensemble of dense_native, the two standard models and Hecate, each run at 31 depths and averaged, on a continuous surface spanning whole windings.
+
 ---
 
 ## 6. Open questions
 
-1. **Does reader-v3 see anything across all 581 patches?** Run started 2026-12-05 about 09:50; output in `…/v2/ink-reader3/`.
-2. **Why does Hecate output a checkerboard?** The CPU result (2026-12-05) is pixel-identical to the GPU result, so the Mac GPU is not the cause. Suspects: no tile overlap (`--stride 64`), input brightness range, or declaring 9.6 µm spacing on 9.362 µm data.
-3. **Why is our render weaker than the organisers'?**
-4. **Is the surface in the right place?** Recent winners used whole-winding meshes snapped to the surface prediction, 66-layer renders, wider depth sweeps and ensembles of four models on rented GPUs.
-5. **Is PHerc. 0813 the right scroll?** Sixteen other volumes are eligible. A community benchmark reports that `ink_9um` output "looks like noise" on some scrolls.
-6. **Can growth be steered to unexplored sheet** (`tgt_overlap_count`)? Needs a small daytime test.
+1. **Does any other eligible scroll give strokes where PHerc. 0125 gives blobs?** Scouting of PHerc. 0191 and 0257 started 2026-12-10; 13 others remain.
+2. **Is the row on PHerc. 0125 writing?** It is isolated in the wide view. Untested: a continuous surface that stays on one sheet over several centimetres.
+3. **Can we build whole-winding surfaces on a Mac?** The winners used a spiral-fitting tool and a 24 GB NVIDIA GPU. Our 150-generation patch wandered across layers outside its central third.
+4. **Why is our render weaker than the organisers' for the standard model** (79% against 97%) when Hecate scores the same on both?
+5. **PHerc. 1203 has a 2.4 µm scan.** Higher resolution may matter more than any model change; we have not tried it, and our Hecate weights are the 9.6 µm version.
+6. **Held-out validation and false-positive controls** for a submission are not started.
 
 ---
 
@@ -162,12 +232,17 @@ reader-v3 on 8 confirmed patches: clean dark background, no letters.
 **Evidence**
 - Open and look at outputs before reporting on their quality. State what was tested and what was not.
 - Every claim about ink needs a control: known letters through the same pipeline, both directions, held-out data.
+- Before comparing two patches, align them by their 3D positions and check both depth directions. Separately grown patches can face opposite ways.
+- Check a stroke's angle against the fibre directions in the bare scan before calling it letter-like.
+- Read the project log before calling something new ground.
+- Read what winners published before designing a new method.
 
 **Operations**
 - Every command is labelled with its load and duration, and comes with a way to pause or stop.
 - Pause: `bash ~/Projects/vesuvius-mac/scripts/pause.sh`; resume: `resume.sh`. Skip a night: `touch ~/Projects/vesuvius-mac/search/SUSPEND`.
 - Night rule (agreed 2026-12-04): overnight, intervene only to stop something broken. Efficiency ideas are tested small, by day, and checked by eye first. Never edit `search-expand.sh` while it runs.
 - Downloads are stated with name, source and size and run by Philip. No secrets in chat.
+- Claude reads GitHub notification emails directly in Outlook and does not ask for them to be pasted.
 
 **Community and confidentiality**
 - Discoveries stay private until announced: private repository, nothing in Discord, viewer local only.
@@ -185,10 +260,20 @@ reader-v3 on 8 confirmed patches: clean dark background, no letters.
 | Depth sweep on confirmed patches | `bash ~/Projects/vesuvius-mac/scripts/depth-sweep2.sh [workers]` |
 | Hecate CPU check | `bash ~/Projects/vesuvius-mac/scripts/hecate-cpu-check.sh` |
 | Overnight training | `bash ~/Projects/vesuvius-mac/training/train-overnight.sh [iters] [batch] [name]` |
+| Scout a scroll (about 1.5 h) | `bash ~/Projects/vesuvius-mac/scripts/scout.sh <scroll> [random] [expansion] [workers]` |
+| Overnight scout of one scroll | `bash ~/Projects/vesuvius-mac/scripts/scout-night.sh <scroll> <hours>` |
+| One large continuous patch | `bash ~/Projects/vesuvius-mac/scripts/big-patch.sh <label> <x> <y> <z> [generations]` |
+| Cross-check with standard model and Hecate | `bash ~/Projects/vesuvius-mac/scripts/crosscheck-0125.sh` |
+| Depth sweep, 64 layers, reader-v3 | `bash ~/Projects/vesuvius-mac/scripts/depth-0125.sh` |
+| dense_native download, check and test | `bash ~/Projects/vesuvius-mac/scripts/dense-native-test.sh` |
+| List predictions for all eligible scrolls | `bash ~/Projects/vesuvius-mac/scripts/list-predictions.sh` |
+| Turn the nightly 0813 job off | `launchctl bootout "gui/$(id -u)/com.cognexsys.vesuvius-search"` |
 | Install nightly job | `bash ~/Projects/vesuvius-mac/scripts/install-nightly.sh` |
 | Install viewer app | `bash ~/Projects/vesuvius-mac/scripts/install-viewer-app.sh` |
 
-Data layout: `~/Projects/vesuvius-data/search/PHerc0813/v2/{segments,volumes,ink,ink-reader3,logs,rejected-segments}`; control files in `~/Projects/vesuvius-mac/search/v2/` (`texture.csv`, `quality.csv`, `report.csv`, `maps/`).
+Data layout for scouting: `~/Projects/vesuvius-data/scout/<scroll>/{segments,volumes,ink-reader3,rejected-segments,depth,crosscheck,dense-native,big}`; control files in `~/Projects/vesuvius-mac/search/scout/<scroll>/`. Local viewer for PHerc. 0125: `open ~/Projects/vesuvius-data/viewer-0125/go/<last nine digits>.html`.
+
+Data layout for the PHerc. 0813 search: `~/Projects/vesuvius-data/search/PHerc0813/v2/{segments,volumes,ink,ink-reader3,logs,rejected-segments}`; control files in `~/Projects/vesuvius-mac/search/v2/` (`texture.csv`, `quality.csv`, `report.csv`, `maps/`).
 
 ---
 
@@ -222,18 +307,32 @@ Dated entries, oldest first. Each ends with what was learned. This section is al
 
 **2026-12-05. Scaling the second model.** Hecate's checkerboard reproduced on CPU, ruling out the GPU. reader-v3 started over all 581 confirmed patches.
 
+**2026-12-05 to 12-06. Hecate, and a self-inflicted checkerboard.** Hecate's output was a grid of bright and dark squares. The Mac GPU was suspected and cleared by an identical CPU run. Scoring the picture against known letters showed the model was finding the ink; the squares came from a speed shortcut that removed the overlap between tiles. *Learned: measure before theorising, and distrust your own shortcuts first.*
+
+**2026-12-06 to 12-07. Three blank readings.** reader-v3 over all 581 patches, then Hecate on the best ten: nothing on PHerc. 0813. *Learned: a clean negative is a result. Stop digging where three instruments agree there is nothing.*
+
+**2026-12-07. Breadth instead of depth.** Philip asked whether we could look on sheet nobody has segmented. On PHerc. 0813 we already were; the better question was which scroll. A listing showed all 17 eligible scrolls could be scouted the same way. The first scout, of PHerc. 0125, took an hour and showed a row of separate marks with a ring among them.
+
+**2026-12-07 to 12-08. Trying to break the candidate.** Two more models lit the same marks. A depth sweep showed the response switching on at the surface and off 0.1 mm either side. The same row appeared in four separately grown patches. Philip marked spots in the viewer, and checking his marks against the bare scan exposed that one "stroke" patch ran parallel to the fibres. *Learned: the tests that matter are the ones that could have failed.*
+
+**2026-12-09. A plan withdrawn.** We were about to fine-tune a model on this scroll. Reading a winner's public write-up first showed they had not, and that someone had tested the idea and published its failure. *Learned: read what the people ahead of you wrote down.*
+
+**2026-12-09 to 12-10. Two corrections.** A large continuous patch was grown at the ring. The evening report said the row was missing from it. It was not: the two patches faced opposite ways and had been compared by eye without alignment. Mapped properly, they matched at 0.87. *Learned: align before comparing; check both directions; a wrong negative is as costly as a wrong positive.* The wide view did show something true and less welcome: the row is a short isolated cluster, not a line in a column of text.
+
+**2026-12-10. Scouting on.** The nightly PHerc. 0813 job was switched off. Scouts of PHerc. 0191 and 0257 began.
+
 ---
 
 ## 10. Planned article series (backlog)
 
-Philip intends to write a LinkedIn series about this work. **Decision: no separate log for now.** Section 9 is kept in dated, lesson-per-entry form so it can serve as the outline, and one record is easier to keep accurate than two. A separate drafting file becomes worthwhile when writing starts.
+Philip intends to write a LinkedIn series about this work, focused on the Vesuvius Challenge (stated 2026-12-05); the earlier mathematics work is background at most. **Decision: no separate log for now.** Section 9 is kept in dated, lesson-per-entry form so it can serve as the outline, and one record is easier to keep accurate than two. A separate drafting file becomes worthwhile when writing starts.
 
 Constraints on anything published:
-- Nothing about an unannounced discovery, including which patches or regions look promising.
+- Nothing about an unannounced discovery, including which scroll, patches or regions look promising. As of revision 1.1 that covers everything in section 5.9: PHerc. 0125 must not be named in any article until the organisers have announced a result or the candidate has been abandoned.
 - Articles are Philip's own writing; the Vesuvius community's rules on AI-written posts apply in its spaces.
 - Credit upstream tools and the community models used.
 
-Candidate themes: choosing a tractable problem; a command-line newcomer building scientific software on a Mac; the invalid first search and what "look at the data" means; training loss versus held-out truth; building an accessible viewer; working with an AI assistant, including its mistakes and the rules that followed.
+Candidate themes: a command-line newcomer building scientific software on a Mac; the invalid first search and what "look at the data" means; training loss versus held-out truth; building an accessible viewer; working with an AI assistant, including its mistakes and the rules that followed; why a clean negative result is worth having; how to test a finding you want to be true.
 
 ---
 
