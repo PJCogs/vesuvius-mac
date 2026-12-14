@@ -9,6 +9,7 @@
 
 | Rev | Date | Change |
 |---|---|---|
+| 1.3 | 2026-12-14 | Adds the first-look survey of every remaining eligible scroll (section 5.14): none rivals PHerc. 0257. Records the lasting way to switch off the nightly job after it restarted itself (sections 1.4, 3.1, 5.14, 6, 8, 9). |
 | 1.2 | 2026-12-12 | Adds the PHerc. 0191 scout (set aside) and the PHerc. 0257 candidate: rows of letter-sized strokes that pass every test, a comparison with known letters, the same-face check, the combined-model picture and a candidate figure. Records two things that did not work (wide patch, stitched map), the closed-lid sleep finding, and five new scripts (sections 1.4, 3, 3.1, 4.5, 4.7, 5.11 to 5.13, 6, 8, 9, 10, 11). |
 | 1.1 | 2026-12-10 | Adds scouting across scrolls, the four-model check, the PHerc. 0125 candidate, the PHerc. 0813 negative result, the withdrawn fine-tuning idea, and two corrections (sections 1.4, 4.5, 5.6 to 5.10, 6, 7, 8, 9, 10). |
 | 1.0 | 2026-12-05 | First full record. Replaces the three November notes (`vesuvius-challenge-survey.md`, `vesuvius-mac-setup-notes.md`, `vesuvius-mac-status-2026-11-27.md`) as the starting point for any new working session. |
@@ -41,7 +42,7 @@ A submission needs: our own surface mesh (tifxyz format), a programmatically gen
 
 Show that this work can be done on one Apple Silicon laptop by a newcomer to the command line, and record how. This produced the project's first open-source contribution (section 9, 2026-11-30).
 
-### 1.4 Where things stand (2026-12-12)
+### 1.4 Where things stand (2026-12-14)
 
 **No legible letters have been found.** What we have:
 
@@ -49,7 +50,7 @@ Show that this work can be done on one Apple Silicon laptop by a newcomer to the
 - A negative result on PHerc. 0813, and PHerc. 0800 and 0191 set aside after scouting.
 - A candidate on PHerc. 0125: an isolated 12 mm cluster of ink-like marks that passes every test but shows no lines of writing around it.
 - **A stronger candidate on PHerc. 0257** (section 5.12): eight patches confirmed by four models, in one depth direction, in a layer about 0.1 mm thick. The best shows four rows about 5 mm apart with stroke groups 2 to 2.3 mm tall, on a flat region of sheet roughly 20 by 25 mm. The same pipeline gives pictures of the same character on known letters. About five distinct stroke shapes can be pointed to in 2.3 cm²; the prize asks for ten legible letters in 4 cm².
-- A fast scouting method (about an hour for a first look at a scroll). Four of the 17 eligible scrolls have been scouted; 13 have not.
+- A first look at every eligible scroll (section 5.14). None of the others shows strokes like PHerc. 0257; one patch on PHerc. 0483A is a weak candidate. PHerc. 0257 is the scroll to work on.
 
 **Both candidates are confidential** under the prize rules (section 7).
 
@@ -85,7 +86,7 @@ Our pipeline: automatic surface growing → render 28 layers → texture gate (i
 - `uv sync --extra models` fails on a Mac in three successive ways: missing Homebrew libraries; `Could NOT find OpenMP_C` with Apple's clang; undefined symbols at link time. The fix is Homebrew LLVM as compiler plus LLVM's `ar`/`ranlib`. `scripts/mac-uv-sync.sh` applies it; the build then takes under 3 minutes. Upstream issue #2728 reported the same causes independently, so this is confirmation, not a new finding.
 - PyTorch runs on the Apple GPU (`--device mps`). Whole-segment ink inference on PHerc. 0139 w035: 1 min 38 s on GPU, 7 min 4 s on CPU.
 - Workload that leaves the laptop usable by day: one GPU job plus 4 to 6 CPU workers ("minor sluggishness"). Overnight: GPU plus 12 CPU workers.
-- A LaunchAgent (`com.cognexsys.vesuvius-search`) used to start the PHerc. 0813 search at 22:15. Philip switched it off on 2026-12-10; nothing now runs overnight unless started by hand.
+- A LaunchAgent (`com.cognexsys.vesuvius-search`) used to start the PHerc. 0813 search at 22:15. Philip switched it off on 2026-12-10 with `launchctl bootout`, which lasts only until the next login: the job ran again on the night of 2026-12-12. It was switched off for good on 2026-12-13 with `launchctl disable`. Nothing now runs overnight unless started by hand.
 - Closing the lid sleeps the Mac even while a script holds a stay-awake request (`caffeinate -i`), unless it is on power with an external display. On 2026-12-11 a closed lid stretched an eight-minute step to four hours and left 45 patches with empty renders. Overnight runs need the lid open and the charger connected.
 
 ---
@@ -260,13 +261,36 @@ Limits of this finding:
 - **Wide patch.** `big-patch-any.sh` grew 39.4 cm² in 17 minutes. It confirmed the rows but showed no lines of writing: the tracer leaves the sheet where the papyrus is disturbed. Same outcome as on PHerc. 0125.
 - **Stitched map.** Forty-six small patches were placed in the wide patch's frame by 3D position. The map shows response filling the flat region and little outside it, but strokes are smeared to about twice their width: the placement is good to roughly 0.5 mm, too coarse to align letter strokes. Single patches remain the sharpest pictures.
 
+### 5.14 First look at every remaining scroll (2026-12-13 to 12-14)
+
+Each scroll had one scout: 24 random patches, then 24 grown outward from those that passed the fibre gate, read by reader-v3 in both directions. The eleven scrolls in the second group ran in one night (under seven hours). A first scout is a small sample: it shows where not to spend the next night, and does not rule a scroll out the way 1,150 patches did for PHerc. 0813.
+
+| Scroll | Scan | Patches kept | Reader output, top patches by eye | Verdict |
+|---|---|---|---|---|
+| 0175A | 8.64 µm | 32 | Haze and large blotches following cracks; two patches bright in both directions | Set aside |
+| 0175B | | 8 | Hazy bands, blobs | Set aside |
+| 0268 | | 0 | None. The set-aside renders show a starburst: the tracer cuts across layers | Not traceable with our method |
+| 0358 | | 30 | Broad haze, a few blobs | Set aside |
+| 0483A | | 23 | Diagonal bands; one patch with small separate marks | Weak candidate (below) |
+| 0483B | | 25 | Two-sided haze; one patch with bright blobs | Set aside (below) |
+| 0490A | | 3 | Almost no response | Set aside |
+| 0490B | | 10 | Almost no response | Set aside |
+| 0826 | | 21 | Haze, blobs | Set aside |
+| 1203 | | 18 | Regular grid, one-sided | Weave; set aside. Its 2.4 µm scan is untried |
+| 1218 | | 19 | Faint grid, blobs | Set aside |
+| 1545 | | 12 | Haze | Set aside |
+
+Two patches were taken through the four-model check and the depth sweep:
+- **PHerc. 0483A, patch 222851179, forward.** reader-v3, dense_native (0.66 at the marks against 0.35) and Hecate (0.59 against 0.04) agree; standard seed 42 agrees (0.60 against 0.31), seed 43 weakly (0.53 against 0.33). One direction only. The depth profile rises sharply at the surface (0.27 to 0.78) but fades slowly on the deep side (0.72, 0.58, 0.45, 0.38), so the layer is not as thin as on PHerc. 0257. By eye a cross-shaped mark shows in reader-v3 only; the other models give scattered specks. Weak candidate, comparable to PHerc. 0125.
+- **PHerc. 0483B, patch 230315770, forward.** Fails. Hecate barely responds (0.17), seed 42 does not separate marks from background (0.45 against 0.36), the reverse direction is also raised (0.45), and the bright blobs persist through every depth window, which points to dense particles in the sheet.
+
 ---
 
 ## 6. Open questions
 
 1. **Is the PHerc. 0257 candidate readable by an expert?** We can show rows of letter-sized strokes; we cannot name letters. Whether and when to seek the organisers' view is Philip's decision.
 2. **Can the strokes be made finer?** Combining models and depths cleans the background only. Untried: Hecate inside the combined picture, more depths, and a better-fitted surface.
-3. **Does another eligible scroll have a larger flat area or clearer writing?** Thirteen are unscouted.
+3. **Does another eligible scroll have a larger flat area or clearer writing?** Answered for a first look (section 5.14): no. A deeper look at PHerc. 0483A remains possible.
 4. **Can we build whole-winding surfaces on a Mac?** Two 150-generation patches left the sheet outside a central region about 20 mm across.
 5. **Why is our render weaker than the organisers' for the standard model** (79% against 97%) when Hecate scores the same on both?
 6. **PHerc. 1203 has a 2.4 µm scan.** Not tried; our Hecate weights are the 9.6 µm version.
@@ -319,7 +343,8 @@ Limits of this finding:
 | Recheck patches set aside by a failed gate | `bash ~/Projects/vesuvius-mac/scripts/recheck-rejected.sh <scroll> <name-prefix>` |
 | dense_native download, check and test | `bash ~/Projects/vesuvius-mac/scripts/dense-native-test.sh` |
 | List predictions for all eligible scrolls | `bash ~/Projects/vesuvius-mac/scripts/list-predictions.sh` |
-| Turn the nightly 0813 job off | `launchctl bootout "gui/$(id -u)/com.cognexsys.vesuvius-search"` |
+| Turn the nightly 0813 job off for good | `launchctl bootout "gui/$(id -u)/com.cognexsys.vesuvius-search"; launchctl disable "gui/$(id -u)/com.cognexsys.vesuvius-search"` |
+| Scout several scrolls in turn | `for s in <scroll> <scroll> …; do [ -e ~/Projects/vesuvius-mac/search/SUSPEND ] && break; bash ~/Projects/vesuvius-mac/scripts/scout.sh $s 24 24 12; done` |
 | Install nightly job | `bash ~/Projects/vesuvius-mac/scripts/install-nightly.sh` |
 | Install viewer app | `bash ~/Projects/vesuvius-mac/scripts/install-viewer-app.sh` |
 
@@ -379,6 +404,10 @@ Dated entries, oldest first. Each ends with what was learned. This section is al
 
 **2026-12-12. What real letters look like to this pipeline.** Twenty pictures per patch, four models at five depths, made the background cleaner and the strokes no thinner. Set beside the same model's output on known letters, our rows have the same stroke width and spacing; real letters there are soft too. Patches reading in opposite directions turned out to face opposite ways, so the ink is on one face of the sheet. A candidate figure with a scale bar shows about five nameable shapes in 2.3 cm². *Learned: compare with the control before judging a picture as too blurred to be writing; and count honestly against the target.*
 
+**2026-12-12, night. The job that came back.** The PHerc. 0813 search, switched off two days earlier, ran again at 22:15 and spent a night on a scroll already ruled out. The command used to stop it lasts only until the next login, and the 22:00 check-in ran fifteen minutes too early to see it start. *Learned: "off" has to survive a restart; and a check that runs before the thing it checks proves nothing.*
+
+**2026-12-13 to 12-14. The whole field in a night.** One scout of PHerc. 0175A by day, then the eleven remaining scrolls overnight in under seven hours. None showed strokes like PHerc. 0257; one scroll could not be traced at all; one patch on PHerc. 0483A partly passed the tests and one on 0483B failed them. *Learned: breadth is cheap once the method is a script. The answer was the scroll we already had, and now we know that instead of hoping it.*
+
 ---
 
 ## 10. Planned article series (backlog)
@@ -386,7 +415,7 @@ Dated entries, oldest first. Each ends with what was learned. This section is al
 Philip intends to write a LinkedIn series about this work, focused on the Vesuvius Challenge (stated 2026-12-05); the earlier mathematics work is background at most. **Decision: no separate log for now.** Section 9 is kept in dated, lesson-per-entry form so it can serve as the outline, and one record is easier to keep accurate than two. A separate drafting file becomes worthwhile when writing starts.
 
 Constraints on anything published:
-- Nothing about an unannounced discovery, including which scroll, patches or regions look promising. As of revision 1.2 that covers everything in sections 5.9, 5.12 and 5.13: neither PHerc. 0125 nor PHerc. 0257 may be named in any article until the organisers have announced a result or the candidate has been abandoned.
+- Nothing about an unannounced discovery, including which scroll, patches or regions look promising. As of revision 1.3 that covers everything in sections 5.9, 5.12, 5.13 and 5.14: no scroll's standing (PHerc. 0125, 0257, 0483A or any set aside) may be given in any article until the organisers have announced a result or the candidate has been abandoned.
 - Articles are Philip's own writing; the Vesuvius community's rules on AI-written posts apply in its spaces.
 - Credit upstream tools and the community models used.
 
@@ -396,7 +425,7 @@ Candidate themes: a command-line newcomer building scientific software on a Mac;
 
 ## 11. Related records
 
-- Repository `PJCogs/vesuvius-mac`: `LOG.md`, `scripts/`, `training/`, `search/`, `viewer/`. Scripts are committed through `3dae53d` (2026-12-12).
+- Repository `PJCogs/vesuvius-mac`: `LOG.md`, `scripts/`, `training/`, `search/`, `viewer/`. Scripts are committed through `3dae53d` (2026-12-12); the record through this revision.
 - Project docs: `vesuvius-challenge-survey.md`, `vesuvius-mac-setup-notes.md`, `vesuvius-mac-status-2026-11-27.md` (historical); `erdos-64-*.md`.
 - Upstream: ScrollPrize/villa pull request #2813; issue #2728.
 - External sources read 2026-12-04: scrollprize.org prize and winners pages; `ArcheyChen/vesuvius-eligible-scouting`; `Nieuwlaar/pherc343-first-letters`; `LimeGS/ink-sdk`.
