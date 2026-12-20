@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scroll patch viewer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#111418; --panel:#1b2027; --line:#3a4350; --text:#f2f4f7; --dim:#b9c2cf; --accent:#ffd34d; --mark:#ff5a5a; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--bg); color: var(--text); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; display: grid; grid-template-columns: 300px 1fr; grid-template-rows: auto 1fr; }
+  header { grid-column: 1 / 3; padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--line); display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; }
+  h1 { font-size: 1.15rem; margin: 0; }
+  h2 { font-size: 1rem; margin: 0 0 8px; }
+  header p { margin: 0; color: var(--dim); }
+  nav { overflow: auto; border-right: 1px solid var(--line); background: var(--panel); padding: 10px; }
+  main { display: grid; grid-template-rows: auto 1fr auto; min-height: 0; min-width: 0; }
+  button, select, input, textarea { font: inherit; color: var(--text); }
+  button, select { background: #2a323d; border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; min-height: 40px; cursor: pointer; }
+  button:hover, select:hover { background: #343e4b; }
+  button[aria-pressed="true"] { background: var(--accent); color: #111; border-color: var(--accent); font-weight: 600; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; padding: 10px 14px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .controls label { display: inline-flex; gap: 8px; align-items: center; }
+  input[type=range] { width: 150px; accent-color: var(--accent); }
+  #depth { width: 260px; }
+  #stage { overflow: auto; position: relative; background: #000; min-height: 0; }
+  #wrap { position: relative; margin: 0 auto; cursor: grab; touch-action: none; }
+  #wrap.dragging { cursor: grabbing; }
+  #wrap.marking { cursor: crosshair; }
+  #wrap img { position: absolute; left: 0; top: 0; width: 100%; height: 100%; user-select: none; -webkit-user-drag: none; }
+  #overlay { mix-blend-mode: screen; pointer-events: none; filter: sepia(1) saturate(5) hue-rotate(-15deg); }
+  #overlay.known { filter: sepia(1) saturate(9) hue-rotate(135deg) brightness(1.15); }
+  #list h3 { font-size: .9rem; margin: 12px 0 6px; color: var(--dim); font-weight: 600; }
+  .patch.training { border-color: #4fd3e6; }
+  #marks { position: absolute; inset: 0; pointer-events: none; }
+  .mark { position: absolute; width: 0; height: 0; }
+  .mark span { position: absolute; left: -13px; top: -13px; width: 26px; height: 26px; border: 3px solid var(--mark); border-radius: 50%; }
+  .mark b { position: absolute; left: 16px; top: -14px; background: #000; color: #fff; border: 1px solid var(--mark); border-radius: 4px; padding: 0 5px; font-size: 14px; }
+  .mark.other span { border-style: dashed; opacity: .75; }
+  #ref { position: absolute; border: 2px dashed var(--accent); pointer-events: none; display: none; }
+  #ref i { position: absolute; left: 0; top: -24px; font-style: normal; font-size: 14px; background: #000; color: var(--accent); padding: 0 4px; white-space: nowrap; }
+  footer { background: var(--panel); border-top: 1px solid var(--line); padding: 10px 14px; max-height: 34vh; overflow: auto; }
+  #status { color: var(--dim); margin: 0 0 6px; }
+  .patch { display: grid; grid-template-columns: 64px 1fr; gap: 10px; width: 100%; text-align: left; margin-bottom: 6px; padding: 6px; align-items: center; }
+  .patch img { width: 64px; height: 64px; border-radius: 4px; display: block; }
+  .patch small { color: var(--dim); display: block; }
+  .patch[aria-current="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+  .patch .flag { color: #ff8a8a; display: block; font-size: .85em; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid var(--line); padding: 4px 8px; text-align: left; vertical-align: middle; }
+  td input { width: 100%; background: #0d1014; border: 1px solid var(--line); border-radius: 4px; padding: 6px; }
+  kbd { background: #2a323d; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
+  details { margin-top: 8px; color: var(--dim); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+  .sr { position: absolute; left: -9999px; }
+  #find { width: 100%; background: #0d1014; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; min-height: 40px; }
+  nav select { max-width: 100%; }
+  #findHelp { color: var(--dim); font-size: .85em; margin: -4px 0 8px; }
+  .stack { display: block; margin-bottom: 8px; } .stack label { display: block; margin-bottom: 4px; }
+  #wrap.mirror img { transform: scaleX(-1); }
+  #wrap.inkonly #base { opacity: 0; }
+  .patch .ok { color: #7be08a; display: block; font-size: .85em; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Scroll patch viewer</h1>
+  <p id="summary">Loading…</p>
+</header>
+
+<nav aria-label="Patches">
+  <h2>Patches</h2>
+  <div class="stack">
+    <label for="find">Find patch number</label>
+    <input type="search" id="find" autocomplete="off" spellcheck="false" aria-describedby="findHelp" placeholder="e.g. 221005325">
+  </div>
+  <p id="findHelp">Type or paste one or more patch numbers, in full or in part. Press Enter to open the first match.</p>
+  <div class="row">
+    <label for="scroll">Scroll</label>
+    <select id="scroll"></select>
+  </div>
+  <div class="row">
+    <label for="sort">Sort by</label>
+    <select id="sort">
+      <option value="status">Confirmed, then strongest ink</option>
+      <option value="papyrus">Most papyrus first</option>
+      <option value="score">Model score, high first</option>
+      <option value="bend">Smoothest first</option>
+      <option value="name">Newest first</option>
+    </select>
+  </div>
+  <div class="row"><label><input type="checkbox" id="hideEmpty" checked> Hide patches under 50% papyrus</label></div>
+  <div id="list"></div>
+</nav>
+
+<main>
+  <div class="controls" role="group" aria-label="View controls">
+    <label for="depth">Depth <input type="range" id="depth" min="0" max="27" value="14"> <output id="depthOut" for="depth">15 of 28</output></label>
+    <button id="play" aria-pressed="false">Sweep depths</button>
+    <label for="zoom">Zoom
+      <select id="zoom"><option value="fit">Fit</option><option value="0.5">50%</option><option value="1">100%</option><option value="2">200%</option><option value="4">400%</option><option value="custom" hidden>Custom</option></select></label>
+    <label><input type="checkbox" id="wheelZoom" checked> Mouse wheel zooms</label>
+    <label for="contrast">Contrast <input type="range" id="contrast" min="50" max="300" value="100"></label>
+    <label for="bright">Brightness <input type="range" id="bright" min="50" max="200" value="100"></label>
+    <label for="ov">Overlay
+      <select id="ov"><option value="">Off</option><option value="labels_outline">Known ink: outlines (cyan)</option><option value="labels_fill">Known ink: filled (cyan)</option><option value="ink_fwd">Ink model A, forward (amber)</option><option value="ink_rev">Ink model A, reversed (amber)</option><option value="ink2_fwd">Ink model B, forward (amber)</option><option value="ink2_rev">Ink model B, reversed (amber)</option></select></label>
+    <label for="ovop">Overlay strength <input type="range" id="ovop" min="0" max="100" value="60"></label>
+    <label><input type="checkbox" id="mirror"> Mirror (reading direction)</label>
+    <label><input type="checkbox" id="inkOnly"> Ink picture only</label>
+    <button id="refBtn" aria-pressed="false">Show letter-size box</button>
+    <button id="markBtn" aria-pressed="false">Mark mode</button>
+  </div>
+
+  <div id="stage" tabindex="0" aria-label="Scan image. Drag to move it, click to zoom in, right-click to zoom out. In mark mode, click places a mark.">
+    <div id="wrap">
+      <img id="base" alt="" draggable="false">
+      <img id="overlay" alt="" hidden draggable="false">
+      <div id="ref"><i>about 3 mm, one letter tall</i></div>
+      <div id="marks"></div>
+    </div>
+  </div>
+
+  <footer>
+    <p id="status" role="status" aria-live="polite"></p>
+    <div class="row">
+      <h2 style="margin:0">Your marks</h2>
+      <button id="copy">Copy marks for Claude</button>
+      <button id="save">Download marks file</button>
+      <button id="clear">Remove all marks on this patch</button>
+    </div>
+    <table aria-label="Marks on this patch">
+      <thead><tr><th scope="col">No.</th><th scope="col">Position (x, y)</th><th scope="col">Depth</th><th scope="col">Note</th><th scope="col"><span class="sr">Actions</span></th></tr></thead>
+      <tbody id="markRows"></tbody>
+    </table>
+    <details>
+      <summary>Keyboard shortcuts and what to look for</summary>
+      <p><strong>Mouse:</strong> drag the image to move it. Click to zoom in, right-click to zoom out, or turn the wheel; all three zoom around the pointer. Shift+click places a mark at any time. Untick "Mouse wheel zooms" if you would rather the wheel or trackpad scrolled the image.</p>
+      <p><strong>Keyboard:</strong> <kbd>←</kbd> <kbd>→</kbd> step through depth. <kbd>↑</kbd> <kbd>↓</kbd> previous or next patch. <kbd>+</kbd> <kbd>−</kbd> zoom. Shift with an arrow key moves the image. <kbd>0</kbd> fits the image to the window. <kbd>M</kbd> mark mode. <kbd>O</kbd> overlay on or off. <kbd>Space</kbd> sweep depths.</p>
+      <p>Ink is a thin film on one surface. Look for a faint crackled or slightly raised patch on a smooth fibre grid that stays in the same place as you step through three or four neighbouring depths, with strokes a few millimetres long. Bright edges next to dark gaps that change shape at every depth are papyrus against air, not ink.</p>
+      <p><strong>Training pages</strong> at the top of the list are from PHerc. 0139, a scroll that has been read. The positions of its letters are known. Look for them yourself first, then switch the overlay to "Known ink" to see where they are.</p>
+      <p><strong>Finding a patch:</strong> type or paste a patch number into "Find patch number", for example 221005325 or the full name. Several numbers separated by spaces or commas list all of them. The search looks in every scroll and ignores the "Hide patches" box. If a number is not found, that patch has not been added to the viewer yet: ask Claude to add it.</p>
+      <p><strong>PHerc. 0257 patches:</strong> "Mirror" turns the picture left to right. It switches itself on for patches whose ink was found in the forward depth direction, because those are seen from behind; with it on, writing runs the right way. "Ink picture only" hides the scan so an overlay shows by itself. "Confirmed" means all four ink models agree, in one depth direction only, in a thin layer. It does not mean the marks have been read as letters.</p>
+      <p>Each search patch is about 19 mm across. Marks are saved in this browser only.</p>
+    </details>
+  </footer>
+</main>
+
+<script src="patches.js"></script>
+<script>
+(function () {
+  "use strict";
+  var UM = 9.362, PX_PER_MM = 1000 / UM;
+  var all = (window.PATCHES || []).slice();
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { patch: null, layer: 14, zoom: "fit", scale: 1, timer: null, markMode: false, drag: null };
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem("pherc0813-marks") || "{}"); } catch (e) { store = {}; }
+  function persist() { try { localStorage.setItem("pherc0813-marks", JSON.stringify(store)); } catch (e) {} }
+  function say(t) { $("status").textContent = t; }
+  function shortName(n) { return n.replace("auto_grown_", "").replace("train_", "training "); }
+  function pad(k) { return (k < 10 ? "0" : "") + k; }
+  function src(p, f) { return "data/" + p.name + "/" + f + ".jpg"; }
+  function scrollOf(p) { return p.scroll || "PHerc0813"; }
+  function scrollLabel(s) { return s.replace(/^PHerc0*/, "PHerc. ").replace(/^PHerc\. (\d{1,3})(?!\d)/, function (m, d) { return "PHerc. " + ("0000" + d).slice(-4); }); }
+  function prefGet(k, d) { try { var v = localStorage.getItem("viewer-" + k); return v == null ? d : v; } catch (e) { return d; } }
+  function prefSet(k, v) { try { localStorage.setItem("viewer-" + k, v); } catch (e) {} }
+  function tokens() { return $("find").value.split(/[^0-9A-Za-z_]+/).filter(function (t) { return t.length >= 3; }).map(function (t) { return t.toLowerCase(); }); }
+  function matches(p, tk) { var n = p.name.toLowerCase(); return tk.some(function (t) { return n.indexOf(t) >= 0; }); }
+  function mirrored() { return $("mirror").checked; }
+  function dispX(x) { var p = state.patch; return (p && mirrored()) ? p.width - x : x; }
+  var DEFAULT_OV = null;
+
+  function visible() {
+    var hide = $("hideEmpty").checked, key = $("sort").value, sc = $("scroll").value, tk = tokens();
+    var v = all.filter(function (p) {
+      if (p.training) return false;
+      if (tk.length) return matches(p, tk);
+      return (sc === "all" || scrollOf(p) === sc) && (!hide || p.papyrus >= 0.5);
+    });
+    v.sort(function (a, b) {
+      if (key === "status") { var ca = a.status === "confirmed" ? 1 : 0, cb = b.status === "confirmed" ? 1 : 0; if (ca !== cb) return cb - ca; var sa = a.strong == null ? -1 : a.strong, sb = b.strong == null ? -1 : b.strong; if (sa !== sb) return sb - sa; return b.papyrus - a.papyrus; }
+      if (key === "papyrus") return b.papyrus - a.papyrus;
+      if (key === "score") return (b.score == null ? -1 : b.score) - (a.score == null ? -1 : a.score);
+      if (key === "bend") return a.bend - b.bend;
+      return a.name < b.name ? 1 : -1;
+    });
+    if (tk.length) return v;
+    return all.filter(function (p) { return p.training; }).concat(v);
+  }
+
+  function renderList() {
+    var v = visible(), box = $("list"); box.textContent = "";
+    var nTrain = v.filter(function (p) { return p.training; }).length, headed = false;
+    if (nTrain) { var h0 = document.createElement("h3"); h0.textContent = "Training pages: known letters"; box.appendChild(h0); }
+    v.forEach(function (p) {
+      if (nTrain && !p.training && !headed) { headed = true; var h1 = document.createElement("h3"); h1.textContent = ($("scroll").value === "all" ? "Search patches, all scrolls" : scrollLabel($("scroll").value) + " search patches"); box.appendChild(h1); }
+      var b = document.createElement("button"); b.className = "patch" + (p.training ? " training" : ""); b.type = "button";
+      if (state.patch && state.patch.name === p.name) b.setAttribute("aria-current", "true");
+      if ((store[p.name] || []).length) b.classList.add("hasmarks");
+      var im = document.createElement("img"); im.src = src(p, "thumb"); im.alt = ""; im.loading = "lazy";
+      var d = document.createElement("div");
+      var s = document.createElement("strong"); s.textContent = shortName(p.name);
+      var sm = document.createElement("small");
+      sm.textContent = p.training ? "PHerc. 0139 · real letters, positions known · " + (p.width * UM / 1000).toFixed(0) + " mm wide"
+        : p.scroll ? scrollLabel(p.scroll) + " · " + (p.area ? p.area + " · " : "") + "ink " + (p.strong == null ? "?" : p.strong.toFixed(1) + "%") + " " + (p.dir === "fwd" ? "forward" : "reversed")
+        : Math.round(p.papyrus * 100) + "% papyrus · bend " + p.bend.toFixed(1) + "°" + (p.score == null ? " · not scored" : " · score " + p.score.toFixed(2));
+      d.appendChild(s); d.appendChild(sm);
+      if (p.status) { var okf = document.createElement("span"); okf.className = p.status === "confirmed" ? "ok" : "flag"; okf.textContent = p.status === "confirmed" ? "✓ confirmed by four models" : p.status === "first look" ? "first look, not yet tested" : p.status; d.appendChild(okf); }
+      var nm = (store[p.name] || []).length;
+      if (nm) { var f = document.createElement("span"); f.className = "flag"; f.textContent = "● " + nm + (nm === 1 ? " mark" : " marks"); d.appendChild(f); }
+      b.appendChild(im); b.appendChild(d);
+      b.addEventListener("click", function () { select(p); });
+      box.appendChild(b);
+    });
+    var nAll = all.filter(function (p) { return !p.training; }).length;
+    var tk = tokens();
+    if (tk.length) $("summary").textContent = v.length ? v.length + (v.length === 1 ? " patch matches" : " patches match") + " your search, out of " + nAll + " in the viewer." : "No patch in the viewer matches “" + $("find").value.trim() + "”. It may not have been added yet: ask Claude to add it.";
+    else $("summary").textContent = (v.length - nTrain) + " of " + nAll + " search patches shown, each about 19 mm across" + (nTrain ? ", plus " + nTrain + (nTrain === 1 ? " training page." : " training pages.") : ".");
+    return v;
+  }
+
+  function select(p) {
+    stopPlay();
+    state.patch = p; state.layer = Math.min(state.layer, p.layers - 1);
+    $("depth").max = p.layers - 1;
+    var ov = $("ov");
+    if (DEFAULT_OV == null) DEFAULT_OV = ov.innerHTML;
+    var keep = ov.value;
+    if (p.ov) { ov.textContent = ""; var o0 = document.createElement("option"); o0.value = ""; o0.textContent = "Off"; ov.appendChild(o0); p.inks.forEach(function (k) { var o1 = document.createElement("option"); o1.value = k; o1.textContent = p.ov[k] || k; ov.appendChild(o1); }); }
+    else ov.innerHTML = DEFAULT_OV;
+    ov.value = keep; if (ov.selectedIndex < 0) ov.value = "";
+    $("mirror").checked = !!p.mirror; $("wrap").classList.toggle("mirror", !!p.mirror);
+    Array.prototype.forEach.call(ov.options, function (o) { o.disabled = !!o.value && p.inks.indexOf(o.value) < 0; });
+    if (ov.value && p.inks.indexOf(ov.value) < 0) ov.value = "";
+    renderList(); applyZoom(); show(); showOverlay(); renderMarks();
+    // preload the other depths so stepping is instant
+    var done = 0;
+    for (var k = 0; k < p.layers; k++) { var i = new Image(); i.onload = i.onerror = function () { done++; if (done === p.layers && state.patch === p && !p.training) say("Patch " + shortName(p.name) + " ready: all " + p.layers + " depths loaded."); }; i.src = src(p, "L" + pad(k)); }
+    say(p.training ? "Training page loaded. The letters here are real but hard to see. Try to find them, then choose a Known ink overlay to check. Labels were drawn at depth " + ((p.label_layer || 14) + 1) + "."
+      : "Loading patch " + shortName(p.name) + "…" + (p.mirror ? " Mirror is on: this patch is seen from behind." : ""));
+    var cur = document.querySelector('.patch[aria-current="true"]'); if (cur) cur.scrollIntoView({ block: "nearest" });
+  }
+
+  function show() {
+    var p = state.patch; if (!p) return;
+    $("base").src = src(p, "L" + pad(state.layer));
+    $("base").alt = "Raw scan of patch " + shortName(p.name) + ", depth " + (state.layer + 1) + " of " + p.layers;
+    $("depth").value = state.layer; $("depthOut").textContent = (state.layer + 1) + " of " + p.layers;
+    $("depth").setAttribute("aria-valuetext", "Depth " + (state.layer + 1) + " of " + p.layers);
+    drawMarks();
+  }
+  function showOverlay() {
+    var p = state.patch, v = $("ov").value, o = $("overlay");
+    if (!p || !v) { o.hidden = true; return; }
+    o.src = src(p, v); o.hidden = false; o.style.opacity = $("ovop").value / 100; o.classList.toggle("known", v.indexOf("labels") === 0);
+  }
+  function applyFilter() { $("base").style.filter = "contrast(" + $("contrast").value + "%) brightness(" + $("bright").value + "%)"; }
+  var MAX_SCALE = 8;
+  function fitScale() { var p = state.patch, st = $("stage"); return p ? Math.min((st.clientWidth - 4) / p.width, (st.clientHeight - 4) / p.height) : 1; }
+  function minScale() { return Math.min(fitScale(), 0.25); }
+  function applyZoom() {
+    var p = state.patch; if (!p) return;
+    var st = $("stage");
+    if (state.zoom === "fit") state.scale = fitScale();
+    var w = $("wrap"); w.style.width = (p.width * state.scale) + "px"; w.style.height = (p.height * state.scale) + "px";
+    var r = $("ref"), side = 3 * PX_PER_MM * state.scale;
+    r.style.width = side + "px"; r.style.height = side + "px"; r.style.left = (st.scrollLeft + 30) + "px"; r.style.top = (st.scrollTop + 40) + "px";
+    var sel = $("zoom"), custom = sel.querySelector('option[value="custom"]'), pct = Math.round(state.scale * 100) + "%";
+    if (state.zoom === "fit") { sel.value = "fit"; custom.hidden = true; }
+    else if (["0.5", "1", "2", "4"].indexOf(String(state.scale)) >= 0) { sel.value = String(state.scale); custom.hidden = true; }
+    else { custom.hidden = false; custom.textContent = pct; sel.value = "custom"; }
+    drawMarks();
+  }
+  // Zoom to a new scale, keeping the image point under (cx, cy) where it is on screen.
+  function zoomAt(scale, cx, cy) {
+    var p = state.patch; if (!p) return;
+    var st = $("stage"), w = $("wrap"), sr = st.getBoundingClientRect(), wr = w.getBoundingClientRect(), old = state.scale;
+    if (cx == null) {   // no pointer: use the middle of the part of the image that is on screen
+      var l = Math.max(wr.left, sr.left), r = Math.min(wr.right, sr.left + st.clientWidth), t = Math.max(wr.top, sr.top), b = Math.min(wr.bottom, sr.top + st.clientHeight);
+      cx = (l + r) / 2; cy = (t + b) / 2;
+    }
+    var ix = Math.max(0, Math.min(p.width, (cx - wr.left) / old)), iy = Math.max(0, Math.min(p.height, (cy - wr.top) / old));
+    state.zoom = "custom"; state.scale = Math.max(minScale(), Math.min(MAX_SCALE, scale));
+    applyZoom();
+    var wr2 = w.getBoundingClientRect();
+    st.scrollLeft += wr2.left + ix * state.scale - cx; st.scrollTop += wr2.top + iy * state.scale - cy;
+    $("ref").style.left = (st.scrollLeft + 30) + "px"; $("ref").style.top = (st.scrollTop + 40) + "px";
+  }
+  function setZoom(z) { if (z === "custom") return; if (z === "fit") { state.zoom = "fit"; applyZoom(); } else zoomAt(parseFloat(z)); }
+  function stepZoom(dir, cx, cy) { zoomAt(state.scale * (dir > 0 ? 1.5 : 1 / 1.5), cx, cy); say("Zoom " + Math.round(state.scale * 100) + "%."); }
+  function setLayer(k) { var p = state.patch; if (!p) return; state.layer = Math.max(0, Math.min(p.layers - 1, k)); show(); }
+
+  function stopPlay() { if (state.timer) { clearInterval(state.timer); state.timer = null; } $("play").setAttribute("aria-pressed", "false"); }
+  function togglePlay() {
+    if (state.timer) { stopPlay(); return; }
+    var dir = 1; $("play").setAttribute("aria-pressed", "true");
+    state.timer = setInterval(function () {
+      var p = state.patch; if (!p) return;
+      if (state.layer + dir < 0 || state.layer + dir >= p.layers) dir = -dir;
+      setLayer(state.layer + dir);
+    }, 220);
+  }
+
+  function marks() { var p = state.patch; if (!p) return []; return store[p.name] || (store[p.name] = []); }
+  function addMark(x, y) {
+    var m = marks(); m.push({ x: Math.round(x), y: Math.round(y), layer: state.layer, note: "" });
+    persist(); renderMarks(); renderList();
+    say("Mark " + m.length + " placed at x " + Math.round(x) + ", y " + Math.round(y) + ", depth " + (state.layer + 1) + ".");
+  }
+  function drawMarks() {
+    var box = $("marks"); box.textContent = "";
+    marks().forEach(function (m, i) {
+      var d = document.createElement("div"); d.className = "mark" + (m.layer === state.layer ? "" : " other");
+      d.style.left = (dispX(m.x) * state.scale) + "px"; d.style.top = (m.y * state.scale) + "px";
+      d.appendChild(document.createElement("span")); var b = document.createElement("b"); b.textContent = String(i + 1); d.appendChild(b);
+      box.appendChild(d);
+    });
+  }
+  function renderMarks() {
+    var tb = $("markRows"); tb.textContent = "";
+    var m = marks();
+    if (!m.length) { var tr0 = tb.insertRow(); var td0 = tr0.insertCell(); td0.colSpan = 5; td0.textContent = "No marks on this patch yet. Turn on Mark mode, or Shift+click the image."; }
+    m.forEach(function (k, i) {
+      var tr = tb.insertRow();
+      tr.insertCell().textContent = String(i + 1);
+      tr.insertCell().textContent = k.x + ", " + k.y;
+      tr.insertCell().textContent = String(k.layer + 1);
+      var inp = document.createElement("input"); inp.type = "text"; inp.value = k.note; inp.setAttribute("aria-label", "Note for mark " + (i + 1));
+      inp.addEventListener("input", function () { k.note = inp.value; persist(); });
+      tr.insertCell().appendChild(inp);
+      var c = tr.insertCell();
+      var go = document.createElement("button"); go.type = "button"; go.textContent = "Go to"; go.setAttribute("aria-label", "Go to mark " + (i + 1));
+      go.addEventListener("click", function () { setLayer(k.layer); var st = $("stage"); st.scrollLeft = dispX(k.x) * state.scale - st.clientWidth / 2; st.scrollTop = k.y * state.scale - st.clientHeight / 2; });
+      var del = document.createElement("button"); del.type = "button"; del.textContent = "Remove"; del.setAttribute("aria-label", "Remove mark " + (i + 1)); del.style.marginLeft = "6px";
+      del.addEventListener("click", function () { m.splice(i, 1); persist(); renderMarks(); renderList(); });
+      c.appendChild(go); c.appendChild(del);
+    });
+    drawMarks();
+  }
+  function marksText() {
+    var lines = [];
+    Object.keys(store).sort().forEach(function (n) {
+      (store[n] || []).forEach(function (k, i) { lines.push(n + "  mark " + (i + 1) + "  x=" + k.x + " y=" + k.y + " depth=" + (k.layer + 1) + (k.note ? "  note: " + k.note : "")); });
+    });
+    return lines.join("\n");
+  }
+
+  $("depth").addEventListener("input", function () { stopPlay(); setLayer(parseInt(this.value, 10)); });
+  $("play").addEventListener("click", togglePlay);
+  $("zoom").addEventListener("change", function () { setZoom(this.value); });
+  $("contrast").addEventListener("input", applyFilter); $("bright").addEventListener("input", applyFilter);
+  $("ov").addEventListener("change", showOverlay); $("ovop").addEventListener("input", showOverlay);
+  $("sort").addEventListener("change", function () { prefSet("sort", this.value); renderList(); }); $("hideEmpty").addEventListener("change", renderList);
+  $("scroll").addEventListener("change", function () { prefSet("scroll", this.value); var v = renderList().filter(function (p) { return !p.training; }); if (v.length && v.indexOf(state.patch) < 0) select(v[0]); });
+  $("find").addEventListener("input", function () { renderList(); });
+  $("find").addEventListener("keydown", function (e) { if (e.key !== "Enter") return; e.preventDefault(); var v = visible(); if (tokens().length && v.length) { select(v[0]); say("Opened patch " + shortName(v[0].name) + (v.length > 1 ? ", the first of " + v.length + " matches." : ".")); } else if (tokens().length) say("No patch in the viewer matches that number."); });
+  $("mirror").addEventListener("change", function () { $("wrap").classList.toggle("mirror", this.checked); drawMarks(); say(this.checked ? "Mirror on: the picture is turned left to right." : "Mirror off."); });
+  $("inkOnly").addEventListener("change", function () { $("wrap").classList.toggle("inkonly", this.checked); if (this.checked && !$("ov").value && state.patch && state.patch.inks.length) { $("ov").value = state.patch.inks[0]; $("ovop").value = 100; showOverlay(); } say(this.checked ? "Scan hidden: showing the ink picture only." : "Scan shown."); });
+  $("refBtn").addEventListener("click", function () { var on = this.getAttribute("aria-pressed") !== "true"; this.setAttribute("aria-pressed", String(on)); $("ref").style.display = on ? "block" : "none"; applyZoom(); });
+  $("markBtn").addEventListener("click", function () { state.markMode = !state.markMode; this.setAttribute("aria-pressed", String(state.markMode)); $("wrap").classList.toggle("marking", state.markMode); say(state.markMode ? "Mark mode on: click the image to place a mark." : "Mark mode off: click zooms in, right-click zooms out."); });
+  // Drag to move; a press that does not move is a click (zoom in, or place a mark).
+  var wrapEl = $("wrap");
+  wrapEl.addEventListener("pointerdown", function (e) {
+    if (e.button !== 0 || !state.patch) return;
+    var st = $("stage");
+    state.drag = { x: e.clientX, y: e.clientY, sl: st.scrollLeft, stp: st.scrollTop, moved: false, id: e.pointerId };
+    try { wrapEl.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  wrapEl.addEventListener("pointermove", function (e) {
+    var d = state.drag; if (!d) return;
+    var dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (!d.moved && Math.abs(dx) + Math.abs(dy) < 5) return;
+    d.moved = true; wrapEl.classList.add("dragging"); stopPlay();
+    var st = $("stage"); st.scrollLeft = d.sl - dx; st.scrollTop = d.stp - dy;
+  });
+  function endDrag(e, cancelled) {
+    var d = state.drag; if (!d) return; state.drag = null; wrapEl.classList.remove("dragging");
+    try { wrapEl.releasePointerCapture(d.id); } catch (err) {}
+    if (d.moved || cancelled) return;
+    if (state.markMode || e.shiftKey) { var r = wrapEl.getBoundingClientRect(); addMark(dispX((e.clientX - r.left) / state.scale), (e.clientY - r.top) / state.scale); }
+    else stepZoom(1, e.clientX, e.clientY);
+  }
+  wrapEl.addEventListener("pointerup", function (e) { endDrag(e, false); });
+  wrapEl.addEventListener("pointercancel", function (e) { endDrag(e, true); });
+  wrapEl.addEventListener("contextmenu", function (e) { e.preventDefault(); if (state.patch) stepZoom(-1, e.clientX, e.clientY); });
+  $("stage").addEventListener("wheel", function (e) {
+    if (!state.patch || !$("wheelZoom").checked) return;
+    e.preventDefault();
+    var dy = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? 400 : 1);
+    var f = Math.max(0.8, Math.min(1.25, Math.exp(-dy * 0.002)));
+    zoomAt(state.scale * f, e.clientX, e.clientY);
+  }, { passive: false });
+  $("stage").addEventListener("scroll", function () { var r = $("ref"); r.style.left = (this.scrollLeft + 30) + "px"; r.style.top = (this.scrollTop + 40) + "px"; });
+  $("copy").addEventListener("click", function () {
+    var t = marksText(); if (!t) { say("There are no marks to copy yet."); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(function () { say("Marks copied. Paste them into your chat with Claude."); }, function () { say("Copy was blocked by the browser. Use Download marks file instead."); });
+    else say("Copy is not available in this browser. Use Download marks file instead.");
+  });
+  $("save").addEventListener("click", function () {
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(store, null, 1)], { type: "application/json" })); a.download = "pherc0813-marks.json"; a.click();
+  });
+  $("clear").addEventListener("click", function () { var p = state.patch; if (!p || !(store[p.name] || []).length) return; if (this.dataset.armed !== "1") { this.dataset.armed = "1"; this.textContent = "Click again to confirm"; var b = this; setTimeout(function () { b.dataset.armed = ""; b.textContent = "Remove all marks on this patch"; }, 4000); return; } store[p.name] = []; persist(); renderMarks(); renderList(); this.dataset.armed = ""; this.textContent = "Remove all marks on this patch"; });
+  window.addEventListener("resize", applyZoom);
+  document.addEventListener("keydown", function (e) {
+    var t = e.target.tagName; if (t === "INPUT" && e.target.type !== "range" && e.target.type !== "checkbox" || t === "TEXTAREA" || t === "SELECT") return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    var v, i;
+    var pan = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+    if (e.shiftKey && pan) { var sg = $("stage"); sg.scrollLeft += pan[0] * sg.clientWidth * 0.2; sg.scrollTop += pan[1] * sg.clientHeight * 0.2; }
+    else if (e.key === "0") { setZoom("fit"); say("Zoom fitted to the window."); }
+    else if (e.key === "ArrowRight" && e.target.type !== "range") { stopPlay(); setLayer(state.layer + 1); }
+    else if (e.key === "ArrowLeft" && e.target.type !== "range") { stopPlay(); setLayer(state.layer - 1); }
+    else if (e.key === "ArrowDown" || e.key === "ArrowUp") { if (e.target.type === "range") return; v = visible(); i = v.indexOf(state.patch) + (e.key === "ArrowDown" ? 1 : -1); if (v[i]) select(v[i]); }
+    else if (e.key === "+" || e.key === "=") stepZoom(1);
+    else if (e.key === "-" || e.key === "_") stepZoom(-1);
+    else if (e.key === "m" || e.key === "M") $("markBtn").click();
+    else if (e.key === "o" || e.key === "O") { var o = $("ov"); o.value = o.value ? "" : (state.patch ? (state.patch.inks.indexOf("labels_outline") >= 0 ? "labels_outline" : state.patch.inks[0] || "") : ""); showOverlay(); }
+    else if (e.key === " " && t !== "BUTTON") togglePlay();
+    else return;
+    e.preventDefault();
+  });
+
+  applyFilter();
+  if (!all.length) { $("summary").textContent = "No patches found. Ask Claude to rebuild the viewer."; return; }
+  var scrolls = []; all.forEach(function (p) { if (!p.training && scrolls.indexOf(scrollOf(p)) < 0) scrolls.push(scrollOf(p)); }); scrolls.sort();
+  var scSel = $("scroll");
+  scrolls.forEach(function (s) { var o = document.createElement("option"); o.value = s; o.textContent = scrollLabel(s) + " (" + all.filter(function (p) { return !p.training && scrollOf(p) === s; }).length + ")"; scSel.appendChild(o); });
+  var oa = document.createElement("option"); oa.value = "all"; oa.textContent = "All scrolls"; scSel.appendChild(oa);
+  var wantSc = prefGet("scroll", scrolls.indexOf("PHerc0257") >= 0 ? "PHerc0257" : scrolls[0]); scSel.value = wantSc; if (scSel.selectedIndex < 0) scSel.value = scrolls[0];
+  var wantSort = prefGet("sort", "status"); $("sort").value = wantSort; if ($("sort").selectedIndex < 0) $("sort").value = "status";
+  var h = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+  if (h) { $("find").value = h; }
+  var first = renderList(); select(first.filter(function (p) { return !p.training; })[0] || first[0] || all[0]);
+})();
+</script>
+</body>
+</html>

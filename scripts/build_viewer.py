@@ -49,7 +49,7 @@ for name, q in sorted(quality.items(), key=lambda kv: -_score(kv[0])):
 metas = []
 for name in sorted(os.listdir(os.path.join(out, "data"))):
     m = os.path.join(out, "data", name, "meta.json")
-    if os.path.exists(m) and (name.startswith("train_") or quality.get(name, {}).get("smooth") == "1"):
+    if os.path.exists(m) and (name.startswith("train_") or quality.get(name, {}).get("smooth") == "1" or '"scroll"' in open(m).read()):
         j = json.load(open(m)); s = scores.get(name, "")
         if j["width"] * j["height"] > 9e6: continue      # too large for the browser to hold 28 layers of
         j["score"] = float(s) if s not in ("", None) else None; metas.append(j)

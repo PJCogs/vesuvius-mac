@@ -10,6 +10,8 @@
 
 | Rev | Date | Change |
 |---|---|---|
+| 1.6 | 2026-12-20 | Correction, same day. Philip marked spots in the viewer; a close look at the bare scan under them (2.8 mm windows, five depths) shows gaps in the sheet inside the best shapes on patch 221005325. The statement in revision 1.5 that these shapes lie "on undamaged sheet" is withdrawn. A seventh test, the close-range gap check, is added to section 5.5. |
+| 1.5 | 2026-12-20 | PHerc. 0257 after five more scout runs: 2,487 patches, 31 tested, 29 confirmed against written thresholds, three separate written areas, and the first compact group of letter-sized shapes on undamaged sheet. Confirmation thresholds written down (section 5.5) and earlier counts corrected. Second wide patch failed. Viewer extended to PHerc. 0257 with patch-number search. Plan revised: stop broad scouting, aim at the second area and at sharper imaging. Scan resolutions added to the survey table. |
 | 1.4 | 2026-12-15 | Full rewrite. Scope narrowed to the Vesuvius Challenge only; earlier unrelated work removed. Adds background on the scrolls and the competition, a statement of what we are trying to accomplish and what a submission requires, a list of what has been accomplished, a fuller history from the repository log (27 to 30 November especially), and a plan. Sections renumbered. No new experimental results since revision 1.3. |
 | 1.3 | 2026-12-14 | Added the first-look survey of every remaining eligible scroll and the lasting way to switch off the nightly job. |
 | 1.2 | 2026-12-12 | Added the PHerc. 0191 scout and the PHerc. 0257 candidate, the comparison with known letters, the same-face check, the combined-model picture, the candidate figure, and two methods that did not help. |
@@ -24,16 +26,16 @@ How to revise: add a row above, change the affected sections, and add a dated en
 
 This project is an attempt to win a **First Letters prize** in the Vesuvius Challenge: $50,000 for the first ten legible letters found inside a Herculaneum scroll that nobody has read. All of the work is done on one MacBook Pro by a newcomer to the command line, with an AI assistant writing the scripts, analysing the output and keeping this record.
 
-**Where things stand on 2026-12-15, after 19 days:**
+**Where things stand on 2026-12-20, after 24 days:**
 
 - **No legible letters have been found.**
 - The full pipeline runs on the Mac and is verified against a scroll with known letters. Four independent ink-detection models are installed and checked.
 - All 17 eligible scrolls have had at least a first look. One was searched in depth and gave nothing (PHerc. 0813, about 1,150 patches). Twelve were set aside after a first scout. One could not be traced with our method.
-- **One scroll, PHerc. 0257, has a strong candidate.** Eight patches pass every test we have for telling ink from papyrus structure. The best shows four rows of letter-sized strokes about 5 mm apart. Set beside the same model's output on known letters, it has the same character. We can point to about five distinct stroke shapes in 2.3 cm². The prize asks for ten legible letters in 4 cm².
+- **One scroll, PHerc. 0257, has a strong candidate.** Of 2,487 patches, 31 have been taken through the full tests and 29 pass every written threshold: four models agree, in one depth direction only, in a layer about 0.1 mm thick. They fall in three separate parts of the scroll. The first shows four rows of letter-sized strokes about 5 mm apart. The second, about 8 cm away in the scan, holds the crispest shapes so far: a stepped stroke and a closed loop on one patch, and on another a group of three letter-sized shapes side by side. A close look on 2026-12-20 found gaps in the papyrus inside two of those three shapes, so their outlines may be set partly by where sheet survives (section 6.7).
 - Two weaker candidates exist, on PHerc. 0125 and PHerc. 0483A.
 - A side result: the project's first contribution to the challenge's open-source code, a pull request documenting how to build the tools on macOS.
 
-**What remains:** make the strokes on PHerc. 0257 readable, or have them read by someone qualified, and build the controls a submission requires. The deadline is 2027-06-25.
+**What remains:** the limit is no longer finding ink-like marks; it is that the strokes are too soft to read. The work ahead is to make them readable, or have them read by someone qualified, and to build the controls a submission requires. The deadline is 2027-06-25.
 
 ---
 
@@ -135,19 +137,19 @@ We can now find ink-like signal and tell it apart from papyrus structure with so
 - Built the challenge's Python tools and the VC3D desktop application from source on macOS 27 and Apple Silicon, after the published instructions failed in three ways and the released application crashed on launch.
 - Ran published ink models on the Apple GPU: a whole known segment in 1 min 38 s, against 7 min 4 s on CPU.
 - Wrote about 50 scripts covering search, scouting, quality gating, cross-checking, depth testing, combining models, ranking and reporting, all with pause and stop controls.
-- Built an accessible local viewer for inspecting patches, as a Mac application.
+- Built an accessible local viewer for inspecting patches, as a Mac application; extended on 2026-12-20 to PHerc. 0257 with search by patch number.
 
 **Method**
 - An automatic pipeline: grow a surface patch, render it, test whether it is really papyrus sheet, run ink detection in both depth directions, rank, inspect.
 - A texture-based quality gate that replaced a geometric one after the first search proved invalid.
-- A battery of six tests for a candidate mark, each added after a specific false alarm (section 5.5).
+- A battery of seven tests for a candidate mark, each added after a specific false alarm (section 5.5).
 - A scouting method that gives a first look at a new scroll in under an hour, and a whole-night loop that covered eleven scrolls in under seven hours.
 
 **Results**
 - A positive control: known letters on PHerc. 0139 are recovered through our own rendering.
 - A clean negative on PHerc. 0813 from three models over about 1,150 patches.
 - A survey of every eligible scroll.
-- A strong candidate on PHerc. 0257, with a figure in the form the prize requires.
+- A strong candidate on PHerc. 0257: 29 patches confirmed in three written areas, with a figure in the form the prize requires for the first area.
 
 **Learning**
 - Three training exercises that demonstrated, on our own hardware, why a falling training loss proves nothing and why held-out validation is required.
@@ -161,7 +163,7 @@ We can now find ink-like signal and tell it apart from papyrus structure with so
 |---|---|
 | PHerc. 0813 | about 1,150 |
 | PHerc. 0125 | 1,435 |
-| PHerc. 0257 | 816 |
+| PHerc. 0257 | 2,487 |
 | Thirteen others (first scouts) | 217 in total |
 
 ---
@@ -172,7 +174,7 @@ We can now find ink-like signal and tell it apart from papyrus structure with so
 
 | Item | Detail |
 |---|---|
-| Machine | MacBook Pro M5, 18 cores (6 performance, 12 efficiency), 128 GB RAM, macOS 27; 1.7 TB free on 2026-12-14 |
+| Machine | MacBook Pro M5, 18 cores (6 performance, 12 efficiency), 128 GB RAM, macOS 27; 1.4 TB free on 2026-12-20 |
 | Upstream code | `~/Projects/villa` (clone of `ScrollPrize/villa`, branch `docs/ink-tutorial-macos-note`) |
 | Python | `cd ~/Projects/villa/vesuvius && uv run --extra models python …` (add `--with zarr` to read volumes) |
 | Surface tools | `vc_grow_seg_from_seed`, `vc_render_tifxyz` in `~/Projects/villa/volume-cartographer/build-macos/bin`; VC3D desktop viewer |
@@ -233,14 +235,28 @@ A mark is treated as ink-like only if it passes all of these. Each was added aft
 | Same mark in separately grown patches, compared after aligning them by 3D position | An artefact of one tracing |
 | Not parallel to the fibre directions in the bare scan (share of stroke pixels within 15° of the local fibre, against 17% by chance) | Papyrus weave |
 | Ink on the same physical face in every patch of a sheet: patches reading in opposite directions must face opposite ways | A response unrelated to the written surface |
+| Close-range gap check (added 2026-12-20): the bare scan in a window about 3 mm across, at five depths through the sheet, set beside the ink picture at the same scale | A "letter shape" whose outline or enclosed centre is really the edge of a hole or a missing flake of papyrus. A model cannot respond where there is no sheet, so gaps carve shapes out of any response |
 
 Ranking by bright area alone favours weave and blotches. Shape, and the tests above, are needed.
+
+**Written thresholds for "confirmed" (set down 2026-12-20).** Until this revision the first three tests were judged from printed numbers case by case, and the running count drifted by one. A patch is now counted as confirmed only if all of these hold, measured at the pixels where reader-v3 exceeds 0.75:
+
+| Measure | Threshold |
+|---|---|
+| Each of `ink_9um` seed 42, seed 43 and dense_native, mean in the direction with ink | at least 0.50 |
+| The same three, direction with ink minus the other direction | at least 0.10 |
+| Hecate, mean in the direction with ink | at least 0.40 |
+| Depth sweep in the direction with ink: highest of nine windows | at least 0.70 |
+| Depth sweep: the higher of the two outermost windows | at most 0.50 |
+| Depth sweep in the other direction: highest window | below 0.50 |
+
+The check is `scripts/confirm_tested.py`, run on Claude's side; it writes `scout/<scroll>/tested.csv`, one row per tested patch with every number above. The thresholds were chosen after seeing the data, to match the judgments already made, so they make the count reproducible; they are not an independent validation. "Confirmed" means ink-like by these tests. It does not mean read. The fibre-angle, crack and repeat tests are applied separately and are recorded per patch in section 6.7.
 
 ### 5.6 Scouting, combining and inspecting
 
 - **Scouting.** `scripts/scout.sh <scroll>` reads the scan and prediction names from a saved listing, downloads the scroll's surface data if absent (13 to 19 GB), grows 24 patches at random, keeps those that pass the texture gate, grows 24 more outward from the keepers, and runs reader-v3 in both directions. `scripts/scout-night.sh` repeats expansion rounds until a time limit.
 - **Combined picture.** `scripts/ensemble.sh` runs reader-v3, the two standard models and dense_native at five depths around the ink layer, with 0.75 tile overlap and mirror averaging, in the direction that showed ink (about 37 minutes per patch). The 20 pictures are contrast-stretched per model and averaged.
-- **Inspection.** The Scroll Patch Viewer (`/Applications/Scroll Patch Viewer.app`, local only) shows each patch with a depth slider, pan and zoom, contrast controls, model overlays, a letter-size reference box and exportable marks. It is keyboard-accessible with labelled controls and visible focus. Training pages show real letters so the eye learns what ink looks like. A second local viewer covers the PHerc. 0125 patches.
+- **Inspection.** The Scroll Patch Viewer (`/Applications/Scroll Patch Viewer.app`, local only) shows each patch with a depth slider, pan and zoom, contrast controls, model overlays, a letter-size reference box and exportable marks. It is keyboard-accessible with labelled controls and visible focus. Training pages show real letters so the eye learns what ink looks like. A second local viewer covers the PHerc. 0125 patches. Since 2026-12-20 the viewer also holds PHerc. 0257 patches (every tested patch and the 30 strongest untested ones; `scripts/build_viewer_scout.py` adds more), with a scroll selector, a "Find patch number" box that accepts one or several full or partial numbers, an overlay for each model, a Mirror switch that turns forward-reading patches the right way round, and an ink-only view. It is opened the same way as before.
 
 ---
 
@@ -297,9 +313,42 @@ Limits: no letter can be named; a 37.8 cm² patch centred on it shows no lines o
 
 ### 6.7 PHerc. 0257: strong candidate (confidential)
 
-Scouting: 19 patches from the first scout, 816 after two nights. Twenty patches exceed 1% high-confidence area. Apart from one blotch, none is bright in both depth directions.
+Scan: 9.362 µm, the only scan published for this scroll. Scouting: 19 patches from the first scout, 816 by 2026-12-12, 2,487 by 2026-12-20 after five further runs (four nights and one day at half strength).
 
-Eight patches have passed the four-model check and the depth sweep. Typical figures at the marks: standard models 0.55 to 0.73 against a background of 0.32 to 0.37; dense_native 0.67 to 0.73 against 0.38 to 0.41; Hecate 0.49 to 0.74 against 0.04 to 0.05; depth profile 0.30, rising to 0.77 to 0.80 at the surface, back to 0.30 to 0.34.
+**Tested patches (2026-12-20).** 31 patches have been taken through the four-model check and the depth sweep. Against the thresholds in section 5.5, 29 are confirmed and 2 are not. Across the 29, at the marks: `ink_9um` seed 42 reads 0.53 to 0.73 and seed 43 0.58 to 0.71; dense_native 0.63 to 0.74; Hecate 0.44 to 0.77; the depth profile peaks at 0.76 to 0.80 and falls to 0.28 to 0.44 at the outermost windows; the other direction never exceeds 0.40 at any depth. The two that fail: 094017500 (forward), where the three models are not clearly one-sided (0.44 to 0.49 in the other direction); and 014314422 (reversed), where one model reads 0.49 against a threshold of 0.50 and every other measure passes. Earlier chat reports counted 014314422 as a pass and had miscounted the earlier patches by one; their running totals (14, 21, 25, 29) are superseded by `tested.csv`.
+
+**Three written areas.** The confirmed patches fall in three separate parts of the scan (coordinates in voxels; distances are straight lines in the scan, not along the sheet):
+
+| Area | Approximate position (x, y, z) | Patches | Character |
+|---|---|---|---|
+| First ("rows") | 3,600 to 4,800; 3,300 to 5,000; z 12,200 to 15,500 | 22 | Rows of letter-sized strokes; the largest and best-covered area, about 31 mm long in z |
+| Second | 4,100 to 4,700; 3,700 to 5,400; z 4,400 to 5,300 | 4 | The crispest shapes so far, about 8 cm from the first area |
+| Third | 3,700 to 4,500; 2,600 to 3,400; z 9,900 to 10,700 | 3 | Compact arch-like and angular strokes; first seen 2026-12-17 |
+
+The second area was first noticed on 2026-12-16, but patch 022550034, confirmed on 2026-12-11 with a T-shaped stroke, already lay in it; its position was not looked at then.
+
+**Second area in detail.**
+- *Patch 071514868 (forward).* Two crisp shapes in the mirrored close-up: a stepped angular stroke 2.9 by 1.2 mm and a closed, roughly triangular loop 1.4 by 1.7 mm. Fibre angle 21% within 15° (chance 17%). Repeats in two separately grown patches at 0.76 and 0.84. Fine crack lines run under the loop in the bare scan. In the combined picture (four models, five depths) both shapes survive on a much cleaner background.
+- *Patch 221005325 (forward), 4 mm away.* **Corrected in revision 1.6: see "Close-range check" below; the sheet is not undamaged at this scale.** Three compact shapes on one line, just above a damaged band: an upright stroke with a bar across its top, about 2.7 mm tall; a short separate stroke; and a triangle about 2.4 mm tall with a closed centre. Fibre angle 21%. All three survive the combined picture, slightly softer than in the single-model picture; agreement between pairs of models there is 0.40 to 0.86. As a guess only, the first resembles tau or gamma and the triangle delta or alpha. This is Claude's reading of a blurred picture and is not a reading.
+- *Patch 032642133 (reversed).* Passes, least cleanly: dense_native also responds in the other direction (0.58) and the layer fades more slowly (0.44 at the edge).
+
+**Close-range check of Philip's marks (2026-12-20).** Philip marked four spots on patch 221005325 and two on the rows patch in the viewer. For each, the bare scan was cut out in a 2.8 mm window at layers 11, 14, 15, 16 and 19 of 28 and set beside the ink pictures (`crosscheck/marks-221005325.jpg`, `marks-215935698.jpg`, `marks-scan-layers.jpg`).
+
+| Mark | What the models say there | What the scan shows there |
+|---|---|---|
+| 221005325 mark 1 (the upright with a bar) | All four respond (0.62 to 0.66; Hecate 0.50); thin layer (0.27, 0.68, 0.25); other direction 0.25 | Dark vertical gaps in the sheet at every depth, beside and below the bar. The dark space under the bar in the ink picture lines up with a gap |
+| 221005325 mark 2 (the triangle) | Three respond (0.62 to 0.69); Hecate does not (0.09); the layer fades slowly on one side; other direction up to 0.48 | A dark, roughly triangular gap bounded by a crack, at every depth. The "closed centre" of the triangle lines up with it |
+| 221005325 mark 3 | Three of four respond; seed 42 does not (0.36) | Mostly continuous sheet with a fine crack. The response is a round blob, not a stroke |
+| 221005325 mark 4 | No model responds (0.28 to 0.39; Hecate 0.00) | Regular weave with bright specks, which are dense particles. Not ink by any test |
+| Rows patch marks 1 and 2 (bottom edge) | reader-v3 strong; others mixed (Hecate 0.15 and 0.62) | Torn, crumpled sheet with a wide gap across the window. Outside the rows used in the candidate figure; unreliable ground |
+
+Reading of this: the response on patch 221005325 is still one-sided and confined to a thin layer, and the other depth direction, which sees the same gaps, shows no shapes, so gaps alone do not produce it. But the *shapes*, the bar over an upright and the triangle with a closed centre, cannot be taken as letter forms, because their outlines coincide with where papyrus is missing. The coarse crack check of 2026-12-19 (9.5 mm windows, one averaged depth) had called this sheet clean; it was too coarse to see gaps of 0.3 to 1 mm. The same close-range check is owed on patch 071514868 (stepped stroke and loop) and on the rows of the first area before any shape there is described as a letter form.
+
+**Third area.** Patch 055646203 (reversed): three arch-like shapes in a row, mostly on clean sheet with fine cracks nearby; fibre angle 22%; repeats in one neighbour at 0.56 on a 13% overlap, a weaker repeat than in the first area. Patches 122817720 and 155127042, confirmed 2026-12-20, lie 10 mm away.
+
+**Checks still owed on the newer patches.** The fibre-angle test has been run on the seven patches tested on 2026-12-18 (20% to 23% within 15°, all pass) and a coarse crack check by eye: four have their marks on clean sheet; on 042214666, 051942816 and 221109671 some marks sit on or beside a crack and are discounted. The repeat test has been run on only one of those seven. None of the eight patches confirmed on 2026-12-19 and 12-20 has had the fibre, crack or repeat test.
+
+**First area: the patches described in revision 1.4.**
 
 | Patch (last 9 digits) | What it shows | Extra tests |
 |---|---|---|
@@ -309,6 +358,10 @@ Eight patches have passed the four-model check and the depth sweep. Typical figu
 | 094915317, forward | Hooks and curved strokes | Depth only |
 | 211540273, 042639213, 022550034, reversed | Chain of curved strokes; wavy stroke with dots; T-shaped stroke | Four models and depth |
 | 005755047, 231038691, reversed | Dense short strokes; a few hooks | Four models and depth |
+| 045027107, forward | The rows patch seen again from a separate tracing | Correlation 0.88 with the rows patch |
+| 052934987, forward | A neighbouring layer under 1 mm from the rows | Repeats in three patches, 0.73 to 0.84. Two strokes cross a crack and are discounted |
+
+(Patch 022550034 in the row above lies in the second area, not the first.)
 
 Further findings:
 - **Same face.** Across six patches on the sheet, those reading forward face the opposite way from those reading in reverse (surface normals agree at −0.96 to −1.00 and +0.99 to +1.00). The ink is on one physical face.
@@ -321,10 +374,12 @@ Limits:
 - The flat region is small. In a 39.4 cm² patch centred on the rows, only about 20 by 25 mm is woven sheet; the rest is torn and swirled layers with no response.
 - Repeats across tracings read the same scan data twice. They rule out a tracing artefact, not a scan artefact.
 - All four models share training data, so they can share a blind spot.
+- More confirmed patches have not made anything more readable. From 8 to 29 confirmed patches the pictures stayed equally soft.
+- Scouting is not aimed. Of the 18 strongest patches from the night of 2026-12-19, all were near the first area and none near the second, where the best shapes are.
 
 ### 6.8 Two methods that did not help (2026-12-11)
 
-- **Wide patch.** A 39.4 cm² patch grown in 17 minutes confirmed the rows and showed no lines of writing: the tracer leaves the sheet where the papyrus is disturbed. The same happened on PHerc. 0125.
+- **Wide patch.** A 39.4 cm² patch grown in 17 minutes confirmed the rows and showed no lines of writing: the tracer leaves the sheet where the papyrus is disturbed. The same happened on PHerc. 0125. A second wide patch, grown on 2026-12-17 from a point on the surface of patch 071514868 in the second area (41.7 cm²), failed outright: both models show a starburst of radial streaks, the sign that the tracer cut across layers, and neither shape from the small patch is visible. Wide growth is withdrawn.
 - **Stitched map.** Forty-six small patches were placed in one frame by 3D position. The map shows response filling the flat region and little outside it, but strokes are smeared to about twice their width. Placement is good to roughly 0.5 mm, too coarse to align letter strokes. Single patches remain the sharpest pictures.
 
 ### 6.9 First look at every other scroll (confidential)
@@ -347,6 +402,8 @@ Each scroll had one scout of up to 48 patches. A first scout is a small sample: 
 | 1218 | 19 | Faint grid, blobs | Set aside |
 | 1545 | 12 | Haze | Set aside |
 
+Scan resolution of the volume each scout used, from the listing of 2026-12-07: 9.362 µm for PHerc. 0191, 0358, 0826, 1203 and 1545 (and for 0125, 0257 and 0813); 8.640 µm for PHerc. 0175A, 0175B, 0268, 0483A, 0483B, 0490A, 0490B and 1218 (and for 0800). PHerc. 1203 is the only eligible scroll with a second, finer scan (2.403 µm).
+
 Two patches were taken through the four-model check and the depth sweep:
 - **PHerc. 0483A, patch 222851179, forward.** Three models agree clearly and a fourth weakly; one direction only. The depth profile rises sharply at the surface (0.27 to 0.78) but fades slowly on the deep side, so the layer is not thin as on PHerc. 0257. A cross-shaped mark shows in reader-v3 only. Weak candidate.
 - **PHerc. 0483B, patch 230315770, forward.** Fails: Hecate barely responds, the reverse direction is also raised, and the bright blobs persist through every depth window, which points to dense particles.
@@ -362,19 +419,46 @@ We considered training a model on its own confident marks from the candidate scr
 ### 7.1 Open questions
 
 1. **Is the PHerc. 0257 candidate readable by an expert?** We can show rows of letter-sized strokes; we cannot name letters. Whether and when to seek the organisers' view is Philip's decision.
-2. **Can the strokes be made finer?** Combining models and depths cleans the background only. Untried: Hecate inside the combined picture, more depths (the winners used 31), and a surface fitted more closely to the sheet.
-3. **Can we follow one sheet further than 20 mm?** Two wide patches left the sheet where the papyrus is disturbed. The winners used a different tool for whole windings.
+2. **Can the strokes be made finer?** This is now the main question. Combining four models at five depths cleans the background only, on three patches in two areas. Untried: Hecate inside the combined picture, more depths (the winners used 31), and a surface fitted more closely to the sheet. There is no finer scan of this scroll to turn to.
+3. **Can we follow one sheet further than 20 mm?** Three wide patches left the sheet or cut across layers. The winners used a different tool for whole windings. Our route is now many ordinary patches placed side by side (section 7.2, part A).
 4. **Why is our render weaker than the organisers' for the standard model?**
 5. **Would the 2.4 µm scan of PHerc. 1203 change the picture there?** Not tried; our models are built for about 9 µm.
 6. **What would count as a control?** The swirled regions around the flat sheet give no response, which is a start, not a control.
 
 ### 7.2 Plan
 
+Revised 2026-12-20. Broad scout nights on PHerc. 0257 stop: they add confirmed patches of the same softness, mostly in the first area. Effort moves to the second area, in two parts. Each step is tested small by day and looked at before it is used at night.
+
+**Part A. Aim the scout at the second area.**
+
+How the scout chooses places now: the growing tool picks its own starting points, at random or on the edge of any existing patch, so we cannot steer it. It can, though, be given an exact starting point, which is how single patches have been placed. The plan uses that.
+
+| Step | What | Load | Passes if |
+|---|---|---|---|
+| A1 | New script `scout-near.sh <scroll> <patch> …`: take points near the rim of the named patches (read from their own surface grids, so they lie on the sheet), grow an ordinary 50-generation patch from each, render, apply the texture gate, run reader-v3 both ways, all into the usual scout folders | None to write | Reviewed before running |
+| A2 | Day test: 8 starting points around patches 071514868 and 221005325 | 6 CPU workers and GPU, about 20 minutes | At least half the patches pass the texture gate and overlap their parent; pictures looked at |
+| A3 | If A2 passes: one night aimed at the second area, growing outward ring by ring from each new keeper | 12 CPU workers and GPU, overnight | More than the present 4 confirmed patches there; the shapes on 221005325 seen again in a separate tracing |
+| A4 | Same for the third area | As A3 | As A3 |
+
+Risk: explicit starting points failed once before (1,544 blank patches on 2026-12-02), because those points were not on a sheet. Here every point is read from a patch that passed the gate, and A2 exists to catch a repeat.
+
+**Part B. Sharper pictures of the second area.** Three changes, cheapest first, each judged on patch 221005325 and on the known letters of the control (PHerc. 0139 w035) run the same way. A change is kept only if the control's letters get sharper too; a change that sharpens our candidate but not the control is treated as an artefact.
+
+| Step | What | Load | Why it might help |
+|---|---|---|---|
+| B1 | Local best depth: from the nine depth pictures we already have, find for each 1 mm neighbourhood the depth where the response peaks, and build the picture from that depth instead of one depth for the whole patch | None on the Mac; computed from existing files | If the traced surface wanders in and out of the 0.1 mm ink layer, a single depth blurs or misses strokes |
+| B2 | Finer depth steps: the combined picture at every layer within ±6 of the peak (13 depths, not 5), still four models | GPU, about 1.5 to 2 hours per patch | The ink layer is thinner than our present step of 3 layers |
+| B3 | Hecate in the combined picture at the same depths | GPU, about 2 to 3 hours per patch | Hecate is the strictest model and has the cleanest background (0.02 to 0.05) |
+| B4 | A better-fitted surface: re-render the patch along the local best depth found in B1, then rerun the models | 4 CPU cores and GPU, about 1 hour | Removes the blur at its source; only worth doing if B1 shows the surface wanders |
+
+Caution on B1: picking the best depth at each place also picks the best noise. It is judged against the other depth direction, which holds no ink and must stay dark under the same treatment.
+
+**Standing items.**
+
 | Step | Purpose | Load |
 |---|---|---|
-| Further scout nights on PHerc. 0257 | More single patches on the written sheet; a sharper one may exist | Overnight, 12 CPU workers and GPU |
-| Extend the combined picture: add Hecate, more depths | Test whether strokes sharpen with the winners' full recipe | GPU, a few hours per patch |
-| Better-fitted surface on the flat region | Remove blur caused by the surface wandering within the ink layer | To be designed |
+| Close-range gap check on every described shape | Patch 071514868, the rows of the first area, the third area; decides which shapes are worth sharpening at all, so it comes before part B | Claude's side, none on the Mac |
+| Finish the owed checks | Fibre, crack and repeat tests on the 15 patches tested since 2026-12-18 | Claude's side, none on the Mac |
 | False-positive control | Run the identical pipeline on a region known to be blank and on a mirrored or shuffled input | GPU, about an hour |
 | Held-out validation | Show the method recovers known letters it was not tuned on | GPU, about an hour |
 | Package the method | Written instructions and a recording, as the prize requires | No compute |
@@ -442,6 +526,18 @@ Dated entries, oldest first. Each ends with what was learned where there was a l
 
 **2026-12-15. Record rewritten** as revision 1.4, limited to this project.
 
+**2026-12-15 to 12-16. A second place.** Three more patches near the rows passed every test; one was the rows patch itself, found again by a separate tracing. Then a patch with two crisp shapes, a stepped stroke and a closed loop, turned out to lie about 8 cm from the rows. The scroll has writing-like marks in more than one place. Philip asked whether the next job could be started for him overnight; it cannot, so he pasted a one-line wait loop that started it when the running job ended. *Learned: look at where a patch is, not only at what it shows.*
+
+**2026-12-17. A wide patch that failed, and nine new leads.** The link to the Mac was down at the morning check, so the wide-patch command was held back until a starting point could be read from the patch's own files. Grown that evening, the wide patch was a starburst: the tracer cut across layers. The night's scout gave nine one-sided first looks. Seven were tested; six pass the thresholds written down three days later and one misses by 0.01. One of the six is in a third place.
+
+**2026-12-18, night. A decimal point.** The overnight chain was given 6.5 hours for the scout. The script accepts whole numbers only, and the Mac sat idle from 12:56 am. The risk had been flagged in the same message that contained the mistake. *Learned: a risk worth mentioning is a risk worth removing.*
+
+**2026-12-19. Three shapes on clean sheet.** The crack check, promised twice and delayed, showed that one second-area patch carries three letter-sized shapes side by side on undamaged papyrus. A day scout at half strength recovered the lost night and added support for the third area.
+
+**2026-12-20. Counting properly, and a change of plan.** The combined picture kept all three shapes. Written thresholds replaced case-by-case judgment: 31 tested, 29 confirmed, and the running totals reported in chat had been one too low. A patch confirmed nine days earlier turned out to lie in the second area unnoticed. All 18 of the night's strongest patches were near the rows, none near the better shapes. Philip agreed to stop broad scouting and aim at the second area and at sharper pictures. He asked to look at the patches himself by number; the viewer had held only PHerc. 0813 since 3 December and was extended the same day. *Learned: when the count of findings rises and the quality does not, the search has stopped being the constraint.*
+
+**2026-12-20, afternoon. Philip's marks, and a withdrawn claim.** Within minutes of the viewer update Philip marked spots on the best second-area patch and pasted them. Cutting the bare scan out at close range under each mark showed gaps in the papyrus inside the two shapes just described as sitting on undamaged sheet: the triangle's closed centre is a hole. The response is still one-sided and thin, but the shapes are not evidence of letters. Revision 1.5 was corrected the same day. *Learned: a check done at the wrong scale is not a check. Look at a stroke at the size of a stroke; and the investigator's own eye on the raw scan found in minutes what four models and six tests had not been asked.*
+
 ---
 
 ## 9. Standing rules
@@ -472,7 +568,7 @@ Dated entries, oldest first. Each ends with what was learned where there was a l
 The prize rules require that a discovery is not made public before the organisers announce it.
 
 - The repository is private. Nothing goes in Discord, GitHub issues or articles. The viewers are local only.
-- No scroll's standing may be given outside this record: not which scroll is a candidate, which were set aside, or which patches or regions look promising. As of revision 1.4 that covers sections 6.6 to 6.9.
+- No scroll's standing may be given outside this record: not which scroll is a candidate, which were set aside, or which patches or regions look promising. As of revision 1.5 that covers sections 6.6 to 6.9, the plan in section 7.2, and the entries in section 8 from 2026-12-07 onward.
 - This holds until the organisers announce a result or the candidate is abandoned.
 
 ---
@@ -492,7 +588,8 @@ Candidate themes: a command-line newcomer building scientific software on a Mac;
 | Purpose | Command |
 |---|---|
 | Scout a scroll (under an hour) | `bash ~/Projects/vesuvius-mac/scripts/scout.sh <scroll> [random] [expansion] [workers]` |
-| Overnight scout of one scroll | `bash ~/Projects/vesuvius-mac/scripts/scout-night.sh <scroll> <hours>` |
+| Overnight scout of one scroll | `bash ~/Projects/vesuvius-mac/scripts/scout-night.sh <scroll> <hours> [per-round] [workers]` (whole hours only; by day use `8 24 6`) |
+| Start a job when the running one ends | `while pgrep -f "scripts/<running-script>" >/dev/null; do sleep 30; done; <next command>` |
 | Scout several scrolls in turn | `for s in <scroll> <scroll> …; do [ -e ~/Projects/vesuvius-mac/search/SUSPEND ] && break; bash ~/Projects/vesuvius-mac/scripts/scout.sh $s 24 24 12; done` |
 | Cross-check with the other three models | `bash ~/Projects/vesuvius-mac/scripts/crosscheck.sh <scroll> <suffix>:<fwd-or-rev> …` |
 | Depth sweep | `bash ~/Projects/vesuvius-mac/scripts/depth.sh <scroll> <suffix> …` |
@@ -505,6 +602,9 @@ Candidate themes: a command-line newcomer building scientific software on a Mac;
 | PHerc. 0813 search (closed) | `bash ~/Projects/vesuvius-mac/scripts/search-expand.sh 5000 9.5 12 4` |
 | Keep the old nightly job off | `launchctl bootout "gui/$(id -u)/com.cognexsys.vesuvius-search"; launchctl disable "gui/$(id -u)/com.cognexsys.vesuvius-search"` |
 | Install the viewer app | `bash ~/Projects/vesuvius-mac/scripts/install-viewer-app.sh` |
+| Open the viewer | Scroll Patch Viewer in Applications, or `open ~/Projects/vesuvius-data/viewer/index.html` |
+| Add tested and listed scout patches to the viewer (Claude's side) | `python scripts/build_viewer_scout.py <scout-root> <viewer-dir>` |
+| Recount tested patches against the thresholds (Claude's side) | `python scripts/confirm_tested.py <scroll>` → `scout/<scroll>/tested.csv` |
 
 Data layout for scouting: `~/Projects/vesuvius-data/scout/<scroll>/{segments,volumes,ink-reader3,rejected-segments,depth,crosscheck,ensemble,big}`; control files in `~/Projects/vesuvius-mac/search/scout/<scroll>/`.
 
