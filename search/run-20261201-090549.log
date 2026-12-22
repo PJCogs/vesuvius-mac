@@ -1,0 +1,149 @@
+09:05:49 start: up to 200 patches, 3 h, 4 grow workers, 3 ink workers, 50 generations
+09:05:49 batch 1: growing 4 patches
+09:08:18 batch 1: 4 new patches; rendering
+09:09:24 batch 1 collected (no ink step): 4 of 200 this run; 8 patches, 8 rendered volumes in total
+09:09:24 batch 2: growing 4 patches
+09:12:41 batch 2: 4 new patches; rendering
+09:13:48 batch 2 collected (no ink step): 8 of 200 this run; 12 patches, 12 rendered volumes in total
+09:13:48 batch 3: growing 4 patches
+09:17:32 batch 3: 4 new patches; rendering
+09:18:51 batch 3 collected (no ink step): 12 of 200 this run; 16 patches, 16 rendered volumes in total
+09:18:51 batch 4: growing 4 patches
+09:22:04 batch 4: 4 new patches; rendering
+09:23:10 batch 4 collected (no ink step): 16 of 200 this run; 20 patches, 20 rendered volumes in total
+09:23:10 batch 5: growing 4 patches
+09:25:41 batch 5: 4 new patches; rendering
+09:26:29 batch 5 collected (no ink step): 20 of 200 this run; 24 patches, 24 rendered volumes in total
+09:26:29 batch 6: growing 4 patches
+09:30:02 batch 6: 4 new patches; rendering
+09:31:18 batch 6 collected (no ink step): 24 of 200 this run; 28 patches, 28 rendered volumes in total
+09:31:18 batch 7: growing 4 patches
+09:36:07 batch 7: 4 new patches; rendering
+09:37:07 batch 7 collected (no ink step): 28 of 200 this run; 32 patches, 32 rendered volumes in total
+09:37:07 batch 8: growing 4 patches
+09:40:56 batch 8: 4 new patches; rendering
+09:42:11 batch 8 collected (no ink step): 32 of 200 this run; 36 patches, 36 rendered volumes in total
+09:42:11 batch 9: growing 4 patches
+09:44:52 batch 9: 4 new patches; rendering
+09:46:09 batch 9 collected (no ink step): 36 of 200 this run; 40 patches, 40 rendered volumes in total
+09:46:09 batch 10: growing 4 patches
+09:49:38 batch 10: 4 new patches; rendering
+09:50:57 batch 10 collected (no ink step): 40 of 200 this run; 44 patches, 44 rendered volumes in total
+09:50:57 batch 11: growing 4 patches
+09:54:00 batch 11: 4 new patches; rendering
+09:55:02 batch 11 collected (no ink step): 44 of 200 this run; 48 patches, 48 rendered volumes in total
+09:55:02 batch 12: growing 4 patches
+09:58:15 batch 12: 4 new patches; rendering
+09:59:31 batch 12 collected (no ink step): 48 of 200 this run; 52 patches, 52 rendered volumes in total
+09:59:31 batch 13: growing 4 patches
+10:02:42 batch 13: 4 new patches; rendering
+10:03:50 batch 13 collected (no ink step): 52 of 200 this run; 56 patches, 56 rendered volumes in total
+10:03:50 batch 14: growing 4 patches
+10:07:11 batch 14: 4 new patches; rendering
+10:08:14 batch 14 collected (no ink step): 56 of 200 this run; 60 patches, 60 rendered volumes in total
+10:08:14 batch 15: growing 4 patches
+10:11:44 batch 15: 4 new patches; rendering
+10:12:57 batch 15 collected (no ink step): 60 of 200 this run; 64 patches, 64 rendered volumes in total
+10:12:57 batch 16: growing 4 patches
+10:17:08 batch 16: 4 new patches; rendering
+10:18:14 batch 16 collected (no ink step): 64 of 200 this run; 68 patches, 68 rendered volumes in total
+10:18:14 batch 17: growing 4 patches
+10:21:28 batch 17: 4 new patches; rendering
+10:22:41 batch 17 collected (no ink step): 68 of 200 this run; 72 patches, 72 rendered volumes in total
+10:22:41 batch 18: growing 4 patches
+10:28:10 batch 18: 4 new patches; rendering
+10:29:23 batch 18 collected (no ink step): 72 of 200 this run; 76 patches, 76 rendered volumes in total
+10:29:23 batch 19: growing 4 patches
+10:34:15 batch 19: 4 new patches; rendering
+10:35:59 batch 19 collected (no ink step): 76 of 200 this run; 80 patches, 80 rendered volumes in total
+10:35:59 batch 20: growing 4 patches
+10:40:14 batch 20: 4 new patches; rendering
+10:41:35 batch 20 collected (no ink step): 80 of 200 this run; 84 patches, 84 rendered volumes in total
+10:41:35 batch 21: growing 4 patches
+10:45:09 batch 21: 4 new patches; rendering
+10:46:11 batch 21 collected (no ink step): 84 of 200 this run; 88 patches, 88 rendered volumes in total
+10:46:11 batch 22: growing 4 patches
+10:49:15 batch 22: 4 new patches; rendering
+10:50:37 batch 22 collected (no ink step): 88 of 200 this run; 92 patches, 92 rendered volumes in total
+10:50:37 batch 23: growing 4 patches
+10:52:05 batch 23: 4 new patches; rendering
+10:53:14 batch 23 collected (no ink step): 92 of 200 this run; 96 patches, 96 rendered volumes in total
+10:53:14 batch 24: growing 4 patches
+10:55:21 batch 24: 4 new patches; rendering
+10:56:29 batch 24 collected (no ink step): 96 of 200 this run; 100 patches, 100 rendered volumes in total
+10:56:29 batch 25: growing 4 patches
+10:57:48 batch 25: 4 new patches; rendering
+10:59:05 batch 25 collected (no ink step): 100 of 200 this run; 104 patches, 104 rendered volumes in total
+10:59:05 batch 26: growing 4 patches
+11:00:28 batch 26: 4 new patches; rendering
+11:02:18 batch 26 collected (no ink step): 104 of 200 this run; 108 patches, 108 rendered volumes in total
+11:02:18 batch 27: growing 4 patches
+11:03:28 batch 27: 4 new patches; rendering
+11:04:51 batch 27 collected (no ink step): 108 of 200 this run; 112 patches, 112 rendered volumes in total
+11:04:51 batch 28: growing 4 patches
+11:06:15 batch 28: 4 new patches; rendering
+11:07:29 batch 28 collected (no ink step): 112 of 200 this run; 116 patches, 116 rendered volumes in total
+11:07:29 batch 29: growing 4 patches
+11:08:46 batch 29: 4 new patches; rendering
+11:10:07 batch 29 collected (no ink step): 116 of 200 this run; 120 patches, 120 rendered volumes in total
+11:10:07 batch 30: growing 4 patches
+11:11:18 batch 30: 4 new patches; rendering
+11:12:15 batch 30 collected (no ink step): 120 of 200 this run; 124 patches, 124 rendered volumes in total
+11:12:15 batch 31: growing 4 patches
+11:14:22 batch 31: 4 new patches; rendering
+11:15:18 batch 31 collected (no ink step): 124 of 200 this run; 128 patches, 128 rendered volumes in total
+11:15:18 batch 32: growing 4 patches
+11:16:35 batch 32: 4 new patches; rendering
+11:17:44 batch 32 collected (no ink step): 128 of 200 this run; 132 patches, 132 rendered volumes in total
+11:17:44 batch 33: growing 4 patches
+11:18:59 batch 33: 4 new patches; rendering
+11:20:16 batch 33 collected (no ink step): 132 of 200 this run; 136 patches, 136 rendered volumes in total
+11:20:16 batch 34: growing 4 patches
+11:22:14 batch 34: 4 new patches; rendering
+11:23:19 batch 34 collected (no ink step): 136 of 200 this run; 140 patches, 140 rendered volumes in total
+11:23:19 batch 35: growing 4 patches
+11:24:53 batch 35: 4 new patches; rendering
+11:26:02 batch 35 collected (no ink step): 140 of 200 this run; 144 patches, 144 rendered volumes in total
+11:26:02 batch 36: growing 4 patches
+11:28:47 batch 36: 4 new patches; rendering
+11:29:57 batch 36 collected (no ink step): 144 of 200 this run; 148 patches, 148 rendered volumes in total
+11:29:57 batch 37: growing 4 patches
+11:32:50 batch 37: 4 new patches; rendering
+11:34:00 batch 37 collected (no ink step): 148 of 200 this run; 152 patches, 152 rendered volumes in total
+11:34:00 batch 38: growing 4 patches
+11:35:53 batch 38: 4 new patches; rendering
+11:37:13 batch 38 collected (no ink step): 152 of 200 this run; 156 patches, 156 rendered volumes in total
+11:37:13 batch 39: growing 4 patches
+11:39:15 batch 39: 4 new patches; rendering
+11:40:16 batch 39 collected (no ink step): 156 of 200 this run; 160 patches, 160 rendered volumes in total
+11:40:16 batch 40: growing 4 patches
+11:41:52 batch 40: 4 new patches; rendering
+11:42:35 batch 40 collected (no ink step): 160 of 200 this run; 164 patches, 164 rendered volumes in total
+11:42:35 batch 41: growing 4 patches
+11:44:12 batch 41: 4 new patches; rendering
+11:45:16 batch 41 collected (no ink step): 164 of 200 this run; 168 patches, 168 rendered volumes in total
+11:45:16 batch 42: growing 4 patches
+11:46:59 batch 42: 4 new patches; rendering
+11:48:16 batch 42 collected (no ink step): 168 of 200 this run; 172 patches, 172 rendered volumes in total
+11:48:16 batch 43: growing 4 patches
+11:49:45 batch 43: 4 new patches; rendering
+11:50:59 batch 43 collected (no ink step): 172 of 200 this run; 176 patches, 176 rendered volumes in total
+11:50:59 batch 44: growing 4 patches
+11:52:30 batch 44: 4 new patches; rendering
+11:53:32 batch 44 collected (no ink step): 176 of 200 this run; 180 patches, 180 rendered volumes in total
+11:53:32 batch 45: growing 4 patches
+11:55:17 batch 45: 4 new patches; rendering
+11:56:28 batch 45 collected (no ink step): 180 of 200 this run; 184 patches, 184 rendered volumes in total
+11:56:28 batch 46: growing 4 patches
+11:57:56 batch 46: 4 new patches; rendering
+11:59:05 batch 46 collected (no ink step): 184 of 200 this run; 188 patches, 188 rendered volumes in total
+11:59:05 batch 47: growing 4 patches
+12:00:35 batch 47: 4 new patches; rendering
+12:01:58 batch 47 collected (no ink step): 188 of 200 this run; 192 patches, 192 rendered volumes in total
+12:01:58 batch 48: growing 4 patches
+12:03:31 batch 48: 4 new patches; rendering
+12:04:41 batch 48 collected (no ink step): 192 of 200 this run; 196 patches, 196 rendered volumes in total
+12:04:41 batch 49: growing 4 patches
+12:06:20 batch 49: 4 new patches; rendering
+12:07:13 batch 49 collected (no ink step): 196 of 200 this run; 200 patches, 200 rendered volumes in total
+12:07:13 finished run: 196 patches attempted in 181 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/top-sheet.jpg

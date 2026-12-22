@@ -1,0 +1,37 @@
+13:54:44 first run: bringing in confirmed patches as starting points
+13:55:07 starting points: 131
+13:55:07 start v2: up to 12 patches, 1 h, 6 grow workers, 2 ink workers, keep patches with fibre >= 0.5
+13:55:07 batch 1: growing 6 patches from 131 confirmed patches
+13:59:04 batch 1: 5 of 6 new patches show papyrus fibre and are kept
+report: 136 patches, 136 smooth, 12 on the sheet
+   auto_grown_20261203122324298 smooth 51 0.622 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.532 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.524 2040x2040
+   auto_grown_20261203135514827 smooth 76 0.523 2040x2040
+   auto_grown_20261203135536239 smooth 56 0.506 2040x2040
+   auto_grown_20261203135518638 smooth 51 0.486 2040x2040
+   auto_grown_20261203122039163 smooth 71 0.481 2040x2040
+   auto_grown_20261203121628912 smooth 70 0.48 2040x2040
+14:38:35 batch 1 done: 6 grown this run, 5 kept; 136 confirmed patches in total
+14:38:35 batch 2: growing 6 patches from 136 confirmed patches
+14:42:54 batch 2: 4 of 6 new patches show papyrus fibre and are kept
+report: 140 patches, 140 smooth, 12 on the sheet
+   auto_grown_20261203122324298 smooth 51 0.622 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.532 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.524 2040x2040
+   auto_grown_20261203135514827 smooth 76 0.523 2040x2040
+   auto_grown_20261203135536239 smooth 56 0.506 2040x2040
+   auto_grown_20261203135518638 smooth 51 0.486 2040x2040
+   auto_grown_20261203122039163 smooth 71 0.481 2040x2040
+   auto_grown_20261203121628912 smooth 70 0.48 2040x2040
+14:47:20 batch 2 done: 12 grown this run, 9 kept; 140 confirmed patches in total
+report: 140 patches, 140 smooth, 12 on the sheet
+   auto_grown_20261203122324298 smooth 51 0.622 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.532 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.524 2040x2040
+   auto_grown_20261203135514827 smooth 76 0.523 2040x2040
+   auto_grown_20261203135536239 smooth 56 0.506 2040x2040
+   auto_grown_20261203135518638 smooth 51 0.486 2040x2040
+   auto_grown_20261203122039163 smooth 71 0.481 2040x2040
+   auto_grown_20261203121628912 smooth 70 0.48 2040x2040
+14:47:40 finished v2 run: 12 grown, 9 kept, in 52 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/v2/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/v2/top-sheet.jpg

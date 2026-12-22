@@ -1,0 +1,492 @@
+10:57:04 start: up to 2000 patches, 4 h, 6 grow workers, 2 ink workers, 50 generations
+10:57:05 re-rendering 62 smooth patches whose volumes are missing
+11:08:59 batch 1: growing 6 patches
+11:12:08 batch 1: 5 new patches; checking surface quality
+11:12:09 batch 1: 3 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+11:13:33 batch 1: ink detection (2 checkpoints x 2 directions)
+report: 728 patches, 79 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261201094229876 smooth 14.87 0.429 2040x2040
+   auto_grown_20261202023248401 smooth 14.91 0.429 2040x2040
+11:19:22 batch 1 done: 6 of 2000 patches this run; 730 patches in total
+11:19:22 batch 2: growing 6 patches
+11:21:42 batch 2: 5 new patches; checking surface quality
+11:21:42 batch 2: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+11:21:42 batch 3: growing 6 patches
+11:23:36 batch 3: 6 new patches; checking surface quality
+11:23:36 batch 3: 2 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:24:55 batch 3: ink detection (2 checkpoints x 2 directions)
+report: 730 patches, 81 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261201094229876 smooth 14.87 0.429 2040x2040
+   auto_grown_20261202023248401 smooth 14.91 0.429 2040x2040
+11:27:49 batch 3 done: 18 of 2000 patches this run; 741 patches in total
+11:27:49 batch 4: growing 6 patches
+11:29:29 batch 4: 5 new patches; checking surface quality
+11:29:30 batch 4: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+11:29:30 batch 5: growing 6 patches
+11:31:17 batch 5: 6 new patches; checking surface quality
+11:31:17 batch 5: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:31:17 batch 6: growing 6 patches
+11:32:36 batch 6: 6 new patches; checking surface quality
+11:32:36 batch 6: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:32:36 batch 7: growing 6 patches
+11:35:01 batch 7: 6 new patches; checking surface quality
+11:35:01 batch 7: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:35:01 batch 8: growing 6 patches
+11:36:58 batch 8: 5 new patches; checking surface quality
+11:36:58 batch 8: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+11:36:58 batch 9: growing 6 patches
+11:38:54 batch 9: 5 new patches; checking surface quality
+11:38:55 batch 9: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+11:38:55 batch 10: growing 6 patches
+11:41:10 batch 10: 6 new patches; checking surface quality
+11:41:10 batch 10: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:41:10 batch 11: growing 6 patches
+11:43:27 batch 11: 6 new patches; checking surface quality
+11:43:28 batch 11: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:43:28 batch 12: growing 6 patches
+11:45:24 batch 12: 6 new patches; checking surface quality
+11:45:24 batch 12: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:45:40 batch 12: ink detection (2 checkpoints x 2 directions)
+report: 731 patches, 82 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261201094229876 smooth 14.87 0.429 2040x2040
+   auto_grown_20261202023248401 smooth 14.91 0.429 2040x2040
+11:48:52 batch 12 done: 72 of 2000 patches this run; 792 patches in total
+11:48:52 batch 13: growing 6 patches
+11:50:43 batch 13: 6 new patches; checking surface quality
+11:50:43 batch 13: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:50:55 batch 13: ink detection (2 checkpoints x 2 directions)
+report: 732 patches, 83 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261201094229876 smooth 14.87 0.429 2040x2040
+   auto_grown_20261202023248401 smooth 14.91 0.429 2040x2040
+11:53:46 batch 13 done: 78 of 2000 patches this run; 798 patches in total
+11:53:46 batch 14: growing 6 patches
+11:55:26 batch 14: 6 new patches; checking surface quality
+11:55:26 batch 14: 2 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+11:56:11 batch 14: ink detection (2 checkpoints x 2 directions)
+report: 734 patches, 85 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:00:23 batch 14 done: 84 of 2000 patches this run; 804 patches in total
+12:00:23 batch 15: growing 6 patches
+12:02:44 batch 15: 5 new patches; checking surface quality
+12:02:45 batch 15: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:02:45 batch 16: growing 6 patches
+12:05:55 batch 16: 6 new patches; checking surface quality
+12:05:55 batch 16: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+12:05:55 batch 17: growing 6 patches
+12:07:45 batch 17: 6 new patches; checking surface quality
+12:07:45 batch 17: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+12:08:37 batch 17: ink detection (2 checkpoints x 2 directions)
+report: 735 patches, 86 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:11:42 batch 17 done: 102 of 2000 patches this run; 821 patches in total
+12:11:42 batch 18: growing 6 patches
+12:13:27 batch 18: 6 new patches; checking surface quality
+12:13:28 batch 18: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+12:13:41 batch 18: ink detection (2 checkpoints x 2 directions)
+report: 736 patches, 87 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:16:42 batch 18 done: 108 of 2000 patches this run; 827 patches in total
+12:16:42 batch 19: growing 6 patches
+12:18:53 batch 19: 5 new patches; checking surface quality
+12:18:53 batch 19: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:20:04 batch 19: ink detection (2 checkpoints x 2 directions)
+report: 737 patches, 88 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:23:02 batch 19 done: 114 of 2000 patches this run; 832 patches in total
+12:23:02 batch 20: growing 6 patches
+12:24:32 batch 20: 5 new patches; checking surface quality
+12:24:32 batch 20: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:25:40 batch 20: ink detection (2 checkpoints x 2 directions)
+report: 738 patches, 89 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:28:23 batch 20 done: 120 of 2000 patches this run; 837 patches in total
+12:28:23 batch 21: growing 6 patches
+12:30:22 batch 21: 5 new patches; checking surface quality
+12:30:22 batch 21: 2 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:31:06 batch 21: ink detection (2 checkpoints x 2 directions)
+report: 740 patches, 91 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:35:10 batch 21 done: 126 of 2000 patches this run; 842 patches in total
+12:35:10 batch 22: growing 6 patches
+12:36:55 batch 22: 5 new patches; checking surface quality
+12:36:55 batch 22: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:38:06 batch 22: ink detection (2 checkpoints x 2 directions)
+report: 741 patches, 92 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:41:05 batch 22 done: 132 of 2000 patches this run; 847 patches in total
+12:41:05 batch 23: growing 6 patches
+12:42:52 batch 23: 5 new patches; checking surface quality
+12:42:52 batch 23: 3 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:43:50 batch 23: ink detection (2 checkpoints x 2 directions)
+report: 744 patches, 95 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:48:56 batch 23 done: 138 of 2000 patches this run; 852 patches in total
+12:48:56 batch 24: growing 6 patches
+12:51:09 batch 24: 5 new patches; checking surface quality
+12:51:09 batch 24: 2 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:51:57 batch 24: ink detection (2 checkpoints x 2 directions)
+report: 746 patches, 97 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+12:55:53 batch 24 done: 144 of 2000 patches this run; 857 patches in total
+12:55:53 batch 25: growing 6 patches
+12:57:51 batch 25: 5 new patches; checking surface quality
+12:57:51 batch 25: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:57:51 batch 26: growing 6 patches
+12:59:27 batch 26: 5 new patches; checking surface quality
+12:59:27 batch 26: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+12:59:42 batch 26: ink detection (2 checkpoints x 2 directions)
+report: 747 patches, 98 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:01:27 batch 26 done: 156 of 2000 patches this run; 867 patches in total
+13:01:27 batch 27: growing 6 patches
+13:03:04 batch 27: 6 new patches; checking surface quality
+13:03:04 batch 27: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:03:34 batch 27: ink detection (2 checkpoints x 2 directions)
+report: 748 patches, 99 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:06:22 batch 27 done: 162 of 2000 patches this run; 873 patches in total
+13:06:22 batch 28: growing 6 patches
+13:07:51 batch 28: 6 new patches; checking surface quality
+13:07:51 batch 28: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:08:25 batch 28: ink detection (2 checkpoints x 2 directions)
+report: 749 patches, 100 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:11:12 batch 28 done: 168 of 2000 patches this run; 879 patches in total
+13:11:12 batch 29: growing 6 patches
+13:12:52 batch 29: 5 new patches; checking surface quality
+13:12:52 batch 29: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:12:52 batch 30: growing 6 patches
+13:14:36 batch 30: 6 new patches; checking surface quality
+13:14:36 batch 30: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:14:36 batch 31: growing 6 patches
+13:16:15 batch 31: 6 new patches; checking surface quality
+13:16:15 batch 31: 2 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:17:23 batch 31: ink detection (2 checkpoints x 2 directions)
+report: 751 patches, 102 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:21:46 batch 31 done: 186 of 2000 patches this run; 896 patches in total
+13:21:46 batch 32: growing 6 patches
+13:23:36 batch 32: 5 new patches; checking surface quality
+13:23:36 batch 32: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:23:36 batch 33: growing 6 patches
+13:25:40 batch 33: 5 new patches; checking surface quality
+13:25:40 batch 33: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:25:40 batch 34: growing 6 patches
+13:27:36 batch 34: 5 new patches; checking surface quality
+13:27:37 batch 34: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:27:37 batch 35: growing 6 patches
+13:29:39 batch 35: 6 new patches; checking surface quality
+13:29:39 batch 35: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:29:55 batch 35: ink detection (2 checkpoints x 2 directions)
+report: 752 patches, 103 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:31:43 batch 35 done: 210 of 2000 patches this run; 917 patches in total
+13:31:43 batch 36: growing 6 patches
+13:33:37 batch 36: 5 new patches; checking surface quality
+13:33:37 batch 36: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:33:57 batch 36: ink detection (2 checkpoints x 2 directions)
+report: 753 patches, 104 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:36:52 batch 36 done: 216 of 2000 patches this run; 922 patches in total
+13:36:52 batch 37: growing 6 patches
+13:42:42 batch 37: 6 new patches; checking surface quality
+13:42:42 batch 37: 2 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:43:04 batch 37: ink detection (2 checkpoints x 2 directions)
+report: 755 patches, 106 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:47:18 batch 37 done: 222 of 2000 patches this run; 928 patches in total
+13:47:18 batch 38: growing 6 patches
+13:49:05 batch 38: 5 new patches; checking surface quality
+13:49:06 batch 38: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:49:06 batch 39: growing 6 patches
+13:51:13 batch 39: 5 new patches; checking surface quality
+13:51:13 batch 39: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:51:22 batch 39: ink detection (2 checkpoints x 2 directions)
+report: 756 patches, 107 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+13:54:25 batch 39 done: 234 of 2000 patches this run; 938 patches in total
+13:54:25 batch 40: growing 6 patches
+13:55:52 batch 40: 6 new patches; checking surface quality
+13:55:52 batch 40: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:55:52 batch 41: growing 6 patches
+13:57:28 batch 41: 5 new patches; checking surface quality
+13:57:28 batch 41: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+13:57:28 batch 42: growing 6 patches
+13:58:53 batch 42: 6 new patches; checking surface quality
+13:58:53 batch 42: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+13:58:53 batch 43: growing 6 patches
+14:00:29 batch 43: 6 new patches; checking surface quality
+14:00:29 batch 43: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:00:29 batch 44: growing 6 patches
+14:02:03 batch 44: 6 new patches; checking surface quality
+14:02:03 batch 44: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:02:03 batch 45: growing 6 patches
+14:03:35 batch 45: 6 new patches; checking surface quality
+14:03:35 batch 45: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:04:16 batch 45: ink detection (2 checkpoints x 2 directions)
+report: 757 patches, 108 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+   auto_grown_20261202115404730 smooth 11.14 0.448 2040x2040
+14:07:15 batch 45 done: 270 of 2000 patches this run; 973 patches in total
+14:07:15 batch 46: growing 6 patches
+14:08:59 batch 46: 5 new patches; checking surface quality
+14:08:59 batch 46: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+14:08:59 batch 47: growing 6 patches
+14:10:38 batch 47: 5 new patches; checking surface quality
+14:10:38 batch 47: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+14:10:38 batch 48: growing 6 patches
+14:12:21 batch 48: 6 new patches; checking surface quality
+14:12:21 batch 48: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:12:21 batch 49: growing 6 patches
+14:14:11 batch 49: 6 new patches; checking surface quality
+14:14:11 batch 49: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:15:09 batch 49: ink detection (2 checkpoints x 2 directions)
+report: 758 patches, 109 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202141235010 smooth 7.43 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+   auto_grown_20261202115352789 smooth 13.81 0.454 2040x2040
+14:18:04 batch 49 done: 294 of 2000 patches this run; 995 patches in total
+14:18:04 batch 50: growing 6 patches
+14:19:41 batch 50: 5 new patches; checking surface quality
+14:19:42 batch 50: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+14:19:42 batch 51: growing 6 patches
+14:21:12 batch 51: 6 new patches; checking surface quality
+14:21:12 batch 51: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:21:12 batch 52: growing 6 patches
+14:22:38 batch 52: 6 new patches; checking surface quality
+14:22:38 batch 52: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:22:38 batch 53: growing 6 patches
+14:24:14 batch 53: 6 new patches; checking surface quality
+14:24:14 batch 53: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:24:14 batch 54: growing 6 patches
+14:27:10 batch 54: 6 new patches; checking surface quality
+14:27:11 batch 54: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:27:47 batch 54: ink detection (2 checkpoints x 2 directions)
+report: 759 patches, 110 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261202142428174 smooth 12.64 0.473 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202141235010 smooth 7.43 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+14:30:43 batch 54 done: 324 of 2000 patches this run; 1024 patches in total
+14:30:43 batch 55: growing 6 patches
+14:32:25 batch 55: 5 new patches; checking surface quality
+14:32:25 batch 55: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+14:32:25 batch 56: growing 6 patches
+14:34:06 batch 56: 6 new patches; checking surface quality
+14:34:06 batch 56: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:34:06 batch 57: growing 6 patches
+14:35:47 batch 57: 6 new patches; checking surface quality
+14:35:47 batch 57: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:35:47 batch 58: growing 6 patches
+14:37:47 batch 58: 5 new patches; checking surface quality
+14:37:47 batch 58: 0 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+14:37:47 batch 59: growing 6 patches
+14:39:50 batch 59: 6 new patches; checking surface quality
+14:39:50 batch 59: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:39:50 batch 60: growing 6 patches
+14:41:48 batch 60: 6 new patches; checking surface quality
+14:41:48 batch 60: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:41:48 batch 61: growing 6 patches
+14:43:49 batch 61: 6 new patches; checking surface quality
+14:43:49 batch 61: 1 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:44:08 batch 61: ink detection (2 checkpoints x 2 directions)
+report: 760 patches, 111 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261202142428174 smooth 12.64 0.473 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202141235010 smooth 7.43 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+14:47:21 batch 61 done: 366 of 2000 patches this run; 1064 patches in total
+14:47:21 batch 62: growing 6 patches
+14:49:27 batch 62: 5 new patches; checking surface quality
+14:49:27 batch 62: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+14:49:57 batch 62: ink detection (2 checkpoints x 2 directions)
+report: 761 patches, 112 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261202142428174 smooth 12.64 0.473 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202141235010 smooth 7.43 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+14:52:40 batch 62 done: 372 of 2000 patches this run; 1069 patches in total
+14:52:40 batch 63: growing 6 patches
+14:54:24 batch 63: 6 new patches; checking surface quality
+14:54:25 batch 63: 0 of 6 patches are smooth (bend under 15 degrees); the rest are skipped
+14:54:25 batch 64: growing 6 patches
+14:56:16 batch 64: 5 new patches; checking surface quality
+14:56:16 batch 64: 1 of 5 patches are smooth (bend under 15 degrees); the rest are skipped
+14:57:08 batch 64: ink detection (2 checkpoints x 2 directions)
+report: 762 patches, 113 smooth, 12 on the sheet
+   auto_grown_20261202000757077 smooth 11.81 0.49 2040x2040
+   auto_grown_20261201221847421 smooth 12.16 0.475 2040x2040
+   auto_grown_20261202142428174 smooth 12.64 0.473 2040x2040
+   auto_grown_20261201105051948 smooth 13.47 0.464 2040x2040
+   auto_grown_20261202141235010 smooth 7.43 0.464 2040x2040
+   auto_grown_20261202012541995 smooth 8.45 0.459 2040x2040
+   auto_grown_20261202110910480 smooth 12.92 0.457 2040x2040
+   auto_grown_20261202024623592 smooth 14.58 0.456 2040x2040
+15:00:13 batch 64 done: 384 of 2000 patches this run; 1080 patches in total
+15:00:13 finished run: 384 patches attempted in 243 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/top-sheet.jpg

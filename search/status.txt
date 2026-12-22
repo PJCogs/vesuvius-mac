@@ -1,1 +1,1 @@
-2026-11-28 16:16:08 [20261128-160331] finished run: 4 patches attempted in 12 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/top-sheet.jpg
+2026-12-13 08:08:56 [v2 20261212-221505] finished v2 run: 228 grown, 121 kept, in 593 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/v2/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/v2/top-sheet.jpg

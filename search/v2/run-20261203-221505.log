@@ -1,0 +1,648 @@
+22:15:05 start v2: up to 5000 patches, 9.5 h, 12 grow workers, 4 ink workers, keep patches with fibre >= 0.5
+22:15:05 batch 1: growing 12 patches from 356 confirmed patches
+auto_grown_20261203221520307 new-share 0.72
+auto_grown_20261203221531362 new-share 0.03
+auto_grown_20261203221548795 new-share 0.18
+auto_grown_20261203221554218 new-share 0.11
+auto_grown_20261203221612482 new-share 0.13
+auto_grown_20261203221624894 new-share 0.14
+auto_grown_20261203221657943 new-share 0.15
+auto_grown_20261203221750126 new-share 0.28
+auto_grown_20261203221838589 new-share 0.06
+22:25:50 batch 1: 1 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+22:30:21 batch 1: 1 of 1 new patches show papyrus fibre and are kept
+report: 357 patches, 357 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+22:34:48 batch 1 done: 12 grown this run, 1 kept; 357 confirmed patches in total
+22:34:48 batch 2: growing 12 patches from 357 confirmed patches
+auto_grown_20261203223504452 new-share 0.09
+auto_grown_20261203223516809 new-share 0.15
+auto_grown_20261203223528872 new-share 0.00
+auto_grown_20261203223541655 new-share 0.27
+auto_grown_20261203223555136 new-share 0.03
+auto_grown_20261203223615698 new-share 0.34
+auto_grown_20261203223656394 new-share 0.40
+22:43:33 batch 2: 2 of 7 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+22:47:11 batch 2: 2 of 2 new patches show papyrus fibre and are kept
+report: 359 patches, 359 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+22:52:39 batch 2 done: 24 grown this run, 3 kept; 359 confirmed patches in total
+22:52:39 batch 3: growing 12 patches from 359 confirmed patches
+auto_grown_20261203225302645 new-share 0.09
+auto_grown_20261203225305613 new-share 0.06
+auto_grown_20261203225319715 new-share 0.69
+auto_grown_20261203225327428 new-share 0.06
+auto_grown_20261203225344097 new-share 0.08
+auto_grown_20261203225403313 new-share 0.98
+auto_grown_20261203225435202 new-share 0.53
+auto_grown_20261203225521553 new-share 0.97
+23:01:38 batch 3: 4 of 8 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+23:08:51 batch 3: 0 of 4 new patches show papyrus fibre and are kept
+23:08:51 batch 3 done: 36 grown this run, 3 kept; 359 confirmed patches in total
+23:08:51 batch 4: growing 12 patches from 359 confirmed patches
+auto_grown_20261203230906013 new-share 0.15
+auto_grown_20261203230917481 new-share 0.07
+auto_grown_20261203230931210 new-share 0.25
+auto_grown_20261203230943124 new-share 0.02
+auto_grown_20261203230959564 new-share 0.07
+auto_grown_20261203231018369 new-share 0.15
+auto_grown_20261203231051138 new-share 0.45
+auto_grown_20261203231140575 new-share 0.25
+23:17:48 batch 4: 1 of 8 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+23:21:21 batch 4: 1 of 1 new patches show papyrus fibre and are kept
+report: 360 patches, 360 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+23:25:42 batch 4 done: 48 grown this run, 4 kept; 360 confirmed patches in total
+23:25:42 batch 5: growing 12 patches from 360 confirmed patches
+auto_grown_20261203232609509 new-share 0.30
+auto_grown_20261203232610453 new-share 0.58
+auto_grown_20261203232622276 new-share 0.42
+auto_grown_20261203232635446 new-share 0.16
+auto_grown_20261203232650622 new-share 0.37
+auto_grown_20261203232715812 new-share 0.42
+auto_grown_20261203232736115 new-share 0.29
+auto_grown_20261203232816267 new-share 0.50
+auto_grown_20261203232904213 new-share 0.67
+23:36:38 batch 5: 6 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+23:40:38 batch 5: 3 of 6 new patches show papyrus fibre and are kept
+report: 363 patches, 363 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+23:47:39 batch 5 done: 60 grown this run, 7 kept; 363 confirmed patches in total
+23:47:39 batch 6: growing 12 patches from 363 confirmed patches
+auto_grown_20261203234756255 new-share 0.22
+auto_grown_20261203234808276 new-share 0.61
+auto_grown_20261203234819579 new-share 0.19
+auto_grown_20261203234833092 new-share 0.06
+auto_grown_20261203234844582 new-share 0.17
+auto_grown_20261203234902797 new-share 0.33
+auto_grown_20261203234938218 new-share 0.62
+23:55:42 batch 6: 3 of 7 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+23:58:02 batch 6: 1 of 3 new patches show papyrus fibre and are kept
+report: 364 patches, 364 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+00:02:19 batch 6 done: 72 grown this run, 8 kept; 364 confirmed patches in total
+00:02:20 batch 7: growing 12 patches from 364 confirmed patches
+auto_grown_20261204000235503 new-share 0.34
+auto_grown_20261204000247179 new-share 0.64
+auto_grown_20261204000300687 new-share 0.19
+auto_grown_20261204000310374 new-share 0.29
+auto_grown_20261204000330414 new-share 0.34
+auto_grown_20261204000341121 new-share 0.57
+auto_grown_20261204000401314 new-share 0.39
+auto_grown_20261204000419497 new-share 0.08
+auto_grown_20261204000456272 new-share 0.08
+00:12:43 batch 7: 5 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+00:18:30 batch 7: 3 of 5 new patches show papyrus fibre and are kept
+report: 367 patches, 367 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+00:25:21 batch 7 done: 84 grown this run, 11 kept; 367 confirmed patches in total
+00:25:21 batch 8: growing 12 patches from 367 confirmed patches
+auto_grown_20261204002536201 new-share 0.01
+auto_grown_20261204002547659 new-share 0.51
+auto_grown_20261204002603698 new-share 0.11
+auto_grown_20261204002613642 new-share 0.63
+auto_grown_20261204002628973 new-share 0.11
+auto_grown_20261204002648057 new-share 0.46
+auto_grown_20261204002720529 new-share 0.07
+auto_grown_20261204002803869 new-share 0.27
+auto_grown_20261204002853448 new-share 0.28
+00:35:16 batch 8: 3 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+00:37:30 batch 8: 2 of 3 new patches show papyrus fibre and are kept
+report: 369 patches, 369 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+00:43:18 batch 8 done: 96 grown this run, 13 kept; 369 confirmed patches in total
+00:43:18 batch 9: growing 12 patches from 369 confirmed patches
+auto_grown_20261204004335952 new-share 0.06
+auto_grown_20261204004349222 new-share 0.05
+auto_grown_20261204004401246 new-share 0.15
+auto_grown_20261204004414643 new-share 0.12
+auto_grown_20261204004448500 new-share 0.48
+auto_grown_20261204004453217 new-share 0.44
+auto_grown_20261204004535113 new-share 0.45
+00:51:10 batch 9: 3 of 7 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+00:55:20 batch 9: 3 of 3 new patches show papyrus fibre and are kept
+report: 372 patches, 372 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+01:02:48 batch 9 done: 108 grown this run, 16 kept; 372 confirmed patches in total
+01:02:48 batch 10: growing 12 patches from 372 confirmed patches
+auto_grown_20261204010303576 new-share 0.34
+auto_grown_20261204010314926 new-share 0.48
+auto_grown_20261204010338158 new-share 0.07
+auto_grown_20261204010338808 new-share 0.13
+auto_grown_20261204010350084 new-share 0.34
+auto_grown_20261204010401577 new-share 0.48
+auto_grown_20261204010419825 new-share 0.81
+auto_grown_20261204010431642 new-share 0.18
+auto_grown_20261204010439542 new-share 0.41
+01:17:18 batch 10: 6 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+01:22:51 batch 10: 5 of 6 new patches show papyrus fibre and are kept
+report: 377 patches, 377 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+01:31:18 batch 10 done: 120 grown this run, 21 kept; 377 confirmed patches in total
+01:31:18 batch 11: growing 12 patches from 377 confirmed patches
+auto_grown_20261204013137876 new-share 0.18
+auto_grown_20261204013144233 new-share 0.02
+auto_grown_20261204013156145 new-share 0.07
+auto_grown_20261204013209690 new-share 0.28
+auto_grown_20261204013227173 new-share 0.28
+auto_grown_20261204013236157 new-share 0.01
+auto_grown_20261204013256742 new-share 0.38
+auto_grown_20261204013302777 new-share 0.33
+auto_grown_20261204013318254 new-share 0.33
+auto_grown_20261204013332679 new-share 0.22
+01:44:24 batch 11: 3 of 10 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+01:47:15 batch 11: 2 of 3 new patches show papyrus fibre and are kept
+report: 379 patches, 379 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+01:52:49 batch 11 done: 132 grown this run, 23 kept; 379 confirmed patches in total
+01:52:49 batch 12: growing 12 patches from 379 confirmed patches
+auto_grown_20261204015310403 new-share 0.69
+auto_grown_20261204015316596 new-share 0.13
+auto_grown_20261204015327815 new-share 0.24
+auto_grown_20261204015337819 new-share 0.40
+auto_grown_20261204015346584 new-share 0.39
+auto_grown_20261204015356676 new-share 0.29
+auto_grown_20261204015411686 new-share 0.08
+auto_grown_20261204015417926 new-share 0.21
+auto_grown_20261204015437274 new-share 0.03
+auto_grown_20261204015445786 new-share 0.48
+02:04:27 batch 12: 4 of 10 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+02:07:45 batch 12: 4 of 4 new patches show papyrus fibre and are kept
+report: 383 patches, 383 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+02:14:49 batch 12 done: 144 grown this run, 27 kept; 383 confirmed patches in total
+02:14:49 batch 13: growing 12 patches from 383 confirmed patches
+auto_grown_20261204021508432 new-share 0.04
+auto_grown_20261204021515402 new-share 0.97
+auto_grown_20261204021530075 new-share 0.37
+auto_grown_20261204021545475 new-share 0.76
+auto_grown_20261204021555654 new-share 0.41
+auto_grown_20261204021608426 new-share 0.19
+auto_grown_20261204021629004 new-share 0.70
+auto_grown_20261204021659908 new-share 0.09
+02:23:38 batch 13: 5 of 8 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+02:26:50 batch 13: 1 of 5 new patches show papyrus fibre and are kept
+report: 384 patches, 384 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+02:31:38 batch 13 done: 156 grown this run, 28 kept; 384 confirmed patches in total
+02:31:38 batch 14: growing 12 patches from 384 confirmed patches
+auto_grown_20261204023152720 new-share 0.05
+auto_grown_20261204023208631 new-share 0.92
+auto_grown_20261204023217387 new-share 0.91
+auto_grown_20261204023224450 new-share 0.14
+auto_grown_20261204023236012 new-share 0.11
+auto_grown_20261204023249396 new-share 0.59
+auto_grown_20261204023258582 new-share 0.17
+auto_grown_20261204023312640 new-share 0.22
+auto_grown_20261204023320972 new-share 0.01
+auto_grown_20261204023334508 new-share 0.35
+02:43:26 batch 14: 4 of 10 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+02:46:34 batch 14: 4 of 4 new patches show papyrus fibre and are kept
+report: 388 patches, 388 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+02:53:35 batch 14 done: 168 grown this run, 32 kept; 388 confirmed patches in total
+02:53:35 batch 15: growing 12 patches from 388 confirmed patches
+auto_grown_20261204025351321 new-share 0.02
+auto_grown_20261204025402393 new-share 0.05
+auto_grown_20261204025416544 new-share 0.21
+auto_grown_20261204025427381 new-share 0.01
+auto_grown_20261204025446295 new-share 0.07
+auto_grown_20261204025459201 new-share 0.02
+auto_grown_20261204025533933 new-share 0.17
+auto_grown_20261204025631791 new-share 0.51
+03:01:06 batch 15: 1 of 8 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+03:01:47 batch 15: 0 of 1 new patches show papyrus fibre and are kept
+03:01:47 batch 15 done: 180 grown this run, 32 kept; 388 confirmed patches in total
+03:01:47 batch 16: growing 12 patches from 388 confirmed patches
+auto_grown_20261204030206131 new-share 0.66
+auto_grown_20261204030212593 new-share 0.07
+auto_grown_20261204030225602 new-share 0.68
+auto_grown_20261204030243090 new-share 0.10
+auto_grown_20261204030253160 new-share 0.27
+auto_grown_20261204030310862 new-share 0.00
+auto_grown_20261204030345770 new-share 0.31
+auto_grown_20261204030432625 new-share 0.91
+03:11:24 batch 16: 4 of 8 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+03:13:52 batch 16: 3 of 4 new patches show papyrus fibre and are kept
+report: 391 patches, 391 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+03:20:42 batch 16 done: 192 grown this run, 35 kept; 391 confirmed patches in total
+03:20:42 batch 17: growing 12 patches from 391 confirmed patches
+auto_grown_20261204032057602 new-share 0.64
+auto_grown_20261204032108786 new-share 0.02
+auto_grown_20261204032120058 new-share 0.69
+auto_grown_20261204032132496 new-share 0.11
+auto_grown_20261204032149651 new-share 0.26
+auto_grown_20261204032159237 new-share 0.01
+auto_grown_20261204032212560 new-share 0.11
+auto_grown_20261204032230371 new-share 0.29
+auto_grown_20261204032256031 new-share 0.01
+03:30:12 batch 17: 2 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+03:33:06 batch 17: 1 of 2 new patches show papyrus fibre and are kept
+report: 392 patches, 392 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+03:37:42 batch 17 done: 204 grown this run, 36 kept; 392 confirmed patches in total
+03:37:42 batch 18: growing 12 patches from 392 confirmed patches
+auto_grown_20261204033757895 new-share 0.61
+auto_grown_20261204033809338 new-share 0.09
+auto_grown_20261204033822310 new-share 0.03
+auto_grown_20261204033837925 new-share 0.03
+auto_grown_20261204033850198 new-share 0.36
+auto_grown_20261204033908577 new-share 0.08
+auto_grown_20261204033941784 new-share 0.40
+03:45:51 batch 18: 3 of 7 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+03:48:23 batch 18: 3 of 3 new patches show papyrus fibre and are kept
+report: 395 patches, 395 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+03:55:01 batch 18 done: 216 grown this run, 39 kept; 395 confirmed patches in total
+03:55:01 batch 19: growing 12 patches from 395 confirmed patches
+auto_grown_20261204035517279 new-share 0.04
+auto_grown_20261204035527535 new-share 0.29
+auto_grown_20261204035542388 new-share 0.38
+auto_grown_20261204035552073 new-share 0.09
+auto_grown_20261204035608587 new-share 0.83
+auto_grown_20261204035621795 new-share 0.52
+auto_grown_20261204035644273 new-share 0.02
+auto_grown_20261204035707498 new-share 0.09
+auto_grown_20261204035750025 new-share 0.28
+04:05:47 batch 19: 3 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+04:09:01 batch 19: 0 of 3 new patches show papyrus fibre and are kept
+04:09:01 batch 19 done: 228 grown this run, 39 kept; 395 confirmed patches in total
+04:09:01 batch 20: growing 12 patches from 395 confirmed patches
+auto_grown_20261204040918264 new-share 0.06
+auto_grown_20261204040929555 new-share 0.13
+auto_grown_20261204040944859 new-share 0.08
+auto_grown_20261204040958446 new-share 0.04
+auto_grown_20261204041018845 new-share 0.33
+auto_grown_20261204041104910 new-share 0.33
+auto_grown_20261204041155456 new-share 0.01
+04:17:25 batch 20: 2 of 7 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+04:20:43 batch 20: 2 of 2 new patches show papyrus fibre and are kept
+report: 397 patches, 397 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+04:26:54 batch 20 done: 240 grown this run, 41 kept; 397 confirmed patches in total
+04:26:54 batch 21: growing 12 patches from 397 confirmed patches
+auto_grown_20261204042713367 new-share 0.02
+auto_grown_20261204042724510 new-share 0.08
+auto_grown_20261204042735484 new-share 0.00
+auto_grown_20261204042751624 new-share 0.26
+auto_grown_20261204042807360 new-share 0.24
+auto_grown_20261204042824976 new-share 0.46
+auto_grown_20261204042858705 new-share 0.25
+04:34:51 batch 21: 1 of 7 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+04:35:26 batch 21: 0 of 1 new patches show papyrus fibre and are kept
+04:35:26 batch 21 done: 252 grown this run, 41 kept; 397 confirmed patches in total
+04:35:26 batch 22: growing 12 patches from 397 confirmed patches
+auto_grown_20261204043541460 new-share 0.43
+auto_grown_20261204043551539 new-share 0.09
+auto_grown_20261204043604315 new-share 0.14
+auto_grown_20261204043619044 new-share 0.84
+auto_grown_20261204043633233 new-share 0.05
+auto_grown_20261204043649889 new-share 0.02
+auto_grown_20261204043727644 new-share 0.34
+04:43:14 batch 22: 3 of 7 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+04:46:29 batch 22: 0 of 3 new patches show papyrus fibre and are kept
+04:46:29 batch 22 done: 264 grown this run, 41 kept; 397 confirmed patches in total
+04:46:29 batch 23: growing 12 patches from 397 confirmed patches
+auto_grown_20261204044648897 new-share 0.04
+auto_grown_20261204044659237 new-share 0.23
+auto_grown_20261204044708478 new-share 0.08
+auto_grown_20261204044722256 new-share 0.52
+auto_grown_20261204044739117 new-share 0.16
+auto_grown_20261204044754827 new-share 0.02
+auto_grown_20261204044829986 new-share 0.04
+auto_grown_20261204044915218 new-share 0.23
+04:55:54 batch 23: 1 of 8 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+04:56:39 batch 23: 0 of 1 new patches show papyrus fibre and are kept
+04:56:39 batch 23 done: 276 grown this run, 41 kept; 397 confirmed patches in total
+04:56:39 batch 24: growing 12 patches from 397 confirmed patches
+auto_grown_20261204045653667 new-share 0.75
+auto_grown_20261204045705530 new-share 0.59
+auto_grown_20261204045720450 new-share 0.32
+auto_grown_20261204045734840 new-share 0.16
+auto_grown_20261204045747879 new-share 0.45
+auto_grown_20261204045810781 new-share 0.29
+auto_grown_20261204045831291 new-share 0.58
+auto_grown_20261204045917975 new-share 0.06
+auto_grown_20261204050003479 new-share 0.03
+05:06:45 batch 24: 5 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+05:10:32 batch 24: 4 of 5 new patches show papyrus fibre and are kept
+report: 401 patches, 401 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+05:18:05 batch 24 done: 288 grown this run, 45 kept; 401 confirmed patches in total
+05:18:05 batch 25: growing 12 patches from 401 confirmed patches
+auto_grown_20261204051820751 new-share 0.27
+auto_grown_20261204051831941 new-share 0.05
+auto_grown_20261204051845514 new-share 0.43
+auto_grown_20261204051900197 new-share 0.20
+auto_grown_20261204051911653 new-share 0.09
+auto_grown_20261204051927059 new-share 0.19
+auto_grown_20261204051954343 new-share 0.36
+auto_grown_20261204052010924 new-share 0.14
+auto_grown_20261204052048121 new-share 0.53
+05:28:31 batch 25: 3 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+05:31:08 batch 25: 1 of 3 new patches show papyrus fibre and are kept
+report: 402 patches, 402 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+05:35:55 batch 25 done: 300 grown this run, 46 kept; 402 confirmed patches in total
+05:35:55 batch 26: growing 12 patches from 402 confirmed patches
+auto_grown_20261204053614070 new-share 0.08
+auto_grown_20261204053623516 new-share 0.57
+auto_grown_20261204053638638 new-share 0.02
+auto_grown_20261204053656746 new-share 0.12
+auto_grown_20261204053706413 new-share 0.02
+auto_grown_20261204053720259 new-share 0.35
+auto_grown_20261204053740662 new-share 0.05
+auto_grown_20261204053817969 new-share 0.27
+auto_grown_20261204053906147 new-share 0.69
+05:46:55 batch 26: 3 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+05:49:58 batch 26: 3 of 3 new patches show papyrus fibre and are kept
+report: 405 patches, 405 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+05:57:07 batch 26 done: 312 grown this run, 49 kept; 405 confirmed patches in total
+05:57:07 batch 27: growing 12 patches from 405 confirmed patches
+auto_grown_20261204055723959 new-share 0.44
+auto_grown_20261204055734832 new-share 0.13
+auto_grown_20261204055747995 new-share 0.51
+auto_grown_20261204055808237 new-share 0.20
+auto_grown_20261204055817327 new-share 0.25
+auto_grown_20261204055835831 new-share 0.25
+auto_grown_20261204055853740 new-share 0.13
+auto_grown_20261204055928938 new-share 0.14
+auto_grown_20261204060019364 new-share 0.12
+06:07:05 batch 27: 2 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+06:09:29 batch 27: 1 of 2 new patches show papyrus fibre and are kept
+report: 406 patches, 406 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+06:14:15 batch 27 done: 324 grown this run, 50 kept; 406 confirmed patches in total
+06:14:15 batch 28: growing 12 patches from 406 confirmed patches
+auto_grown_20261204061429923 new-share 0.54
+auto_grown_20261204061441965 new-share 0.01
+auto_grown_20261204061454906 new-share 0.03
+auto_grown_20261204061506989 new-share 0.46
+auto_grown_20261204061516292 new-share 0.08
+auto_grown_20261204061539311 new-share 0.07
+auto_grown_20261204061551566 new-share 0.13
+auto_grown_20261204061605926 new-share 0.12
+auto_grown_20261204061616105 new-share 0.09
+06:26:36 batch 28: 2 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+06:27:59 batch 28: 2 of 2 new patches show papyrus fibre and are kept
+report: 408 patches, 408 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+06:33:27 batch 28 done: 336 grown this run, 52 kept; 408 confirmed patches in total
+06:33:27 batch 29: growing 12 patches from 408 confirmed patches
+auto_grown_20261204063354592 new-share 0.48
+auto_grown_20261204063356395 new-share 0.67
+auto_grown_20261204063406717 new-share 0.14
+auto_grown_20261204063419823 new-share 0.52
+auto_grown_20261204063433847 new-share 0.09
+auto_grown_20261204063446770 new-share 0.43
+auto_grown_20261204063500310 new-share 0.08
+auto_grown_20261204063512977 new-share 0.35
+auto_grown_20261204063528948 new-share 0.21
+auto_grown_20261204063556391 new-share 0.05
+06:45:23 batch 29: 5 of 10 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+06:49:27 batch 29: 0 of 5 new patches show papyrus fibre and are kept
+06:49:27 batch 29 done: 348 grown this run, 52 kept; 408 confirmed patches in total
+06:49:27 batch 30: growing 12 patches from 408 confirmed patches
+auto_grown_20261204064946574 new-share 0.16
+auto_grown_20261204064955325 new-share 0.15
+auto_grown_20261204065009205 new-share 0.27
+auto_grown_20261204065019726 new-share 0.05
+auto_grown_20261204065029760 new-share 0.19
+auto_grown_20261204065048632 new-share 0.18
+auto_grown_20261204065055893 new-share 0.01
+auto_grown_20261204065104992 new-share 0.22
+auto_grown_20261204065116997 new-share 0.11
+06:59:35 batch 30: 0 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+06:59:36 batch 31: growing 12 patches from 408 confirmed patches
+auto_grown_20261204065950328 new-share 0.47
+auto_grown_20261204070009534 new-share 0.27
+auto_grown_20261204070012165 new-share 0.85
+auto_grown_20261204070023183 new-share 0.06
+auto_grown_20261204070037426 new-share 0.12
+auto_grown_20261204070053580 new-share 0.15
+auto_grown_20261204070108169 new-share 0.87
+auto_grown_20261204070135779 new-share 0.04
+auto_grown_20261204070144904 new-share 0.20
+07:09:49 batch 31: 3 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+07:12:32 batch 31: 1 of 3 new patches show papyrus fibre and are kept
+report: 409 patches, 409 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+07:17:23 batch 31 done: 372 grown this run, 53 kept; 409 confirmed patches in total
+07:17:23 batch 32: growing 12 patches from 409 confirmed patches
+auto_grown_20261204071738251 new-share 0.35
+auto_grown_20261204071753903 new-share 0.02
+auto_grown_20261204071804217 new-share 0.17
+auto_grown_20261204071814057 new-share 0.20
+auto_grown_20261204071827585 new-share 0.26
+auto_grown_20261204071838493 new-share 0.10
+auto_grown_20261204071850550 new-share 0.19
+auto_grown_20261204071904378 new-share 0.16
+auto_grown_20261204071910986 new-share 0.01
+auto_grown_20261204071927536 new-share 0.03
+07:29:07 batch 32: 1 of 10 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+07:30:10 batch 32: 1 of 1 new patches show papyrus fibre and are kept
+report: 410 patches, 410 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+07:34:55 batch 32 done: 384 grown this run, 54 kept; 410 confirmed patches in total
+07:34:55 batch 33: growing 12 patches from 410 confirmed patches
+auto_grown_20261204073512677 new-share 0.07
+auto_grown_20261204073522836 new-share 0.27
+auto_grown_20261204073535959 new-share 0.12
+auto_grown_20261204073548359 new-share 0.06
+auto_grown_20261204073611840 new-share 0.07
+auto_grown_20261204073615532 new-share 0.07
+auto_grown_20261204073634557 new-share 0.43
+auto_grown_20261204073709233 new-share 0.27
+auto_grown_20261204073759968 new-share 0.39
+07:44:04 batch 33: 2 of 9 new patches cover new ground (at least 0.3 of their area); the rest are set aside
+07:48:50 batch 33: 2 of 2 new patches show papyrus fibre and are kept
+report: 412 patches, 412 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+07:54:08 batch 33 done: 396 grown this run, 56 kept; 412 confirmed patches in total
+report: 412 patches, 412 smooth, 12 on the sheet
+   auto_grown_20261203180942083 smooth 67 0.539 2040x2040
+   auto_grown_20261203090711833 smooth 58 0.534 2040x2040
+   auto_grown_20261203122324298 smooth 51 0.528 2040x2040
+   auto_grown_20261203211937937 smooth 57 0.523 2040x2040
+   auto_grown_20261203165829692 smooth 59 0.507 2040x2040
+   auto_grown_20261203121422959 smooth 66 0.501 2040x2040
+   auto_grown_20261203210642651 smooth 70 0.495 2040x2040
+   auto_grown_20261203195332358 smooth 71 0.493 2040x2040
+07:57:33 finished v2 run: 396 grown, 56 kept, in 582 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/v2/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/v2/top-sheet.jpg

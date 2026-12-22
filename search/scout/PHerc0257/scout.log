@@ -1,0 +1,980 @@
+09:30:40 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+09:30:40 normal grids not on this Mac yet; size on the server:
+Total Objects: 35834
+   Total Size: 13.6 GiB
+09:30:51 downloading them now
+09:38:00 seed round: growing 24 patches with 8 workers
+09:43:48 seed round: 24 patches grown; rendering
+09:48:50 seed round: 5 of 24 show papyrus fibre and are kept
+09:48:50 expansion round: growing 24 patches with 8 workers
+09:54:50 expansion round: 24 patches grown; rendering
+09:57:28 expansion round: 14 of 24 show papyrus fibre and are kept
+09:57:28 ink: reader-v3 on 19 kept patches, both directions
+10:14:41 finished scout of PHerc0257: 19 patches kept, 19 with ink pictures. Tell Claude: scout PHerc0257 done.
+19:58:47 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+19:58:47 expansion round: growing 48 patches with 12 workers
+20:09:56 expansion round: 42 patches grown; rendering
+20:14:09 expansion round: 22 of 42 show papyrus fibre and are kept
+20:14:09 ink: reader-v3 on 41 kept patches, both directions
+20:34:00 finished scout of PHerc0257: 41 patches kept, 41 with ink pictures. Tell Claude: scout PHerc0257 done.
+20:34:00 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+20:34:00 expansion round: growing 48 patches with 12 workers
+20:42:03 expansion round: 46 patches grown; rendering
+20:46:06 expansion round: 32 of 46 show papyrus fibre and are kept
+20:46:06 ink: reader-v3 on 73 kept patches, both directions
+21:15:06 finished scout of PHerc0257: 73 patches kept, 73 with ink pictures. Tell Claude: scout PHerc0257 done.
+21:15:06 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+21:15:06 expansion round: growing 48 patches with 12 workers
+21:23:11 expansion round: 46 patches grown; rendering
+21:27:42 expansion round: 31 of 46 show papyrus fibre and are kept
+21:27:42 ink: reader-v3 on 104 kept patches, both directions
+21:55:48 finished scout of PHerc0257: 104 patches kept, 104 with ink pictures. Tell Claude: scout PHerc0257 done.
+21:55:48 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+21:55:48 expansion round: growing 48 patches with 12 workers
+22:04:40 expansion round: 44 patches grown; rendering
+Using CPython 3.14.11 interpreter at: /opt/homebrew/opt/python@3.14/bin/python3.14
+Removed virtual environment at: .venv
+Creating virtual environment at: .venv
+Installed 113 packages in 1.00s
+Installed 9 packages in 51ms
+22:10:05 expansion round: 32 of 44 show papyrus fibre and are kept
+22:10:05 ink: reader-v3 on 136 kept patches, both directions
+22:39:36 finished scout of PHerc0257: 136 patches kept, 136 with ink pictures. Tell Claude: scout PHerc0257 done.
+22:39:36 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+22:39:36 expansion round: growing 48 patches with 12 workers
+22:47:26 expansion round: 47 patches grown; rendering
+22:51:16 expansion round: 29 of 47 show papyrus fibre and are kept
+22:51:16 ink: reader-v3 on 165 kept patches, both directions
+23:17:12 finished scout of PHerc0257: 165 patches kept, 165 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:17:13 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:17:13 expansion round: growing 48 patches with 12 workers
+23:25:04 expansion round: 46 patches grown; rendering
+23:29:37 expansion round: 29 of 46 show papyrus fibre and are kept
+23:29:37 ink: reader-v3 on 194 kept patches, both directions
+23:55:34 finished scout of PHerc0257: 194 patches kept, 194 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:55:34 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:55:34 expansion round: growing 48 patches with 12 workers
+00:03:25 expansion round: 47 patches grown; rendering
+00:07:15 expansion round: 30 of 47 show papyrus fibre and are kept
+00:07:15 ink: reader-v3 on 224 kept patches, both directions
+00:34:03 finished scout of PHerc0257: 224 patches kept, 224 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:34:03 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:34:03 expansion round: growing 48 patches with 12 workers
+00:41:42 expansion round: 47 patches grown; rendering
+00:45:36 expansion round: 31 of 47 show papyrus fibre and are kept
+00:45:36 ink: reader-v3 on 255 kept patches, both directions
+01:13:18 finished scout of PHerc0257: 255 patches kept, 255 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:13:18 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:13:18 expansion round: growing 48 patches with 12 workers
+01:20:54 expansion round: 46 patches grown; rendering
+01:24:44 expansion round: 24 of 46 show papyrus fibre and are kept
+01:24:44 ink: reader-v3 on 279 kept patches, both directions
+01:46:14 finished scout of PHerc0257: 279 patches kept, 279 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:46:14 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:46:14 expansion round: growing 48 patches with 12 workers
+01:53:31 expansion round: 45 patches grown; rendering
+01:57:24 expansion round: 30 of 45 show papyrus fibre and are kept
+01:57:24 ink: reader-v3 on 309 kept patches, both directions
+02:24:13 finished scout of PHerc0257: 309 patches kept, 309 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:24:13 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:24:13 expansion round: growing 48 patches with 12 workers
+02:31:39 expansion round: 46 patches grown; rendering
+02:35:32 expansion round: 32 of 46 show papyrus fibre and are kept
+02:35:32 ink: reader-v3 on 341 kept patches, both directions
+03:04:08 finished scout of PHerc0257: 341 patches kept, 341 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:04:08 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:04:08 expansion round: growing 48 patches with 12 workers
+03:11:44 expansion round: 47 patches grown; rendering
+03:15:59 expansion round: 28 of 47 show papyrus fibre and are kept
+03:15:59 ink: reader-v3 on 369 kept patches, both directions
+03:41:02 finished scout of PHerc0257: 369 patches kept, 369 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:41:02 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:41:02 expansion round: growing 48 patches with 12 workers
+03:48:22 expansion round: 46 patches grown; rendering
+03:52:12 expansion round: 34 of 46 show papyrus fibre and are kept
+03:52:12 ink: reader-v3 on 403 kept patches, both directions
+04:22:42 finished scout of PHerc0257: 403 patches kept, 403 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:22:42 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:22:42 expansion round: growing 48 patches with 12 workers
+04:30:13 expansion round: 46 patches grown; rendering
+04:34:15 expansion round: 29 of 46 show papyrus fibre and are kept
+04:34:15 ink: reader-v3 on 432 kept patches, both directions
+05:00:12 finished scout of PHerc0257: 432 patches kept, 432 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:00:12 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:00:12 expansion round: growing 48 patches with 12 workers
+05:08:04 expansion round: 47 patches grown; rendering
+05:12:12 expansion round: 30 of 47 show papyrus fibre and are kept
+05:12:12 ink: reader-v3 on 462 kept patches, both directions
+05:39:02 finished scout of PHerc0257: 462 patches kept, 462 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:39:02 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:39:02 expansion round: growing 48 patches with 12 workers
+05:46:57 expansion round: 47 patches grown; rendering
+05:50:55 expansion round: 30 of 47 show papyrus fibre and are kept
+05:50:55 ink: reader-v3 on 492 kept patches, both directions
+06:17:45 finished scout of PHerc0257: 492 patches kept, 492 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:17:45 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:17:45 expansion round: growing 48 patches with 12 workers
+06:25:32 expansion round: 46 patches grown; rendering
+06:29:40 expansion round: 24 of 46 show papyrus fibre and are kept
+06:29:40 ink: reader-v3 on 516 kept patches, both directions
+06:51:09 finished scout of PHerc0257: 516 patches kept, 516 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:51:09 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:51:09 expansion round: growing 48 patches with 12 workers
+06:58:40 expansion round: 47 patches grown; rendering
+07:02:42 expansion round: 33 of 47 show papyrus fibre and are kept
+07:02:42 ink: reader-v3 on 549 kept patches, both directions
+07:32:10 finished scout of PHerc0257: 549 patches kept, 549 with ink pictures. Tell Claude: scout PHerc0257 done.
+07:32:10 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+07:32:10 expansion round: growing 48 patches with 12 workers
+07:39:48 expansion round: 46 patches grown; rendering
+07:43:45 expansion round: 30 of 46 show papyrus fibre and are kept
+07:43:45 ink: reader-v3 on 579 kept patches, both directions
+08:10:37 finished scout of PHerc0257: 579 patches kept, 579 with ink pictures. Tell Claude: scout PHerc0257 done.
+08:10:37 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+08:10:37 expansion round: growing 48 patches with 12 workers
+08:18:31 expansion round: 46 patches grown; rendering
+08:24:30 expansion round: 25 of 46 show papyrus fibre and are kept
+08:24:30 ink: reader-v3 on 604 kept patches, both directions
+08:47:23 finished scout of PHerc0257: 604 patches kept, 604 with ink pictures. Tell Claude: scout PHerc0257 done.
+08:47:23 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+08:47:23 expansion round: growing 48 patches with 12 workers
+08:56:09 expansion round: 45 patches grown; rendering
+09:00:57 expansion round: 33 of 45 show papyrus fibre and are kept
+09:00:57 ink: reader-v3 on 637 kept patches, both directions
+09:29:11 ink FAILED for auto_grown_20261211085502460
+09:29:13 ink FAILED for auto_grown_20261211085514712
+09:29:13 finished scout of PHerc0257: 637 patches kept, 635 with ink pictures. Tell Claude: scout PHerc0257 done.
+12:57:34 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+12:57:34 expansion round: growing 48 patches with 12 workers
+13:40:28 expansion round: 45 patches grown; rendering
+error: Request failed after 3 retries in 10.7s
+  cause: Failed to fetch: https://pypi.nvidia.com/zarr/
+  cause: error sending request for url (https://pypi.nvidia.com/zarr/)
+  cause: client error (Connect)
+  cause: dns error
+  cause: error resolving DNS
+  cause: failed to lookup address information: nodename nor servname provided, or not known
+16:10:17 expansion round: 0 of 45 show papyrus fibre and are kept
+16:10:17 ink: reader-v3 on 637 kept patches, both directions
+17:29:49 finished scout of PHerc0257: 637 patches kept, 637 with ink pictures. Tell Claude: scout PHerc0257 done.
+17:29:49 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+17:29:49 expansion round: growing 48 patches with 12 workers
+21:35:27 expansion round: 13 patches grown; rendering
+21:37:30 expansion round: 10 of 13 show papyrus fibre and are kept
+21:37:30 ink: reader-v3 on 647 kept patches, both directions
+21:46:42 finished scout of PHerc0257: 647 patches kept, 647 with ink pictures. Tell Claude: scout PHerc0257 done.
+21:46:42 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+21:46:42 expansion round: growing 48 patches with 12 workers
+21:54:49 expansion round: 46 patches grown; rendering
+21:59:31 expansion round: 24 of 46 show papyrus fibre and are kept
+21:59:31 ink: reader-v3 on 671 kept patches, both directions
+22:21:06 finished scout of PHerc0257: 671 patches kept, 671 with ink pictures. Tell Claude: scout PHerc0257 done.
+22:21:06 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+22:21:06 expansion round: growing 48 patches with 12 workers
+22:29:35 expansion round: 45 patches grown; rendering
+22:34:24 expansion round: 33 of 45 show papyrus fibre and are kept
+22:34:24 ink: reader-v3 on 704 kept patches, both directions
+23:03:57 finished scout of PHerc0257: 704 patches kept, 704 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:03:57 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:03:57 expansion round: growing 48 patches with 12 workers
+23:11:42 expansion round: 46 patches grown; rendering
+23:15:57 expansion round: 23 of 46 show papyrus fibre and are kept
+23:15:57 ink: reader-v3 on 727 kept patches, both directions
+23:36:33 finished scout of PHerc0257: 727 patches kept, 727 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:36:33 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:36:33 expansion round: growing 48 patches with 12 workers
+23:44:29 expansion round: 47 patches grown; rendering
+23:49:01 expansion round: 27 of 47 show papyrus fibre and are kept
+23:49:01 ink: reader-v3 on 754 kept patches, both directions
+00:13:11 finished scout of PHerc0257: 754 patches kept, 754 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:13:11 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:13:11 expansion round: growing 48 patches with 12 workers
+00:20:55 expansion round: 47 patches grown; rendering
+00:25:31 expansion round: 32 of 47 show papyrus fibre and are kept
+00:25:31 ink: reader-v3 on 786 kept patches, both directions
+00:54:08 finished scout of PHerc0257: 786 patches kept, 786 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:54:08 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:54:08 expansion round: growing 48 patches with 12 workers
+01:01:51 expansion round: 47 patches grown; rendering
+01:06:20 expansion round: 30 of 47 show papyrus fibre and are kept
+01:06:20 ink: reader-v3 on 816 kept patches, both directions
+01:33:11 finished scout of PHerc0257: 816 patches kept, 816 with ink pictures. Tell Claude: scout PHerc0257 done.
+22:04:27 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+22:04:27 expansion round: growing 48 patches with 12 workers
+22:13:36 expansion round: 18 patches grown; rendering
+22:31:45 expansion round: 7 of 18 show papyrus fibre and are kept
+22:31:45 ink: reader-v3 on 823 kept patches, both directions
+22:38:36 finished scout of PHerc0257: 823 patches kept, 823 with ink pictures. Tell Claude: scout PHerc0257 done.
+22:38:36 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+22:38:36 expansion round: growing 48 patches with 12 workers
+22:47:59 expansion round: 32 patches grown; rendering
+23:03:46 expansion round: 20 of 32 show papyrus fibre and are kept
+23:03:46 ink: reader-v3 on 843 kept patches, both directions
+23:22:09 finished scout of PHerc0257: 843 patches kept, 843 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:22:10 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:22:10 expansion round: growing 48 patches with 12 workers
+23:31:16 expansion round: 31 patches grown; rendering
+23:43:16 expansion round: 22 of 31 show papyrus fibre and are kept
+23:43:16 ink: reader-v3 on 865 kept patches, both directions
+00:04:01 finished scout of PHerc0257: 865 patches kept, 865 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:04:01 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:04:01 expansion round: growing 48 patches with 12 workers
+00:13:17 expansion round: 26 patches grown; rendering
+00:20:37 expansion round: 15 of 26 show papyrus fibre and are kept
+00:20:37 ink: reader-v3 on 880 kept patches, both directions
+00:35:57 finished scout of PHerc0257: 880 patches kept, 880 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:35:57 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:35:57 expansion round: growing 48 patches with 12 workers
+00:46:00 expansion round: 27 patches grown; rendering
+00:51:41 expansion round: 17 of 27 show papyrus fibre and are kept
+00:51:41 ink: reader-v3 on 897 kept patches, both directions
+01:07:51 finished scout of PHerc0257: 897 patches kept, 897 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:07:51 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:07:51 expansion round: growing 48 patches with 12 workers
+01:15:54 expansion round: 28 patches grown; rendering
+01:24:15 expansion round: 20 of 28 show papyrus fibre and are kept
+01:24:15 ink: reader-v3 on 917 kept patches, both directions
+01:42:10 finished scout of PHerc0257: 917 patches kept, 917 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:42:10 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:42:10 expansion round: growing 48 patches with 12 workers
+01:50:59 expansion round: 32 patches grown; rendering
+02:01:42 expansion round: 28 of 32 show papyrus fibre and are kept
+02:01:42 ink: reader-v3 on 945 kept patches, both directions
+02:27:14 finished scout of PHerc0257: 945 patches kept, 945 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:27:14 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:27:14 expansion round: growing 48 patches with 12 workers
+02:35:35 expansion round: 30 patches grown; rendering
+02:45:13 expansion round: 20 of 30 show papyrus fibre and are kept
+02:45:13 ink: reader-v3 on 965 kept patches, both directions
+03:03:09 finished scout of PHerc0257: 965 patches kept, 965 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:03:09 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:03:09 expansion round: growing 48 patches with 12 workers
+03:10:58 expansion round: 26 patches grown; rendering
+03:18:54 expansion round: 17 of 26 show papyrus fibre and are kept
+03:18:54 ink: reader-v3 on 982 kept patches, both directions
+03:34:11 finished scout of PHerc0257: 982 patches kept, 982 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:34:11 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:34:11 expansion round: growing 48 patches with 12 workers
+03:42:36 expansion round: 30 patches grown; rendering
+03:55:26 expansion round: 20 of 30 show papyrus fibre and are kept
+03:55:26 ink: reader-v3 on 1002 kept patches, both directions
+04:13:24 finished scout of PHerc0257: 1002 patches kept, 1002 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:13:24 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:13:24 expansion round: growing 48 patches with 12 workers
+04:21:06 expansion round: 27 patches grown; rendering
+04:30:54 expansion round: 14 of 27 show papyrus fibre and are kept
+04:30:54 ink: reader-v3 on 1016 kept patches, both directions
+04:43:31 finished scout of PHerc0257: 1016 patches kept, 1016 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:43:31 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:43:31 expansion round: growing 48 patches with 12 workers
+04:51:57 expansion round: 30 patches grown; rendering
+05:01:24 expansion round: 24 of 30 show papyrus fibre and are kept
+05:01:24 ink: reader-v3 on 1040 kept patches, both directions
+05:22:54 finished scout of PHerc0257: 1040 patches kept, 1040 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:22:54 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:22:54 expansion round: growing 48 patches with 12 workers
+05:31:07 expansion round: 29 patches grown; rendering
+05:40:00 expansion round: 23 of 29 show papyrus fibre and are kept
+05:40:00 ink: reader-v3 on 1063 kept patches, both directions
+06:00:47 finished scout of PHerc0257: 1063 patches kept, 1063 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:00:47 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:00:47 expansion round: growing 48 patches with 12 workers
+06:09:01 expansion round: 29 patches grown; rendering
+06:17:49 expansion round: 23 of 29 show papyrus fibre and are kept
+06:17:49 ink: reader-v3 on 1086 kept patches, both directions
+06:38:14 finished scout of PHerc0257: 1086 patches kept, 1086 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:05:38 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:05:38 expansion round: growing 48 patches with 12 workers
+01:14:00 expansion round: 30 patches grown; rendering
+01:18:47 expansion round: 21 of 30 show papyrus fibre and are kept
+01:18:47 ink: reader-v3 on 1107 kept patches, both directions
+01:37:34 finished scout of PHerc0257: 1107 patches kept, 1107 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:37:35 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:37:35 expansion round: growing 48 patches with 12 workers
+01:45:57 expansion round: 32 patches grown; rendering
+01:50:57 expansion round: 22 of 32 show papyrus fibre and are kept
+01:50:57 ink: reader-v3 on 1129 kept patches, both directions
+02:10:28 finished scout of PHerc0257: 1129 patches kept, 1129 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:10:29 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:10:29 expansion round: growing 48 patches with 12 workers
+02:19:02 expansion round: 31 patches grown; rendering
+02:24:09 expansion round: 19 of 31 show papyrus fibre and are kept
+02:24:09 ink: reader-v3 on 1148 kept patches, both directions
+02:41:11 finished scout of PHerc0257: 1148 patches kept, 1148 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:41:11 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:41:11 expansion round: growing 48 patches with 12 workers
+02:49:50 expansion round: 32 patches grown; rendering
+02:54:57 expansion round: 20 of 32 show papyrus fibre and are kept
+02:54:57 ink: reader-v3 on 1168 kept patches, both directions
+03:12:44 finished scout of PHerc0257: 1168 patches kept, 1168 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:12:45 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:12:45 expansion round: growing 48 patches with 12 workers
+03:21:06 expansion round: 30 patches grown; rendering
+03:26:21 expansion round: 21 of 30 show papyrus fibre and are kept
+03:26:21 ink: reader-v3 on 1189 kept patches, both directions
+03:45:08 finished scout of PHerc0257: 1189 patches kept, 1189 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:45:08 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:45:08 expansion round: growing 48 patches with 12 workers
+03:53:00 expansion round: 29 patches grown; rendering
+03:57:32 expansion round: 17 of 29 show papyrus fibre and are kept
+03:57:33 ink: reader-v3 on 1206 kept patches, both directions
+04:12:39 finished scout of PHerc0257: 1206 patches kept, 1206 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:12:39 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:12:39 expansion round: growing 48 patches with 12 workers
+04:21:17 expansion round: 31 patches grown; rendering
+04:26:06 expansion round: 23 of 31 show papyrus fibre and are kept
+04:26:06 ink: reader-v3 on 1229 kept patches, both directions
+04:46:45 finished scout of PHerc0257: 1229 patches kept, 1229 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:46:45 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:46:45 expansion round: growing 48 patches with 12 workers
+04:54:39 expansion round: 30 patches grown; rendering
+04:59:21 expansion round: 20 of 30 show papyrus fibre and are kept
+04:59:21 ink: reader-v3 on 1249 kept patches, both directions
+05:17:08 finished scout of PHerc0257: 1249 patches kept, 1249 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:17:08 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:17:08 expansion round: growing 48 patches with 12 workers
+05:25:02 expansion round: 29 patches grown; rendering
+05:29:39 expansion round: 16 of 29 show papyrus fibre and are kept
+05:29:39 ink: reader-v3 on 1265 kept patches, both directions
+05:44:03 finished scout of PHerc0257: 1265 patches kept, 1265 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:44:03 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:44:03 expansion round: growing 48 patches with 12 workers
+05:52:04 expansion round: 30 patches grown; rendering
+05:56:55 expansion round: 16 of 30 show papyrus fibre and are kept
+05:56:55 ink: reader-v3 on 1281 kept patches, both directions
+06:11:14 finished scout of PHerc0257: 1281 patches kept, 1281 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:11:14 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:11:14 expansion round: growing 48 patches with 12 workers
+06:18:36 expansion round: 27 patches grown; rendering
+06:22:52 expansion round: 17 of 27 show papyrus fibre and are kept
+06:22:52 ink: reader-v3 on 1298 kept patches, both directions
+06:37:59 finished scout of PHerc0257: 1298 patches kept, 1298 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:38:00 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:38:00 expansion round: growing 48 patches with 12 workers
+06:45:50 expansion round: 28 patches grown; rendering
+06:52:05 expansion round: 20 of 28 show papyrus fibre and are kept
+06:52:05 ink: reader-v3 on 1318 kept patches, both directions
+07:10:00 finished scout of PHerc0257: 1318 patches kept, 1318 with ink pictures. Tell Claude: scout PHerc0257 done.
+07:10:00 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+07:10:00 expansion round: growing 48 patches with 12 workers
+07:18:19 expansion round: 31 patches grown; rendering
+07:23:09 expansion round: 23 of 31 show papyrus fibre and are kept
+07:23:09 ink: reader-v3 on 1341 kept patches, both directions
+07:43:48 finished scout of PHerc0257: 1341 patches kept, 1341 with ink pictures. Tell Claude: scout PHerc0257 done.
+21:33:03 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+21:33:03 expansion round: growing 48 patches with 12 workers
+21:42:04 expansion round: 31 patches grown; rendering
+21:47:27 expansion round: 19 of 31 show papyrus fibre and are kept
+21:47:27 ink: reader-v3 on 1360 kept patches, both directions
+22:05:07 finished scout of PHerc0257: 1360 patches kept, 1360 with ink pictures. Tell Claude: scout PHerc0257 done.
+22:05:08 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+22:05:08 expansion round: growing 48 patches with 12 workers
+22:13:46 expansion round: 28 patches grown; rendering
+22:18:58 expansion round: 18 of 28 show papyrus fibre and are kept
+22:18:58 ink: reader-v3 on 1378 kept patches, both directions
+22:35:30 finished scout of PHerc0257: 1378 patches kept, 1378 with ink pictures. Tell Claude: scout PHerc0257 done.
+22:35:30 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+22:35:30 expansion round: growing 48 patches with 12 workers
+22:44:10 expansion round: 30 patches grown; rendering
+22:49:40 expansion round: 19 of 30 show papyrus fibre and are kept
+22:49:40 ink: reader-v3 on 1397 kept patches, both directions
+23:06:56 finished scout of PHerc0257: 1397 patches kept, 1397 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:06:56 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:06:56 expansion round: growing 48 patches with 12 workers
+23:15:02 expansion round: 31 patches grown; rendering
+23:20:11 expansion round: 18 of 31 show papyrus fibre and are kept
+23:20:11 ink: reader-v3 on 1415 kept patches, both directions
+23:36:12 finished scout of PHerc0257: 1415 patches kept, 1415 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:36:12 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:36:12 expansion round: growing 48 patches with 12 workers
+23:44:28 expansion round: 32 patches grown; rendering
+23:50:06 expansion round: 21 of 32 show papyrus fibre and are kept
+23:50:06 ink: reader-v3 on 1436 kept patches, both directions
+00:08:46 finished scout of PHerc0257: 1436 patches kept, 1436 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:08:46 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:08:46 expansion round: growing 48 patches with 12 workers
+00:16:48 expansion round: 29 patches grown; rendering
+00:21:34 expansion round: 24 of 29 show papyrus fibre and are kept
+00:21:34 ink: reader-v3 on 1460 kept patches, both directions
+00:42:53 finished scout of PHerc0257: 1460 patches kept, 1460 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:42:53 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:42:53 expansion round: growing 48 patches with 12 workers
+00:51:06 expansion round: 29 patches grown; rendering
+00:56:18 expansion round: 17 of 29 show papyrus fibre and are kept
+00:56:18 ink: reader-v3 on 1477 kept patches, both directions
+01:11:24 finished scout of PHerc0257: 1477 patches kept, 1477 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:11:24 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:11:24 expansion round: growing 48 patches with 12 workers
+01:19:50 expansion round: 30 patches grown; rendering
+01:25:05 expansion round: 19 of 30 show papyrus fibre and are kept
+01:25:05 ink: reader-v3 on 1496 kept patches, both directions
+01:41:58 finished scout of PHerc0257: 1496 patches kept, 1496 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:41:58 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:41:58 expansion round: growing 48 patches with 12 workers
+01:49:43 expansion round: 29 patches grown; rendering
+01:54:38 expansion round: 22 of 29 show papyrus fibre and are kept
+01:54:38 ink: reader-v3 on 1518 kept patches, both directions
+02:14:10 finished scout of PHerc0257: 1518 patches kept, 1518 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:14:10 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:14:10 expansion round: growing 48 patches with 12 workers
+02:22:31 expansion round: 30 patches grown; rendering
+02:27:22 expansion round: 21 of 30 show papyrus fibre and are kept
+02:27:22 ink: reader-v3 on 1539 kept patches, both directions
+02:46:04 finished scout of PHerc0257: 1539 patches kept, 1539 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:46:04 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:46:04 expansion round: growing 48 patches with 12 workers
+02:54:54 expansion round: 32 patches grown; rendering
+03:00:45 expansion round: 17 of 32 show papyrus fibre and are kept
+03:00:45 ink: reader-v3 on 1556 kept patches, both directions
+03:15:57 finished scout of PHerc0257: 1556 patches kept, 1556 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:15:57 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:15:57 expansion round: growing 48 patches with 12 workers
+03:24:46 expansion round: 33 patches grown; rendering
+03:30:13 expansion round: 21 of 33 show papyrus fibre and are kept
+03:30:13 ink: reader-v3 on 1577 kept patches, both directions
+03:49:03 finished scout of PHerc0257: 1577 patches kept, 1577 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:49:03 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:49:04 expansion round: growing 48 patches with 12 workers
+03:57:48 expansion round: 32 patches grown; rendering
+04:03:22 expansion round: 18 of 32 show papyrus fibre and are kept
+04:03:22 ink: reader-v3 on 1595 kept patches, both directions
+04:19:33 finished scout of PHerc0257: 1595 patches kept, 1595 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:19:33 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:19:33 expansion round: growing 48 patches with 12 workers
+04:27:37 expansion round: 29 patches grown; rendering
+04:32:26 expansion round: 18 of 29 show papyrus fibre and are kept
+04:32:26 ink: reader-v3 on 1613 kept patches, both directions
+04:48:38 finished scout of PHerc0257: 1613 patches kept, 1613 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:48:38 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:48:38 expansion round: growing 48 patches with 12 workers
+04:57:01 expansion round: 30 patches grown; rendering
+05:02:11 expansion round: 16 of 30 show papyrus fibre and are kept
+05:02:11 ink: reader-v3 on 1629 kept patches, both directions
+05:16:36 finished scout of PHerc0257: 1629 patches kept, 1629 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:16:36 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:16:36 expansion round: growing 48 patches with 12 workers
+05:24:55 expansion round: 31 patches grown; rendering
+05:30:10 expansion round: 22 of 31 show papyrus fibre and are kept
+05:30:10 ink: reader-v3 on 1651 kept patches, both directions
+05:49:53 finished scout of PHerc0257: 1651 patches kept, 1651 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:49:53 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:49:53 expansion round: growing 48 patches with 12 workers
+05:58:22 expansion round: 31 patches grown; rendering
+06:03:45 expansion round: 22 of 31 show papyrus fibre and are kept
+06:03:45 ink: reader-v3 on 1673 kept patches, both directions
+06:23:29 finished scout of PHerc0257: 1673 patches kept, 1673 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:23:29 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:23:29 expansion round: growing 48 patches with 12 workers
+06:31:24 expansion round: 29 patches grown; rendering
+06:36:17 expansion round: 19 of 29 show papyrus fibre and are kept
+06:36:18 ink: reader-v3 on 1692 kept patches, both directions
+06:53:32 finished scout of PHerc0257: 1692 patches kept, 1692 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:18:27 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:18:28 expansion round: growing 48 patches with 12 workers
+23:26:23 expansion round: 29 patches grown; rendering
+23:31:08 expansion round: 22 of 29 show papyrus fibre and are kept
+23:31:08 ink: reader-v3 on 1714 kept patches, both directions
+23:50:49 finished scout of PHerc0257: 1714 patches kept, 1714 with ink pictures. Tell Claude: scout PHerc0257 done.
+23:50:49 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+23:50:49 expansion round: growing 48 patches with 12 workers
+23:58:49 expansion round: 30 patches grown; rendering
+00:03:34 expansion round: 22 of 30 show papyrus fibre and are kept
+00:03:34 ink: reader-v3 on 1736 kept patches, both directions
+00:23:13 finished scout of PHerc0257: 1736 patches kept, 1736 with ink pictures. Tell Claude: scout PHerc0257 done.
+00:23:13 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+00:23:13 expansion round: growing 48 patches with 12 workers
+00:32:05 expansion round: 33 patches grown; rendering
+00:37:11 expansion round: 28 of 33 show papyrus fibre and are kept
+00:37:11 ink: reader-v3 on 1764 kept patches, both directions
+01:02:08 finished scout of PHerc0257: 1764 patches kept, 1764 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:02:08 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:02:08 expansion round: growing 48 patches with 12 workers
+01:09:48 expansion round: 28 patches grown; rendering
+01:14:08 expansion round: 16 of 28 show papyrus fibre and are kept
+01:14:08 ink: reader-v3 on 1780 kept patches, both directions
+01:28:31 finished scout of PHerc0257: 1780 patches kept, 1780 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:28:31 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:28:31 expansion round: growing 48 patches with 12 workers
+01:36:22 expansion round: 29 patches grown; rendering
+01:41:06 expansion round: 17 of 29 show papyrus fibre and are kept
+01:41:06 ink: reader-v3 on 1797 kept patches, both directions
+01:56:21 finished scout of PHerc0257: 1797 patches kept, 1797 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:56:21 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:56:21 expansion round: growing 48 patches with 12 workers
+02:04:43 expansion round: 31 patches grown; rendering
+02:10:02 expansion round: 17 of 31 show papyrus fibre and are kept
+02:10:02 ink: reader-v3 on 1814 kept patches, both directions
+02:25:17 finished scout of PHerc0257: 1814 patches kept, 1814 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:25:17 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:25:17 expansion round: growing 48 patches with 12 workers
+02:33:38 expansion round: 32 patches grown; rendering
+02:38:45 expansion round: 21 of 32 show papyrus fibre and are kept
+02:38:45 ink: reader-v3 on 1835 kept patches, both directions
+02:57:32 finished scout of PHerc0257: 1835 patches kept, 1835 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:57:32 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:57:32 expansion round: growing 48 patches with 12 workers
+03:04:51 expansion round: 27 patches grown; rendering
+03:09:24 expansion round: 18 of 27 show papyrus fibre and are kept
+03:09:25 ink: reader-v3 on 1853 kept patches, both directions
+03:25:32 finished scout of PHerc0257: 1853 patches kept, 1853 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:25:32 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:25:32 expansion round: growing 48 patches with 12 workers
+03:33:51 expansion round: 30 patches grown; rendering
+03:39:12 expansion round: 16 of 30 show papyrus fibre and are kept
+03:39:12 ink: reader-v3 on 1869 kept patches, both directions
+03:53:34 finished scout of PHerc0257: 1869 patches kept, 1869 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:53:34 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:53:34 expansion round: growing 48 patches with 12 workers
+04:03:11 expansion round: 36 patches grown; rendering
+04:09:05 expansion round: 21 of 36 show papyrus fibre and are kept
+04:09:05 ink: reader-v3 on 1890 kept patches, both directions
+04:27:51 finished scout of PHerc0257: 1890 patches kept, 1890 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:27:51 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:27:51 expansion round: growing 48 patches with 12 workers
+04:35:24 expansion round: 28 patches grown; rendering
+04:40:12 expansion round: 18 of 28 show papyrus fibre and are kept
+04:40:12 ink: reader-v3 on 1908 kept patches, both directions
+04:56:21 finished scout of PHerc0257: 1908 patches kept, 1908 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:56:21 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:56:21 expansion round: growing 48 patches with 12 workers
+05:04:36 expansion round: 30 patches grown; rendering
+05:09:36 expansion round: 19 of 30 show papyrus fibre and are kept
+05:09:36 ink: reader-v3 on 1927 kept patches, both directions
+05:26:38 finished scout of PHerc0257: 1927 patches kept, 1927 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:26:38 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:26:38 expansion round: growing 48 patches with 12 workers
+05:34:37 expansion round: 30 patches grown; rendering
+05:39:11 expansion round: 19 of 30 show papyrus fibre and are kept
+05:39:11 ink: reader-v3 on 1946 kept patches, both directions
+05:56:13 finished scout of PHerc0257: 1946 patches kept, 1946 with ink pictures. Tell Claude: scout PHerc0257 done.
+11:31:14 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+11:31:14 expansion round: growing 24 patches with 6 workers
+11:39:00 expansion round: 24 patches grown; rendering
+11:43:33 expansion round: 17 of 24 show papyrus fibre and are kept
+11:43:33 ink: reader-v3 on 1963 kept patches, both directions
+11:59:17 finished scout of PHerc0257: 1963 patches kept, 1963 with ink pictures. Tell Claude: scout PHerc0257 done.
+11:59:17 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+11:59:17 expansion round: growing 24 patches with 6 workers
+12:07:18 expansion round: 24 patches grown; rendering
+12:11:20 expansion round: 16 of 24 show papyrus fibre and are kept
+12:11:20 ink: reader-v3 on 1979 kept patches, both directions
+12:25:56 finished scout of PHerc0257: 1979 patches kept, 1979 with ink pictures. Tell Claude: scout PHerc0257 done.
+12:25:56 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+12:25:56 expansion round: growing 24 patches with 6 workers
+12:32:36 expansion round: 24 patches grown; rendering
+12:36:53 expansion round: 16 of 24 show papyrus fibre and are kept
+12:36:53 ink: reader-v3 on 1995 kept patches, both directions
+12:51:16 finished scout of PHerc0257: 1995 patches kept, 1995 with ink pictures. Tell Claude: scout PHerc0257 done.
+12:51:16 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+12:51:16 expansion round: growing 24 patches with 6 workers
+12:58:46 expansion round: 24 patches grown; rendering
+13:03:20 expansion round: 19 of 24 show papyrus fibre and are kept
+13:03:20 ink: reader-v3 on 2014 kept patches, both directions
+13:20:32 finished scout of PHerc0257: 2014 patches kept, 2014 with ink pictures. Tell Claude: scout PHerc0257 done.
+13:20:32 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+13:20:32 expansion round: growing 24 patches with 6 workers
+13:27:09 expansion round: 24 patches grown; rendering
+13:31:21 expansion round: 19 of 24 show papyrus fibre and are kept
+13:31:21 ink: reader-v3 on 2033 kept patches, both directions
+13:48:26 finished scout of PHerc0257: 2033 patches kept, 2033 with ink pictures. Tell Claude: scout PHerc0257 done.
+13:48:26 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+13:48:26 expansion round: growing 24 patches with 6 workers
+13:55:02 expansion round: 24 patches grown; rendering
+13:58:51 expansion round: 15 of 24 show papyrus fibre and are kept
+13:58:51 ink: reader-v3 on 2048 kept patches, both directions
+14:12:22 finished scout of PHerc0257: 2048 patches kept, 2048 with ink pictures. Tell Claude: scout PHerc0257 done.
+14:12:22 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+14:12:22 expansion round: growing 24 patches with 6 workers
+14:19:12 expansion round: 24 patches grown; rendering
+14:23:30 expansion round: 15 of 24 show papyrus fibre and are kept
+14:23:30 ink: reader-v3 on 2063 kept patches, both directions
+14:37:01 finished scout of PHerc0257: 2063 patches kept, 2063 with ink pictures. Tell Claude: scout PHerc0257 done.
+14:37:01 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+14:37:01 expansion round: growing 24 patches with 6 workers
+14:43:32 expansion round: 24 patches grown; rendering
+14:47:31 expansion round: 12 of 24 show papyrus fibre and are kept
+14:47:31 ink: reader-v3 on 2075 kept patches, both directions
+14:58:21 finished scout of PHerc0257: 2075 patches kept, 2075 with ink pictures. Tell Claude: scout PHerc0257 done.
+14:58:21 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+14:58:22 expansion round: growing 24 patches with 6 workers
+15:04:56 expansion round: 24 patches grown; rendering
+15:09:00 expansion round: 18 of 24 show papyrus fibre and are kept
+15:09:00 ink: reader-v3 on 2093 kept patches, both directions
+15:25:09 finished scout of PHerc0257: 2093 patches kept, 2093 with ink pictures. Tell Claude: scout PHerc0257 done.
+15:25:09 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+15:25:09 expansion round: growing 24 patches with 6 workers
+15:31:35 expansion round: 24 patches grown; rendering
+15:35:30 expansion round: 15 of 24 show papyrus fibre and are kept
+15:35:30 ink: reader-v3 on 2108 kept patches, both directions
+15:49:07 finished scout of PHerc0257: 2108 patches kept, 2108 with ink pictures. Tell Claude: scout PHerc0257 done.
+15:49:07 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+15:49:07 expansion round: growing 24 patches with 6 workers
+15:55:39 expansion round: 24 patches grown; rendering
+15:59:41 expansion round: 20 of 24 show papyrus fibre and are kept
+15:59:42 ink: reader-v3 on 2128 kept patches, both directions
+16:17:27 finished scout of PHerc0257: 2128 patches kept, 2128 with ink pictures. Tell Claude: scout PHerc0257 done.
+16:17:27 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+16:17:27 expansion round: growing 24 patches with 6 workers
+16:23:42 expansion round: 24 patches grown; rendering
+16:27:52 expansion round: 17 of 24 show papyrus fibre and are kept
+16:27:52 ink: reader-v3 on 2145 kept patches, both directions
+16:42:59 finished scout of PHerc0257: 2145 patches kept, 2145 with ink pictures. Tell Claude: scout PHerc0257 done.
+16:42:59 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+16:42:59 expansion round: growing 24 patches with 6 workers
+16:49:21 expansion round: 24 patches grown; rendering
+16:53:25 expansion round: 15 of 24 show papyrus fibre and are kept
+16:53:25 ink: reader-v3 on 2160 kept patches, both directions
+17:06:45 finished scout of PHerc0257: 2160 patches kept, 2160 with ink pictures. Tell Claude: scout PHerc0257 done.
+17:06:45 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+17:06:45 expansion round: growing 24 patches with 6 workers
+17:13:11 expansion round: 24 patches grown; rendering
+17:17:05 expansion round: 20 of 24 show papyrus fibre and are kept
+17:17:05 ink: reader-v3 on 2180 kept patches, both directions
+17:34:51 finished scout of PHerc0257: 2180 patches kept, 2180 with ink pictures. Tell Claude: scout PHerc0257 done.
+17:34:51 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+17:34:51 expansion round: growing 24 patches with 6 workers
+17:41:19 expansion round: 24 patches grown; rendering
+17:45:25 expansion round: 11 of 24 show papyrus fibre and are kept
+17:45:25 ink: reader-v3 on 2191 kept patches, both directions
+17:55:12 finished scout of PHerc0257: 2191 patches kept, 2191 with ink pictures. Tell Claude: scout PHerc0257 done.
+17:55:12 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+17:55:12 expansion round: growing 24 patches with 6 workers
+18:01:31 expansion round: 24 patches grown; rendering
+18:05:31 expansion round: 13 of 24 show papyrus fibre and are kept
+18:05:31 ink: reader-v3 on 2204 kept patches, both directions
+18:17:04 finished scout of PHerc0257: 2204 patches kept, 2204 with ink pictures. Tell Claude: scout PHerc0257 done.
+18:17:04 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+18:17:04 expansion round: growing 24 patches with 6 workers
+18:23:24 expansion round: 24 patches grown; rendering
+18:27:24 expansion round: 16 of 24 show papyrus fibre and are kept
+18:27:24 ink: reader-v3 on 2220 kept patches, both directions
+18:41:37 finished scout of PHerc0257: 2220 patches kept, 2220 with ink pictures. Tell Claude: scout PHerc0257 done.
+18:41:37 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+18:41:37 expansion round: growing 24 patches with 6 workers
+18:48:10 expansion round: 24 patches grown; rendering
+18:52:12 expansion round: 17 of 24 show papyrus fibre and are kept
+18:52:12 ink: reader-v3 on 2237 kept patches, both directions
+19:07:19 finished scout of PHerc0257: 2237 patches kept, 2237 with ink pictures. Tell Claude: scout PHerc0257 done.
+01:38:07 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+01:38:07 expansion round: growing 48 patches with 12 workers
+01:46:06 expansion round: 30 patches grown; rendering
+01:50:57 expansion round: 17 of 30 show papyrus fibre and are kept
+01:50:57 ink: reader-v3 on 2254 kept patches, both directions
+02:06:01 finished scout of PHerc0257: 2254 patches kept, 2254 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:06:01 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:06:01 expansion round: growing 48 patches with 12 workers
+02:13:54 expansion round: 29 patches grown; rendering
+02:18:43 expansion round: 17 of 29 show papyrus fibre and are kept
+02:18:43 ink: reader-v3 on 2271 kept patches, both directions
+02:33:47 finished scout of PHerc0257: 2271 patches kept, 2271 with ink pictures. Tell Claude: scout PHerc0257 done.
+02:33:47 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+02:33:47 expansion round: growing 48 patches with 12 workers
+02:41:52 expansion round: 30 patches grown; rendering
+02:46:50 expansion round: 20 of 30 show papyrus fibre and are kept
+02:46:50 ink: reader-v3 on 2291 kept patches, both directions
+03:04:33 finished scout of PHerc0257: 2291 patches kept, 2291 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:04:33 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:04:34 expansion round: growing 48 patches with 12 workers
+03:13:04 expansion round: 32 patches grown; rendering
+03:18:21 expansion round: 22 of 32 show papyrus fibre and are kept
+03:18:21 ink: reader-v3 on 2313 kept patches, both directions
+03:37:51 finished scout of PHerc0257: 2313 patches kept, 2313 with ink pictures. Tell Claude: scout PHerc0257 done.
+03:37:51 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+03:37:51 expansion round: growing 48 patches with 12 workers
+03:46:03 expansion round: 30 patches grown; rendering
+03:50:54 expansion round: 15 of 30 show papyrus fibre and are kept
+03:50:54 ink: reader-v3 on 2328 kept patches, both directions
+04:04:12 finished scout of PHerc0257: 2328 patches kept, 2328 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:04:12 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:04:12 expansion round: growing 48 patches with 12 workers
+04:12:53 expansion round: 31 patches grown; rendering
+04:17:53 expansion round: 17 of 31 show papyrus fibre and are kept
+04:17:53 ink: reader-v3 on 2345 kept patches, both directions
+04:32:58 finished scout of PHerc0257: 2345 patches kept, 2345 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:32:58 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:32:58 expansion round: growing 48 patches with 12 workers
+04:40:24 expansion round: 27 patches grown; rendering
+04:44:35 expansion round: 13 of 27 show papyrus fibre and are kept
+04:44:35 ink: reader-v3 on 2358 kept patches, both directions
+04:56:07 finished scout of PHerc0257: 2358 patches kept, 2358 with ink pictures. Tell Claude: scout PHerc0257 done.
+04:56:07 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+04:56:07 expansion round: growing 48 patches with 12 workers
+05:03:37 expansion round: 27 patches grown; rendering
+05:07:47 expansion round: 16 of 27 show papyrus fibre and are kept
+05:07:47 ink: reader-v3 on 2374 kept patches, both directions
+05:21:59 finished scout of PHerc0257: 2374 patches kept, 2374 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:21:59 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:21:59 expansion round: growing 48 patches with 12 workers
+05:29:53 expansion round: 28 patches grown; rendering
+05:34:30 expansion round: 20 of 28 show papyrus fibre and are kept
+05:34:30 ink: reader-v3 on 2394 kept patches, both directions
+05:52:15 finished scout of PHerc0257: 2394 patches kept, 2394 with ink pictures. Tell Claude: scout PHerc0257 done.
+05:52:15 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+05:52:15 expansion round: growing 48 patches with 12 workers
+05:59:51 expansion round: 28 patches grown; rendering
+06:04:30 expansion round: 15 of 28 show papyrus fibre and are kept
+06:04:30 ink: reader-v3 on 2409 kept patches, both directions
+06:17:48 finished scout of PHerc0257: 2409 patches kept, 2409 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:17:49 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:17:49 expansion round: growing 48 patches with 12 workers
+06:25:56 expansion round: 30 patches grown; rendering
+06:30:37 expansion round: 18 of 30 show papyrus fibre and are kept
+06:30:37 ink: reader-v3 on 2427 kept patches, both directions
+06:46:35 finished scout of PHerc0257: 2427 patches kept, 2427 with ink pictures. Tell Claude: scout PHerc0257 done.
+06:46:35 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+06:46:35 expansion round: growing 48 patches with 12 workers
+06:54:41 expansion round: 30 patches grown; rendering
+06:59:36 expansion round: 27 of 30 show papyrus fibre and are kept
+06:59:36 ink: reader-v3 on 2454 kept patches, both directions
+07:23:32 finished scout of PHerc0257: 2454 patches kept, 2454 with ink pictures. Tell Claude: scout PHerc0257 done.
+07:23:32 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+07:23:32 expansion round: growing 48 patches with 12 workers
+07:31:36 expansion round: 27 patches grown; rendering
+07:36:12 expansion round: 17 of 27 show papyrus fibre and are kept
+07:36:12 ink: reader-v3 on 2471 kept patches, both directions
+07:51:25 finished scout of PHerc0257: 2471 patches kept, 2471 with ink pictures. Tell Claude: scout PHerc0257 done.
+07:51:25 scout PHerc0257: volume 20250821151750-9.362um-1.2m-113keV-masked.zarr (9.362 um), prediction 20250821151750-surface-20260413222639-surface-m7-L0-th0.2
+07:51:25 expansion round: growing 48 patches with 12 workers
+07:59:27 expansion round: 29 patches grown; rendering
+08:04:11 expansion round: 16 of 29 show papyrus fibre and are kept
+08:04:11 ink: reader-v3 on 2487 kept patches, both directions
+08:18:23 finished scout of PHerc0257: 2487 patches kept, 2487 with ink pictures. Tell Claude: scout PHerc0257 done.
+13:41:42 aimed scout 'second' on PHerc0257: 8 points per round, up to 1 rounds, 6 workers, around auto_grown_20261216071514868 auto_grown_20261216221005325
+13:41:44 round 1: growing 8 patches with 6 workers
+13:48:14 round 1: 8 patches grown; rendering
+13:59:32 round 1: 1 of 8 show papyrus fibre and are kept
+14:12:50 round 1 done: 1 patches kept so far in 'second'
+14:12:50 aimed scout 'second' finished after 1 rounds: 1 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-second-kept.txt). Tell Claude: aimed scout second done.
+21:48:17 aimed scout 'second' on PHerc0257: 8 patches per round, up to 1 rounds, 6 workers, around auto_grown_20261216071514868 auto_grown_20261216221005325 auto_grown_20261218032642133 auto_grown_20261211022550034
+21:48:17 round 1: growing 8 patches with 6 workers from a pool of 4
+21:51:48 round 1: 8 patches grown; rendering
+21:53:16 round 1: 3 of 8 show papyrus fibre and are kept
+21:56:27 round 1 done: 3 patches kept so far in 'second'
+21:56:27 aimed scout 'second' finished after 1 rounds: 3 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-second-kept.txt). Tell Claude: aimed scout second done.
+22:06:52 aimed scout 'second' on PHerc0257: 24 patches per round, up to 20 rounds, 12 workers, around auto_grown_20261216071514868 auto_grown_20261216221005325 auto_grown_20261218032642133 auto_grown_20261211022550034
+22:06:52 round 1: growing 24 patches with 12 workers from a pool of 7
+22:11:49 round 1: 13 patches grown; rendering
+22:15:02 round 1: 7 of 13 show papyrus fibre and are kept
+22:22:43 round 1 done: 10 patches kept so far in 'second'
+22:22:43 round 2: growing 24 patches with 12 workers from a pool of 14
+22:27:40 round 2: 13 patches grown; rendering
+22:29:58 round 2: 7 of 13 show papyrus fibre and are kept
+22:37:06 round 2 done: 17 patches kept so far in 'second'
+22:37:06 round 3: growing 24 patches with 12 workers from a pool of 21
+22:41:52 round 3: 13 patches grown; rendering
+22:44:02 round 3: 4 of 13 show papyrus fibre and are kept
+22:48:11 round 3 done: 21 patches kept so far in 'second'
+22:48:11 round 4: growing 24 patches with 12 workers from a pool of 25
+22:52:29 round 4: 15 patches grown; rendering
+22:54:55 round 4: 9 of 15 show papyrus fibre and are kept
+23:03:16 round 4 done: 30 patches kept so far in 'second'
+23:03:16 round 5: growing 24 patches with 12 workers from a pool of 34
+23:07:47 round 5: 16 patches grown; rendering
+23:10:23 round 5: 11 of 16 show papyrus fibre and are kept
+23:20:32 round 5 done: 41 patches kept so far in 'second'
+23:20:32 round 6: growing 24 patches with 12 workers from a pool of 45
+23:24:51 round 6: 15 patches grown; rendering
+23:27:15 round 6: 6 of 15 show papyrus fibre and are kept
+23:32:39 round 6 done: 47 patches kept so far in 'second'
+23:32:39 round 7: growing 24 patches with 12 workers from a pool of 51
+23:37:18 round 7: 14 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261220233326888.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261220233326888.zarr does not exist)
+23:41:03 round 7: 10 of 14 show papyrus fibre and are kept
+23:50:09 round 7 done: 57 patches kept so far in 'second'
+23:50:09 round 8: growing 24 patches with 12 workers from a pool of 61
+23:54:30 round 8: 11 patches grown; rendering
+23:56:57 round 8: 7 of 11 show papyrus fibre and are kept
+00:03:15 round 8 done: 64 patches kept so far in 'second'
+00:03:15 round 9: growing 24 patches with 12 workers from a pool of 68
+00:07:42 round 9: 16 patches grown; rendering
+00:10:37 round 9: 9 of 16 show papyrus fibre and are kept
+00:18:41 round 9 done: 73 patches kept so far in 'second'
+00:18:41 round 10: growing 24 patches with 12 workers from a pool of 77
+00:23:25 round 10: 18 patches grown; rendering
+00:26:27 round 10: 7 of 18 show papyrus fibre and are kept
+00:32:42 round 10 done: 80 patches kept so far in 'second'
+00:32:42 round 11: growing 24 patches with 12 workers from a pool of 84
+00:37:13 round 11: 16 patches grown; rendering
+00:39:53 round 11: 9 of 16 show papyrus fibre and are kept
+00:47:53 round 11 done: 89 patches kept so far in 'second'
+00:47:53 round 12: growing 24 patches with 12 workers from a pool of 93
+00:51:52 round 12: 15 patches grown; rendering
+00:54:14 round 12: 8 of 15 show papyrus fibre and are kept
+01:01:20 round 12 done: 97 patches kept so far in 'second'
+01:01:20 round 13: growing 24 patches with 12 workers from a pool of 101
+01:05:54 round 13: 17 patches grown; rendering
+01:08:35 round 13: 5 of 17 show papyrus fibre and are kept
+01:13:08 round 13 done: 102 patches kept so far in 'second'
+01:13:08 round 14: growing 24 patches with 12 workers from a pool of 106
+01:17:05 round 14: 15 patches grown; rendering
+01:19:25 round 14: 9 of 15 show papyrus fibre and are kept
+01:27:31 round 14 done: 111 patches kept so far in 'second'
+01:27:31 round 15: growing 24 patches with 12 workers from a pool of 115
+01:31:48 round 15: 16 patches grown; rendering
+01:34:17 round 15: 10 of 16 show papyrus fibre and are kept
+01:43:13 round 15 done: 121 patches kept so far in 'second'
+01:43:13 round 16: growing 24 patches with 12 workers from a pool of 125
+01:47:35 round 16: 16 patches grown; rendering
+01:50:09 round 16: 9 of 16 show papyrus fibre and are kept
+01:58:09 round 16 done: 130 patches kept so far in 'second'
+01:58:09 round 17: growing 24 patches with 12 workers from a pool of 134
+02:02:33 round 17: 16 patches grown; rendering
+02:05:09 round 17: 3 of 16 show papyrus fibre and are kept
+02:07:53 round 17 done: 133 patches kept so far in 'second'
+02:07:53 round 18: growing 24 patches with 12 workers from a pool of 137
+02:12:09 round 18: 16 patches grown; rendering
+02:14:39 round 18: 9 of 16 show papyrus fibre and are kept
+02:22:46 round 18 done: 142 patches kept so far in 'second'
+02:22:46 round 19: growing 24 patches with 12 workers from a pool of 146
+02:26:56 round 19: 15 patches grown; rendering
+02:29:25 round 19: 7 of 15 show papyrus fibre and are kept
+02:35:39 round 19 done: 149 patches kept so far in 'second'
+02:35:39 round 20: growing 24 patches with 12 workers from a pool of 153
+02:39:55 round 20: 16 patches grown; rendering
+02:42:27 round 20: 8 of 16 show papyrus fibre and are kept
+02:49:34 round 20 done: 157 patches kept so far in 'second'
+02:49:34 aimed scout 'second' finished after 20 rounds: 157 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-second-kept.txt). Tell Claude: aimed scout second done.
+19:23:07 aimed scout 'third' on PHerc0257: 24 patches per round, up to 20 rounds, 12 workers, around auto_grown_20261217055646203 auto_grown_20261219122817720 auto_grown_20261219155127042
+19:23:07 round 1: growing 24 patches with 12 workers from a pool of 3
+19:27:16 round 1: 15 patches grown; rendering
+19:31:58 round 1: 13 of 15 show papyrus fibre and are kept
+19:53:24 round 1 done: 13 patches kept so far in 'third'
+19:53:24 round 2: growing 24 patches with 12 workers from a pool of 16
+20:41:13 round 2: 8 patches grown; rendering
+20:42:27 round 2: 6 of 8 show papyrus fibre and are kept
+20:48:03 round 2 done: 19 patches kept so far in 'third'
+20:48:03 round 3: growing 24 patches with 12 workers from a pool of 22
+20:51:49 round 3: 12 patches grown; rendering
+20:54:08 round 3: 12 of 12 show papyrus fibre and are kept
+21:05:36 round 3 done: 31 patches kept so far in 'third'
+21:05:37 round 4: growing 24 patches with 12 workers from a pool of 34
+21:09:59 round 4: 14 patches grown; rendering
+21:12:31 round 4: 13 of 14 show papyrus fibre and are kept
+21:24:57 round 4 done: 44 patches kept so far in 'third'
+21:24:57 round 5: growing 24 patches with 12 workers from a pool of 47
+21:29:30 round 5: 15 patches grown; rendering
+21:32:12 round 5: 12 of 15 show papyrus fibre and are kept
+21:43:34 round 5 done: 56 patches kept so far in 'third'
+21:43:34 round 6: growing 24 patches with 12 workers from a pool of 59
+21:47:43 round 6: 13 patches grown; rendering
+21:50:13 round 6: 9 of 13 show papyrus fibre and are kept
+21:58:33 round 6 done: 65 patches kept so far in 'third'
+21:58:33 round 7: growing 24 patches with 12 workers from a pool of 68
+22:02:35 round 7: 15 patches grown; rendering
+22:05:02 round 7: 13 of 15 show papyrus fibre and are kept
+22:16:56 round 7 done: 78 patches kept so far in 'third'
+22:16:57 round 8: growing 24 patches with 12 workers from a pool of 81
+22:20:33 round 8: 14 patches grown; rendering
+22:22:43 round 8: 11 of 14 show papyrus fibre and are kept
+22:32:39 round 8 done: 89 patches kept so far in 'third'
+22:32:39 round 9: growing 24 patches with 12 workers from a pool of 92
+22:37:04 round 9: 16 patches grown; rendering
+22:39:35 round 9: 10 of 16 show papyrus fibre and are kept
+22:48:46 round 9 done: 99 patches kept so far in 'third'
+22:48:46 round 10: growing 24 patches with 12 workers from a pool of 102
+22:52:52 round 10: 15 patches grown; rendering
+22:55:15 round 10: 13 of 15 show papyrus fibre and are kept
+23:06:58 round 10 done: 112 patches kept so far in 'third'
+23:06:58 round 11: growing 24 patches with 12 workers from a pool of 115
+23:11:11 round 11: 16 patches grown; rendering
+23:13:41 round 11: 12 of 16 show papyrus fibre and are kept
+23:24:31 round 11 done: 124 patches kept so far in 'third'
+23:24:31 round 12: growing 24 patches with 12 workers from a pool of 127
+23:28:33 round 12: 13 patches grown; rendering
+23:30:45 round 12: 11 of 13 show papyrus fibre and are kept
+23:40:55 round 12 done: 135 patches kept so far in 'third'
+23:40:56 round 13: growing 24 patches with 12 workers from a pool of 138
+23:44:52 round 13: 15 patches grown; rendering
+23:47:11 round 13: 10 of 15 show papyrus fibre and are kept
+23:56:03 round 13 done: 145 patches kept so far in 'third'
+23:56:03 round 14: growing 24 patches with 12 workers from a pool of 148
+00:00:05 round 14: 11 patches grown; rendering
+00:01:47 round 14: 8 of 11 show papyrus fibre and are kept
+00:08:53 round 14 done: 153 patches kept so far in 'third'
+00:08:53 round 15: growing 24 patches with 12 workers from a pool of 156
+00:12:52 round 15: 14 patches grown; rendering
+00:15:02 round 15: 9 of 14 show papyrus fibre and are kept
+00:23:01 round 15 done: 162 patches kept so far in 'third'
+00:23:01 round 16: growing 24 patches with 12 workers from a pool of 165
+00:27:05 round 16: 15 patches grown; rendering
+00:29:23 round 16: 12 of 15 show papyrus fibre and are kept
+00:40:02 round 16 done: 174 patches kept so far in 'third'
+00:40:02 round 17: growing 24 patches with 12 workers from a pool of 177
+00:43:52 round 17: 15 patches grown; rendering
+00:46:10 round 17: 11 of 15 show papyrus fibre and are kept
+00:55:55 round 17 done: 185 patches kept so far in 'third'
+00:55:55 round 18: growing 24 patches with 12 workers from a pool of 188
+01:00:01 round 18: 16 patches grown; rendering
+01:02:46 round 18: 8 of 16 show papyrus fibre and are kept
+01:09:52 round 18 done: 193 patches kept so far in 'third'
+01:09:52 round 19: growing 24 patches with 12 workers from a pool of 196
+01:13:37 round 19: 15 patches grown; rendering
+01:15:54 round 19: 12 of 15 show papyrus fibre and are kept
+01:26:33 round 19 done: 205 patches kept so far in 'third'
+01:26:33 round 20: growing 24 patches with 12 workers from a pool of 208
+01:30:29 round 20: 15 patches grown; rendering
+01:32:46 round 20: 9 of 15 show papyrus fibre and are kept
+01:40:46 round 20 done: 214 patches kept so far in 'third'
+01:40:46 aimed scout 'third' finished after 20 rounds: 214 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-third-kept.txt). Tell Claude: aimed scout third done.
+01:40:46 aimed scout 'second' on PHerc0257: 24 patches per round, up to 15 rounds, 12 workers, around auto_grown_20261216071514868 auto_grown_20261216221005325 auto_grown_20261218032642133 auto_grown_20261211022550034
+01:40:46 round 1: growing 24 patches with 12 workers from a pool of 161
+01:45:13 round 1: 16 patches grown; rendering
+01:48:26 round 1: 7 of 16 show papyrus fibre and are kept
+01:54:39 round 1 done: 164 patches kept so far in 'second'
+01:54:39 round 2: growing 24 patches with 12 workers from a pool of 168
+01:58:51 round 2: 16 patches grown; rendering
+02:01:30 round 2: 7 of 16 show papyrus fibre and are kept
+02:07:43 round 2 done: 171 patches kept so far in 'second'
+02:07:43 round 3: growing 24 patches with 12 workers from a pool of 175
+02:12:38 round 3: 19 patches grown; rendering
+02:15:42 round 3: 8 of 19 show papyrus fibre and are kept
+02:22:49 round 3 done: 179 patches kept so far in 'second'
+02:22:49 round 4: growing 24 patches with 12 workers from a pool of 183
+02:26:58 round 4: 15 patches grown; rendering
+02:29:35 round 4: 9 of 15 show papyrus fibre and are kept
+02:37:34 round 4 done: 188 patches kept so far in 'second'
+02:37:34 round 5: growing 24 patches with 12 workers from a pool of 192
+02:41:55 round 5: 16 patches grown; rendering
+02:44:24 round 5: 9 of 16 show papyrus fibre and are kept
+02:52:24 round 5 done: 197 patches kept so far in 'second'
+02:52:24 round 6: growing 24 patches with 12 workers from a pool of 201
+02:56:58 round 6: 16 patches grown; rendering
+02:59:32 round 6: 5 of 16 show papyrus fibre and are kept
+03:03:59 round 6 done: 202 patches kept so far in 'second'
+03:03:59 round 7: growing 24 patches with 12 workers from a pool of 206
+03:08:27 round 7: 17 patches grown; rendering
+03:11:18 round 7: 7 of 17 show papyrus fibre and are kept
+03:17:31 round 7 done: 209 patches kept so far in 'second'
+03:17:31 round 8: growing 24 patches with 12 workers from a pool of 213
+03:21:46 round 8: 15 patches grown; rendering
+03:24:06 round 8: 6 of 15 show papyrus fibre and are kept
+03:29:26 round 8 done: 215 patches kept so far in 'second'
+03:29:26 round 9: growing 24 patches with 12 workers from a pool of 219
+03:33:54 round 9: 12 patches grown; rendering
+03:35:54 round 9: 5 of 12 show papyrus fibre and are kept
+03:40:21 round 9 done: 220 patches kept so far in 'second'
+03:40:21 round 10: growing 24 patches with 12 workers from a pool of 224
+03:44:33 round 10: 14 patches grown; rendering
+03:46:50 round 10: 6 of 14 show papyrus fibre and are kept
+03:52:09 round 10 done: 226 patches kept so far in 'second'
+03:52:09 round 11: growing 24 patches with 12 workers from a pool of 230
+03:56:38 round 11: 17 patches grown; rendering
+03:59:17 round 11: 5 of 17 show papyrus fibre and are kept
+04:03:43 round 11 done: 231 patches kept so far in 'second'
+04:03:43 round 12: growing 24 patches with 12 workers from a pool of 235
+04:08:13 round 12: 15 patches grown; rendering
+04:10:31 round 12: 8 of 15 show papyrus fibre and are kept
+04:17:38 round 12 done: 239 patches kept so far in 'second'
+04:17:38 round 13: growing 24 patches with 12 workers from a pool of 243
+04:22:32 round 13: 17 patches grown; rendering
+04:25:31 round 13: 13 of 17 show papyrus fibre and are kept
+04:37:04 round 13 done: 252 patches kept so far in 'second'
+04:37:04 round 14: growing 24 patches with 12 workers from a pool of 256
+04:41:27 round 14: 16 patches grown; rendering
+04:44:05 round 14: 7 of 16 show papyrus fibre and are kept
+04:50:18 round 14 done: 259 patches kept so far in 'second'
+04:50:18 round 15: growing 24 patches with 12 workers from a pool of 263
+04:54:28 round 15: 15 patches grown; rendering
+04:56:49 round 15: 5 of 15 show papyrus fibre and are kept
+05:01:15 round 15 done: 264 patches kept so far in 'second'
+05:01:15 aimed scout 'second' finished after 15 rounds: 264 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-second-kept.txt). Tell Claude: aimed scout second done.

@@ -1,3 +1,4 @@
 .DS_Store
 search/RUNNING.pid
 search/nightly.out
+scripts/__pycache__/

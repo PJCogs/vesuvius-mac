@@ -1,0 +1,585 @@
+20:34:38 start: up to 2000 patches, 11 h, 12 grow workers, 4 ink workers, 50 generations
+20:34:39 backlog: 392 ink runs on already-rendered patches
+report: 200 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+   auto_grown_20261201110501587 0.562 2040x2040
+   auto_grown_20261201090553748 0.553 2040x2040
+22:18:03 backlog done
+22:18:03 batch 1: growing 12 patches
+22:20:28 batch 1: 12 new patches; rendering
+22:22:53 batch 1: ink detection (2 checkpoints x 2 directions)
+report: 212 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+   auto_grown_20261201110501587 0.562 2040x2040
+   auto_grown_20261201090553748 0.553 2040x2040
+22:30:23 batch 1 done: 12 of 2000 patches this run; 212 patches in total
+22:30:23 batch 2: growing 12 patches
+22:32:42 batch 2: 12 new patches; rendering
+22:35:38 batch 2: ink detection (2 checkpoints x 2 directions)
+report: 224 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+   auto_grown_20261201110501587 0.562 2040x2040
+   auto_grown_20261201090553748 0.553 2040x2040
+22:42:34 batch 2 done: 24 of 2000 patches this run; 224 patches in total
+22:42:34 batch 3: growing 12 patches
+22:45:44 batch 3: 12 new patches; rendering
+22:47:51 batch 3: ink detection (2 checkpoints x 2 directions)
+report: 236 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+   auto_grown_20261201110501587 0.562 2040x2040
+   auto_grown_20261201090553748 0.553 2040x2040
+22:54:27 batch 3 done: 36 of 2000 patches this run; 236 patches in total
+22:54:27 batch 4: growing 12 patches
+22:56:59 batch 4: 12 new patches; rendering
+22:59:40 batch 4: ink detection (2 checkpoints x 2 directions)
+report: 248 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201225502929 0.572 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+   auto_grown_20261201110501587 0.562 2040x2040
+23:07:18 batch 4 done: 48 of 2000 patches this run; 248 patches in total
+23:07:18 batch 5: growing 12 patches
+23:09:53 batch 5: 12 new patches; rendering
+23:12:03 batch 5: ink detection (2 checkpoints x 2 directions)
+report: 260 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201225502929 0.572 2040x2040
+   auto_grown_20261201230734771 0.571 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+23:18:58 batch 5 done: 60 of 2000 patches this run; 260 patches in total
+23:18:58 batch 6: growing 12 patches
+23:21:15 batch 6: 12 new patches; rendering
+23:23:33 batch 6: ink detection (2 checkpoints x 2 directions)
+report: 272 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201225502929 0.572 2040x2040
+   auto_grown_20261201230734771 0.571 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+23:30:20 batch 6 done: 72 of 2000 patches this run; 272 patches in total
+23:30:20 batch 7: growing 12 patches
+23:32:52 batch 7: 12 new patches; rendering
+23:35:24 batch 7: ink detection (2 checkpoints x 2 directions)
+report: 284 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201225502929 0.572 2040x2040
+   auto_grown_20261201230734771 0.571 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+23:42:00 batch 7 done: 84 of 2000 patches this run; 284 patches in total
+23:42:00 batch 8: growing 12 patches
+23:44:50 batch 8: 12 new patches; rendering
+23:47:26 batch 8: ink detection (2 checkpoints x 2 directions)
+report: 296 patches, 12 on the sheet
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201225502929 0.572 2040x2040
+   auto_grown_20261201230734771 0.571 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+   auto_grown_20261201093715653 0.566 2040x2040
+23:54:06 batch 8 done: 96 of 2000 patches this run; 296 patches in total
+23:54:06 batch 9: growing 12 patches
+23:57:50 batch 9: 11 new patches; rendering
+00:00:19 batch 9: ink detection (2 checkpoints x 2 directions)
+report: 307 patches, 12 on the sheet
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261201225502929 0.572 2040x2040
+   auto_grown_20261201230734771 0.571 2040x2040
+   auto_grown_20261201094625188 0.567 2040x2040
+00:07:50 batch 9 done: 108 of 2000 patches this run; 307 patches in total
+00:07:50 batch 10: growing 12 patches
+00:10:45 batch 10: 12 new patches; rendering
+00:13:16 batch 10: ink detection (2 checkpoints x 2 directions)
+report: 319 patches, 12 on the sheet
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+   auto_grown_20261202000826553 0.577 2040x2040
+00:21:24 batch 10 done: 120 of 2000 patches this run; 319 patches in total
+00:21:24 batch 11: growing 12 patches
+00:24:01 batch 11: 12 new patches; rendering
+00:26:33 batch 11: ink detection (2 checkpoints x 2 directions)
+report: 331 patches, 12 on the sheet
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261201115641946 0.583 2040x2040
+00:34:35 batch 11 done: 132 of 2000 patches this run; 331 patches in total
+00:34:35 batch 12: growing 12 patches
+00:37:07 batch 12: 12 new patches; rendering
+00:39:18 batch 12: ink detection (2 checkpoints x 2 directions)
+report: 343 patches, 12 on the sheet
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+   auto_grown_20261202003453949 0.587 2040x2040
+00:46:09 batch 12 done: 144 of 2000 patches this run; 343 patches in total
+00:46:09 batch 13: growing 12 patches
+00:51:03 batch 13: 12 new patches; rendering
+00:53:17 batch 13: ink detection (2 checkpoints x 2 directions)
+report: 355 patches, 12 on the sheet
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+01:01:13 batch 13 done: 156 of 2000 patches this run; 355 patches in total
+01:01:13 batch 14: growing 12 patches
+01:03:49 batch 14: 12 new patches; rendering
+01:06:09 batch 14: ink detection (2 checkpoints x 2 directions)
+report: 367 patches, 12 on the sheet
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+01:12:37 batch 14 done: 168 of 2000 patches this run; 367 patches in total
+01:12:37 batch 15: growing 12 patches
+01:15:44 batch 15: 12 new patches; rendering
+01:17:55 batch 15: ink detection (2 checkpoints x 2 directions)
+report: 379 patches, 12 on the sheet
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+   auto_grown_20261201114023011 0.59 2040x2040
+01:25:22 batch 15 done: 180 of 2000 patches this run; 379 patches in total
+01:25:22 batch 16: growing 12 patches
+01:27:39 batch 16: 12 new patches; rendering
+01:29:48 batch 16: ink detection (2 checkpoints x 2 directions)
+report: 391 patches, 12 on the sheet
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+01:37:48 batch 16 done: 192 of 2000 patches this run; 391 patches in total
+01:37:48 batch 17: growing 12 patches
+01:40:33 batch 17: 12 new patches; rendering
+01:43:08 batch 17: ink detection (2 checkpoints x 2 directions)
+report: 403 patches, 12 on the sheet
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+01:51:28 batch 17 done: 204 of 2000 patches this run; 403 patches in total
+01:51:28 batch 18: growing 12 patches
+01:53:48 batch 18: 12 new patches; rendering
+01:56:18 batch 18: ink detection (2 checkpoints x 2 directions)
+report: 415 patches, 12 on the sheet
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+   auto_grown_20261201103610367 0.593 2040x2040
+02:04:28 batch 18 done: 216 of 2000 patches this run; 415 patches in total
+02:04:28 batch 19: growing 12 patches
+02:07:23 batch 19: 12 new patches; rendering
+02:10:03 batch 19: ink detection (2 checkpoints x 2 directions)
+report: 427 patches, 12 on the sheet
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+02:18:45 batch 19 done: 228 of 2000 patches this run; 427 patches in total
+02:18:45 batch 20: growing 12 patches
+02:22:23 batch 20: 12 new patches; rendering
+02:24:26 batch 20: ink detection (2 checkpoints x 2 directions)
+report: 439 patches, 12 on the sheet
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+02:32:09 batch 20 done: 240 of 2000 patches this run; 439 patches in total
+02:32:09 batch 21: growing 12 patches
+02:35:20 batch 21: 12 new patches; rendering
+02:37:56 batch 21: ink detection (2 checkpoints x 2 directions)
+report: 451 patches, 12 on the sheet
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+02:45:34 batch 21 done: 252 of 2000 patches this run; 451 patches in total
+02:45:34 batch 22: growing 12 patches
+02:48:09 batch 22: 12 new patches; rendering
+02:50:31 batch 22: ink detection (2 checkpoints x 2 directions)
+report: 463 patches, 12 on the sheet
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+   auto_grown_20261202004643033 0.594 2040x2040
+02:58:00 batch 22 done: 264 of 2000 patches this run; 463 patches in total
+02:58:00 batch 23: growing 12 patches
+03:00:36 batch 23: 12 new patches; rendering
+03:03:05 batch 23: ink detection (2 checkpoints x 2 directions)
+report: 475 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+03:10:10 batch 23 done: 276 of 2000 patches this run; 475 patches in total
+03:10:10 batch 24: growing 12 patches
+03:12:27 batch 24: 12 new patches; rendering
+03:14:28 batch 24: ink detection (2 checkpoints x 2 directions)
+report: 487 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+03:21:18 batch 24 done: 288 of 2000 patches this run; 487 patches in total
+03:21:18 batch 25: growing 12 patches
+03:23:34 batch 25: 12 new patches; rendering
+03:25:25 batch 25: ink detection (2 checkpoints x 2 directions)
+report: 499 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+   auto_grown_20261201105643415 0.604 2040x2040
+03:31:15 batch 25 done: 300 of 2000 patches this run; 499 patches in total
+03:31:15 batch 26: growing 12 patches
+03:33:53 batch 26: 12 new patches; rendering
+03:36:03 batch 26: ink detection (2 checkpoints x 2 directions)
+report: 511 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+03:43:48 batch 26 done: 312 of 2000 patches this run; 511 patches in total
+03:43:48 batch 27: growing 12 patches
+03:46:37 batch 27: 12 new patches; rendering
+03:48:58 batch 27: ink detection (2 checkpoints x 2 directions)
+report: 523 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+03:57:08 batch 27 done: 324 of 2000 patches this run; 523 patches in total
+03:57:08 batch 28: growing 12 patches
+04:00:17 batch 28: 12 new patches; rendering
+04:02:51 batch 28: ink detection (2 checkpoints x 2 directions)
+report: 535 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+04:10:23 batch 28 done: 336 of 2000 patches this run; 535 patches in total
+04:10:23 batch 29: growing 12 patches
+04:12:48 batch 29: 12 new patches; rendering
+04:15:07 batch 29: ink detection (2 checkpoints x 2 directions)
+report: 547 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+04:23:41 batch 29 done: 348 of 2000 patches this run; 547 patches in total
+04:23:41 batch 30: growing 12 patches
+04:26:26 batch 30: 12 new patches; rendering
+04:29:00 batch 30: ink detection (2 checkpoints x 2 directions)
+report: 559 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+04:36:39 batch 30 done: 360 of 2000 patches this run; 559 patches in total
+04:36:39 batch 31: growing 12 patches
+04:39:05 batch 31: 12 new patches; rendering
+04:41:31 batch 31: ink detection (2 checkpoints x 2 directions)
+report: 571 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+   auto_grown_20261202000822432 0.609 2040x2040
+04:49:52 batch 31 done: 372 of 2000 patches this run; 571 patches in total
+04:49:52 batch 32: growing 12 patches
+04:52:33 batch 32: 12 new patches; rendering
+04:54:57 batch 32: ink detection (2 checkpoints x 2 directions)
+report: 583 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+05:04:15 batch 32 done: 384 of 2000 patches this run; 583 patches in total
+05:04:15 batch 33: growing 12 patches
+05:06:46 batch 33: 12 new patches; rendering
+05:09:32 batch 33: ink detection (2 checkpoints x 2 directions)
+report: 595 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+   auto_grown_20261202000801668 0.611 2040x2040
+05:18:07 batch 33 done: 396 of 2000 patches this run; 595 patches in total
+05:18:07 batch 34: growing 12 patches
+05:22:42 batch 34: 12 new patches; rendering
+05:25:03 batch 34: ink detection (2 checkpoints x 2 directions)
+report: 607 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+05:33:09 batch 34 done: 408 of 2000 patches this run; 607 patches in total
+05:33:09 batch 35: growing 12 patches
+05:35:42 batch 35: 12 new patches; rendering
+05:37:52 batch 35: ink detection (2 checkpoints x 2 directions)
+report: 619 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+05:45:03 batch 35 done: 420 of 2000 patches this run; 619 patches in total
+05:45:03 batch 36: growing 12 patches
+05:47:59 batch 36: 12 new patches; rendering
+05:50:04 batch 36: ink detection (2 checkpoints x 2 directions)
+report: 631 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+05:57:33 batch 36 done: 432 of 2000 patches this run; 631 patches in total
+05:57:33 batch 37: growing 12 patches
+06:00:04 batch 37: 12 new patches; rendering
+06:02:56 batch 37: ink detection (2 checkpoints x 2 directions)
+report: 643 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+06:12:41 batch 37 done: 444 of 2000 patches this run; 643 patches in total
+06:12:41 batch 38: growing 12 patches
+06:15:34 batch 38: 12 new patches; rendering
+06:18:02 batch 38: ink detection (2 checkpoints x 2 directions)
+report: 655 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+06:26:33 batch 38 done: 456 of 2000 patches this run; 655 patches in total
+06:26:33 batch 39: growing 12 patches
+06:29:04 batch 39: 12 new patches; rendering
+06:31:20 batch 39: ink detection (2 checkpoints x 2 directions)
+report: 667 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+06:39:15 batch 39 done: 468 of 2000 patches this run; 667 patches in total
+06:39:15 batch 40: growing 12 patches
+06:42:17 batch 40: 11 new patches; rendering
+06:44:29 batch 40: ink detection (2 checkpoints x 2 directions)
+report: 678 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+06:50:12 batch 40 done: 480 of 2000 patches this run; 678 patches in total
+06:50:12 batch 41: growing 12 patches
+06:52:41 batch 41: 12 new patches; rendering
+06:55:10 batch 41: ink detection (2 checkpoints x 2 directions)
+report: 690 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+07:03:19 batch 41 done: 492 of 2000 patches this run; 690 patches in total
+07:03:19 batch 42: growing 12 patches
+07:05:48 batch 42: 11 new patches; rendering
+07:07:40 batch 42: ink detection (2 checkpoints x 2 directions)
+report: 701 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+07:14:31 batch 42 done: 504 of 2000 patches this run; 701 patches in total
+07:14:31 batch 43: growing 12 patches
+07:17:25 batch 43: 12 new patches; rendering
+07:19:47 batch 43: ink detection (2 checkpoints x 2 directions)
+report: 713 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+07:27:55 batch 43 done: 516 of 2000 patches this run; 713 patches in total
+07:27:55 batch 44: growing 12 patches
+07:30:29 batch 44: 12 new patches; rendering
+07:32:41 batch 44: ink detection (2 checkpoints x 2 directions)
+report: 725 patches, 12 on the sheet
+   auto_grown_20261202025815214 0.655 2040x2040
+   auto_grown_20261202012615108 0.647 2040x2040
+   auto_grown_20261202051819276 0.643 2040x2040
+   auto_grown_20261201235422175 0.636 2040x2040
+   auto_grown_20261202033141805 0.635 2040x2040
+   auto_grown_20261202002158988 0.625 2040x2040
+   auto_grown_20261202020510178 0.618 2040x2040
+   auto_grown_20261202045033637 0.615 2040x2040
+07:40:19 batch 44 done: 528 of 2000 patches this run; 725 patches in total
+07:40:19 finished run: 528 patches attempted in 665 min. Report: /Users/philipcognettajr/Projects/vesuvius-mac/search/report.csv, sheet: /Users/philipcognettajr/Projects/vesuvius-mac/search/top-sheet.jpg

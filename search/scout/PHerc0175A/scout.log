@@ -1,0 +1,13 @@
+09:45:41 scout PHerc0175A: volume 20250521115057-8.640um-1.2m-116keV-masked.zarr (8.640 um), prediction 20250521115057-surface-20260413222639-surface-m7-L0-th0.2
+09:45:41 normal grids not on this Mac yet; size on the server:
+Total Objects: 31639
+   Total Size: 13.4 GiB
+09:45:51 downloading them now
+09:51:31 seed round: growing 24 patches with 8 workers
+09:56:41 seed round: 24 patches grown; rendering
+10:01:58 seed round: 12 of 24 show papyrus fibre and are kept
+10:01:58 expansion round: growing 24 patches with 8 workers
+10:07:04 expansion round: 24 patches grown; rendering
+10:10:10 expansion round: 20 of 24 show papyrus fibre and are kept
+10:10:10 ink: reader-v3 on 32 kept patches, both directions
+10:38:55 finished scout of PHerc0175A: 32 patches kept, 32 with ink pictures. Tell Claude: scout PHerc0175A done.
