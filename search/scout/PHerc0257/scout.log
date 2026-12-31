@@ -1155,3 +1155,242 @@ error: Request failed after 3 retries in 10.7s
 05:32:25 round 22: 6 of 14 show papyrus fibre and are kept
 05:37:50 round 22 done: 227 patches kept so far in 'third-c'
 05:37:50 aimed scout 'third-c' finished after 22 rounds: 227 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-third-c-kept.txt). Tell Claude: aimed scout third-c done.
+22:21:18 aimed scout 'third-d' on PHerc0257: 24 patches per round, up to 28 rounds, 12 workers, around auto_grown_20261223015639792 auto_grown_20261224000132603 auto_grown_20261223033633126
+22:21:18 round 1: growing 24 patches with 12 workers from a pool of 3
+22:25:24 round 1: 11 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227222209014.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227222209014.zarr does not exist)
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227222303080.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227222303080.zarr does not exist)
+22:27:05 round 1: 9 of 11 show papyrus fibre and are kept
+22:35:04 round 1 done: 9 patches kept so far in 'third-d'
+22:35:04 round 2: growing 24 patches with 12 workers from a pool of 12
+22:39:19 round 2: 12 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227223654668.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227223654668.zarr does not exist)
+22:41:21 round 2: 11 of 12 show papyrus fibre and are kept
+22:51:17 round 2 done: 20 patches kept so far in 'third-d'
+22:51:17 round 3: growing 24 patches with 12 workers from a pool of 23
+22:55:15 round 3: 10 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227225205827.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227225205827.zarr does not exist)
+22:56:50 round 3: 7 of 10 show papyrus fibre and are kept
+23:03:05 round 3 done: 27 patches kept so far in 'third-d'
+23:03:05 round 4: growing 24 patches with 12 workers from a pool of 30
+23:07:11 round 4: 11 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227230406267.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261227230406267.zarr does not exist)
+23:09:08 round 4: 8 of 11 show papyrus fibre and are kept
+23:16:24 round 4 done: 35 patches kept so far in 'third-d'
+23:16:24 round 5: growing 24 patches with 12 workers from a pool of 38
+23:20:27 round 5: 11 patches grown; rendering
+23:22:24 round 5: 10 of 11 show papyrus fibre and are kept
+23:31:17 round 5 done: 45 patches kept so far in 'third-d'
+23:31:17 round 6: growing 24 patches with 12 workers from a pool of 48
+23:35:42 round 6: 12 patches grown; rendering
+23:38:01 round 6: 11 of 12 show papyrus fibre and are kept
+23:47:57 round 6 done: 56 patches kept so far in 'third-d'
+23:47:57 round 7: growing 24 patches with 12 workers from a pool of 59
+23:51:56 round 7: 11 patches grown; rendering
+23:53:56 round 7: 10 of 11 show papyrus fibre and are kept
+00:02:46 round 7 done: 66 patches kept so far in 'third-d'
+00:02:46 round 8: growing 24 patches with 12 workers from a pool of 69
+00:06:59 round 8: 12 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228000455312.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228000455312.zarr does not exist)
+00:09:00 round 8: 10 of 12 show papyrus fibre and are kept
+00:18:02 round 8 done: 76 patches kept so far in 'third-d'
+00:18:02 round 9: growing 24 patches with 12 workers from a pool of 79
+00:22:13 round 9: 10 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228001921679.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228001921679.zarr does not exist)
+00:23:47 round 9: 8 of 10 show papyrus fibre and are kept
+00:30:52 round 9 done: 84 patches kept so far in 'third-d'
+00:30:52 round 10: growing 24 patches with 12 workers from a pool of 87
+00:34:57 round 10: 11 patches grown; rendering
+00:37:07 round 10: 8 of 11 show papyrus fibre and are kept
+00:44:22 round 10 done: 92 patches kept so far in 'third-d'
+00:44:22 round 11: growing 24 patches with 12 workers from a pool of 95
+00:48:22 round 11: 11 patches grown; rendering
+00:50:18 round 11: 10 of 11 show papyrus fibre and are kept
+00:59:10 round 11 done: 102 patches kept so far in 'third-d'
+00:59:10 round 12: growing 24 patches with 12 workers from a pool of 105
+01:04:49 round 12: 12 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228005923090.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228005923090.zarr does not exist)
+01:07:03 round 12: 6 of 12 show papyrus fibre and are kept
+01:12:32 round 12 done: 108 patches kept so far in 'third-d'
+01:12:32 round 13: growing 24 patches with 12 workers from a pool of 111
+01:16:20 round 13: 11 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228011245173.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228011245173.zarr does not exist)
+01:18:04 round 13: 9 of 11 show papyrus fibre and are kept
+01:26:03 round 13 done: 117 patches kept so far in 'third-d'
+01:26:03 round 14: growing 24 patches with 12 workers from a pool of 120
+01:29:58 round 14: 11 patches grown; rendering
+01:31:53 round 14: 10 of 11 show papyrus fibre and are kept
+01:40:44 round 14 done: 127 patches kept so far in 'third-d'
+01:40:44 round 15: growing 24 patches with 12 workers from a pool of 130
+01:44:41 round 15: 11 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228014124990.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228014124990.zarr does not exist)
+01:46:36 round 15: 8 of 11 show papyrus fibre and are kept
+01:53:43 round 15 done: 135 patches kept so far in 'third-d'
+01:53:43 round 16: growing 24 patches with 12 workers from a pool of 138
+01:57:51 round 16: 12 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228015408574.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228015408574.zarr does not exist)
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228015456714.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228015456714.zarr does not exist)
+01:59:34 round 16: 8 of 12 show papyrus fibre and are kept
+02:06:39 round 16 done: 143 patches kept so far in 'third-d'
+02:06:39 round 17: growing 24 patches with 12 workers from a pool of 146
+02:10:51 round 17: 11 patches grown; rendering
+02:12:50 round 17: 8 of 11 show papyrus fibre and are kept
+02:19:55 round 17 done: 151 patches kept so far in 'third-d'
+02:19:55 round 18: growing 24 patches with 12 workers from a pool of 154
+02:24:08 round 18: 11 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228022148421.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228022148421.zarr does not exist)
+02:25:56 round 18: 8 of 11 show papyrus fibre and are kept
+02:33:07 round 18 done: 159 patches kept so far in 'third-d'
+02:33:07 round 19: growing 24 patches with 12 workers from a pool of 162
+02:37:04 round 19: 11 patches grown; rendering
+02:38:58 round 19: 7 of 11 show papyrus fibre and are kept
+02:45:10 round 19 done: 166 patches kept so far in 'third-d'
+02:45:10 round 20: growing 24 patches with 12 workers from a pool of 169
+02:49:13 round 20: 11 patches grown; rendering
+02:51:11 round 20: 7 of 11 show papyrus fibre and are kept
+02:57:22 round 20 done: 173 patches kept so far in 'third-d'
+02:57:22 round 21: growing 24 patches with 12 workers from a pool of 176
+03:01:20 round 21: 11 patches grown; rendering
+03:03:14 round 21: 10 of 11 show papyrus fibre and are kept
+03:12:05 round 21 done: 183 patches kept so far in 'third-d'
+03:12:05 round 22: growing 24 patches with 12 workers from a pool of 186
+03:16:02 round 22: 11 patches grown; rendering
+03:17:59 round 22: 6 of 11 show papyrus fibre and are kept
+03:23:18 round 22 done: 189 patches kept so far in 'third-d'
+03:23:18 round 23: growing 24 patches with 12 workers from a pool of 192
+03:27:19 round 23: 10 patches grown; rendering
+03:29:13 round 23: 9 of 10 show papyrus fibre and are kept
+03:37:20 round 23 done: 198 patches kept so far in 'third-d'
+03:37:20 round 24: growing 24 patches with 12 workers from a pool of 201
+03:41:42 round 24: 12 patches grown; rendering
+03:43:54 round 24: 10 of 12 show papyrus fibre and are kept
+03:52:56 round 24 done: 208 patches kept so far in 'third-d'
+03:52:56 round 25: growing 24 patches with 12 workers from a pool of 211
+03:57:00 round 25: 10 patches grown; rendering
+03:58:46 round 25: 7 of 10 show papyrus fibre and are kept
+04:04:59 round 25 done: 215 patches kept so far in 'third-d'
+04:04:59 round 26: growing 24 patches with 12 workers from a pool of 218
+04:09:13 round 26: 11 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228040556505.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228040556505.zarr does not exist)
+04:11:01 round 26: 7 of 11 show papyrus fibre and are kept
+04:17:13 round 26 done: 222 patches kept so far in 'third-d'
+04:17:13 round 27: growing 24 patches with 12 workers from a pool of 225
+04:21:30 round 27: 11 patches grown; rendering
+04:23:25 round 27: 9 of 11 show papyrus fibre and are kept
+04:31:23 round 27 done: 231 patches kept so far in 'third-d'
+04:31:23 round 28: growing 24 patches with 12 workers from a pool of 234
+04:35:29 round 28: 11 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228043226086.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261228043226086.zarr does not exist)
+04:37:16 round 28: 6 of 11 show papyrus fibre and are kept
+04:42:45 round 28 done: 237 patches kept so far in 'third-d'
+04:42:45 aimed scout 'third-d' finished after 28 rounds: 237 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-third-d-kept.txt). Tell Claude: aimed scout third-d done.
+20:43:20 aimed scout 'rows-b' on PHerc0257: 24 patches per round, up to 26 rounds, 12 workers, around auto_grown_20261210215935698 auto_grown_20261215045027107 auto_grown_20261215052934987
+20:43:20 round 1: growing 24 patches with 12 workers from a pool of 3
+20:48:14 round 1: 11 patches grown; rendering
+20:50:42 round 1: 9 of 11 show papyrus fibre and are kept
+20:59:18 round 1 done: 9 patches kept so far in 'rows-b'
+20:59:18 round 2: growing 24 patches with 12 workers from a pool of 12
+21:03:41 round 2: 9 patches grown; rendering
+21:05:38 round 2: 8 of 9 show papyrus fibre and are kept
+21:13:24 round 2 done: 17 patches kept so far in 'rows-b'
+21:13:24 round 3: growing 24 patches with 12 workers from a pool of 20
+21:18:07 round 3: 8 patches grown; rendering
+21:20:30 round 3: 5 of 8 show papyrus fibre and are kept
+21:25:26 round 3 done: 22 patches kept so far in 'rows-b'
+21:25:26 round 4: growing 24 patches with 12 workers from a pool of 25
+21:30:04 round 4: 8 patches grown; rendering
+21:32:29 round 4: 7 of 8 show papyrus fibre and are kept
+21:39:09 round 4 done: 29 patches kept so far in 'rows-b'
+21:39:09 round 5: growing 24 patches with 12 workers from a pool of 32
+21:43:39 round 5: 9 patches grown; rendering
+21:45:52 round 5: 7 of 9 show papyrus fibre and are kept
+21:52:32 round 5 done: 36 patches kept so far in 'rows-b'
+21:52:32 round 6: growing 24 patches with 12 workers from a pool of 39
+21:57:17 round 6: 9 patches grown; rendering
+21:59:54 round 6: 8 of 9 show papyrus fibre and are kept
+22:08:23 round 6 done: 44 patches kept so far in 'rows-b'
+22:08:23 round 7: growing 24 patches with 12 workers from a pool of 47
+22:13:00 round 7: 8 patches grown; rendering
+22:15:15 round 7: 5 of 8 show papyrus fibre and are kept
+22:20:12 round 7 done: 49 patches kept so far in 'rows-b'
+22:20:12 round 8: growing 24 patches with 12 workers from a pool of 52
+22:24:50 round 8: 9 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261229222114191.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261229222114191.zarr does not exist)
+22:26:40 round 8: 6 of 9 show papyrus fibre and are kept
+22:32:26 round 8 done: 55 patches kept so far in 'rows-b'
+22:32:26 round 9: growing 24 patches with 12 workers from a pool of 58
+22:37:19 round 9: 9 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261229223354657.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261229223354657.zarr does not exist)
+22:39:11 round 9: 6 of 9 show papyrus fibre and are kept
+22:44:52 round 9 done: 61 patches kept so far in 'rows-b'
+22:44:52 round 10: growing 24 patches with 12 workers from a pool of 64
+22:49:05 round 10: 10 patches grown; rendering
+22:51:05 round 10: 7 of 10 show papyrus fibre and are kept
+22:57:48 round 10 done: 68 patches kept so far in 'rows-b'
+22:57:48 round 11: growing 24 patches with 12 workers from a pool of 71
+23:01:52 round 11: 9 patches grown; rendering
+23:03:49 round 11: 8 of 9 show papyrus fibre and are kept
+23:11:16 round 11 done: 76 patches kept so far in 'rows-b'
+23:11:16 round 12: growing 24 patches with 12 workers from a pool of 79
+23:15:28 round 12: 9 patches grown; rendering
+23:17:23 round 12: 6 of 9 show papyrus fibre and are kept
+23:23:05 round 12 done: 82 patches kept so far in 'rows-b'
+23:23:05 round 13: growing 24 patches with 12 workers from a pool of 85
+23:27:30 round 13: 9 patches grown; rendering
+23:29:35 round 13: 8 of 9 show papyrus fibre and are kept
+23:37:04 round 13 done: 90 patches kept so far in 'rows-b'
+23:37:04 round 14: growing 24 patches with 12 workers from a pool of 93
+23:41:34 round 14: 8 patches grown; rendering
+23:43:18 round 14: 5 of 8 show papyrus fibre and are kept
+23:47:59 round 14 done: 95 patches kept so far in 'rows-b'
+23:47:59 round 15: growing 24 patches with 12 workers from a pool of 98
+23:52:19 round 15: 10 patches grown; rendering
+23:54:23 round 15: 7 of 10 show papyrus fibre and are kept
+00:01:08 round 15 done: 102 patches kept so far in 'rows-b'
+00:01:08 round 16: growing 24 patches with 12 workers from a pool of 105
+00:05:32 round 16: 9 patches grown; rendering
+00:07:33 round 16: 8 of 9 show papyrus fibre and are kept
+00:15:14 round 16 done: 110 patches kept so far in 'rows-b'
+00:15:14 round 17: growing 24 patches with 12 workers from a pool of 113
+00:19:44 round 17: 8 patches grown; rendering
+00:21:30 round 17: 7 of 8 show papyrus fibre and are kept
+00:28:03 round 17 done: 117 patches kept so far in 'rows-b'
+00:28:03 round 18: growing 24 patches with 12 workers from a pool of 120
+00:32:16 round 18: 9 patches grown; rendering
+00:34:16 round 18: 5 of 9 show papyrus fibre and are kept
+00:39:06 round 18 done: 122 patches kept so far in 'rows-b'
+00:39:06 round 19: growing 24 patches with 12 workers from a pool of 125
+00:43:25 round 19: 9 patches grown; rendering
+00:45:24 round 19: 5 of 9 show papyrus fibre and are kept
+00:50:12 round 19 done: 127 patches kept so far in 'rows-b'
+00:50:12 round 20: growing 24 patches with 12 workers from a pool of 130
+00:54:31 round 20: 9 patches grown; rendering
+00:56:29 round 20: 7 of 9 show papyrus fibre and are kept
+01:03:13 round 20 done: 134 patches kept so far in 'rows-b'
+01:03:13 round 21: growing 24 patches with 12 workers from a pool of 137
+01:07:02 round 21: 6 patches grown; rendering
+01:08:26 round 21: 2 of 6 show papyrus fibre and are kept
+01:10:20 round 21 done: 136 patches kept so far in 'rows-b'
+01:10:20 round 22: growing 24 patches with 12 workers from a pool of 139
+01:14:45 round 22: 10 patches grown; rendering
+01:16:53 round 22: 8 of 10 show papyrus fibre and are kept
+01:24:12 round 22 done: 144 patches kept so far in 'rows-b'
+01:24:12 round 23: growing 24 patches with 12 workers from a pool of 147
+01:28:33 round 23: 10 patches grown; rendering
+01:30:38 round 23: 8 of 10 show papyrus fibre and are kept
+01:37:56 round 23 done: 152 patches kept so far in 'rows-b'
+01:37:56 round 24: growing 24 patches with 12 workers from a pool of 155
+01:42:15 round 24: 9 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261230013855797.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261230013855797.zarr does not exist)
+01:44:00 round 24: 5 of 9 show papyrus fibre and are kept
+01:48:42 round 24 done: 157 patches kept so far in 'rows-b'
+01:48:42 round 25: growing 24 patches with 12 workers from a pool of 160
+01:52:49 round 25: 9 patches grown; rendering
+/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261230014921758.zarr: could not read (/Users/philipcognettajr/Projects/vesuvius-data/scout/PHerc0257/volumes/auto_grown_20261230014921758.zarr does not exist)
+01:54:29 round 25: 5 of 9 show papyrus fibre and are kept
+01:59:07 round 25 done: 162 patches kept so far in 'rows-b'
+01:59:07 round 26: growing 24 patches with 12 workers from a pool of 165
+02:03:22 round 26: 9 patches grown; rendering
+02:05:19 round 26: 7 of 9 show papyrus fibre and are kept
+02:11:46 round 26 done: 169 patches kept so far in 'rows-b'
+02:11:46 aimed scout 'rows-b' finished after 26 rounds: 169 patches kept (list: /Users/philipcognettajr/Projects/vesuvius-mac/search/scout/PHerc0257/near-rows-b-kept.txt). Tell Claude: aimed scout rows-b done.

@@ -2,14 +2,15 @@
 
 **Project:** Vesuvius Challenge, First Letters prize (CogNexSys LLC)
 **Investigator:** Philip Cognetta, working with Claude (Anthropic) as research assistant
-**Repository:** `PJCogs/vesuvius-mac` (private) · local folder `~/Projects/vesuvius-mac`
-**Status of this document:** living record; update it whenever a result, method or rule changes
-**Confidentiality:** sections 6.6 to 6.9 name candidate scrolls and must not be shared or published (section 10)
+**Repository:** `PJCogs/vesuvius-mac` (private until revision 1.8; cleared for publication) · local folder `~/Projects/vesuvius-mac`
+**Status of this document:** closing account of the First Letters attempt (revision 1.8); later work will be recorded in new revisions
+**Confidentiality:** lifted on 2026-12-30. The organisers announced the last First Letters prizes on 2026-12-28 (section 10)
 
 ## Revision history
 
 | Rev | Date | Change |
 |---|---|---|
+| 1.8 | 2026-12-30 | Closing account. The organisers awarded every remaining First Letters prize on 2026-12-28, including PHerc. 0257 and PHerc. 0125, to other teams; this project found no legible letters. Adds the third area and its tests (50 patches tested, 48 meeting the thresholds), two negative imaging tests, a known-ink benchmark through our own pipeline, a page-layout test, a claim made and withdrawn on 2026-12-29, and a comparison with how the winners worked (section 6.11). Confidentiality lifted. Sections 1, 6.6, 6.7, 6.9, 7 and 10 amended; earlier text is kept as written. |
 | 1.7 | 2026-12-22 | Color figures of the two training pages with known letters (section 6.1). Close-range gap check applied to the main shapes: the stepped stroke and the rows pass, both closed shapes fail. Best-depth picture tried and rejected. Aimed scouting built: starting from exact points failed, expanding from a small pool of named patches works; about 480 patches added around the second and third areas in two nights. Third area now the richest: several patches with columns of compact shapes on intact sheet, untested by the other models as of this revision. 36 tested, 34 confirmed. Pull request #2813 closed automatically and not reopened. |
 | 1.6 | 2026-12-20 | Correction, same day. Philip marked spots in the viewer; a close look at the bare scan under them (2.8 mm windows, five depths) shows gaps in the sheet inside the best shapes on patch 221005325. The statement in revision 1.5 that these shapes lie "on undamaged sheet" is withdrawn. A seventh test, the close-range gap check, is added to section 5.5. |
 | 1.5 | 2026-12-20 | PHerc. 0257 after five more scout runs: 2,487 patches, 31 tested, 29 confirmed against written thresholds, three separate written areas, and the first compact group of letter-sized shapes on undamaged sheet. Confirmation thresholds written down (section 5.5) and earlier counts corrected. Second wide patch failed. Viewer extended to PHerc. 0257 with patch-number search. Plan revised: stop broad scouting, aim at the second area and at sharper imaging. Scan resolutions added to the survey table. |
@@ -27,7 +28,9 @@ How to revise: add a row above, change the affected sections, and add a dated en
 
 This project is an attempt to win a **First Letters prize** in the Vesuvius Challenge: $50,000 for the first ten legible letters found inside a Herculaneum scroll that nobody has read. All of the work is done on one MacBook Pro by a newcomer to the command line, with an AI assistant writing the scripts, analysing the output and keeping this record.
 
-**Where things stand on 2026-12-22, after 26 days:**
+**Outcome, 2026-12-30 (revision 1.8).** The attempt did not succeed. On 2026-12-28 the organisers announced that every remaining First Letters prize had been awarded. Two of them went to other teams for the two scrolls this project had spent most of its nights on: PHerc. 0257 and PHerc. 0125. Both winning entries relied on an ink model this project never ran (the public "Studio" model) and on surfaces far larger and more continuous than our 19 mm patches. Our own tests on PHerc. 0257 found responses that were consistent, one-sided and repeatable across independent tracings, and never legible. Section 6.11 gives the last eight days, including one claim that was wrong and was withdrawn the same day. The paragraphs below are kept as they stood at revision 1.7.
+
+**Where things stood on 2026-12-22, after 26 days:**
 
 - **No legible letters have been found.**
 - The full pipeline runs on the Mac and is verified against a scroll with known letters. Four independent ink-detection models are installed and checked.
@@ -326,13 +329,13 @@ The search was saturating the region it could reach, with yield falling from abo
 
 Hecate's first output was a grid of bright and dark squares. The Mac GPU was suspected and cleared by an identical CPU run. The cause was our own speed setting, which placed tiles edge to edge with no overlap. With the default half-overlap Hecate scores 0.85 on our render of known letters and 0.53 in the wrong direction.
 
-### 6.6 PHerc. 0125: weak candidate (confidential)
+### 6.6 PHerc. 0125: weak candidate (writing later read by another team; see 6.11)
 
 1,435 patches over two nights. One feature passed every test: a 12 mm cluster of marks including a ring about 1.7 mm across, confirmed by four models, in one direction only, in a layer about 0.1 mm thick, and reproduced in five separate tracings (correlation 0.79 to 0.93).
 
 Limits: no letter can be named; a 37.8 cm² patch centred on it shows no lines of writing around it; other bright patches on this scroll turned out to run parallel to the fibres. It is an isolated cluster.
 
-### 6.7 PHerc. 0257: strong candidate (confidential)
+### 6.7 PHerc. 0257: candidate as it stood on 2026-12-22 (writing later read by another team; see 6.11)
 
 Scan: 9.362 µm, the only scan published for this scroll. Scouting: 19 patches from the first scout, 816 by 2026-12-12, 2,487 by 2026-12-20 after five further runs (four nights and one day at half strength), and 2,966 by 2026-12-22 after two nights of aimed scouting.
 
@@ -438,7 +441,7 @@ Limits:
 - **Local best depth (2026-12-20).** For each neighbourhood of about 1 mm the picture was built from whichever of the nine depth windows responds most (`scripts/best_depth.py`), on patches 221005325 and 071514868. At the existing strokes nothing changed (0.79 before and after; edge sharpness the same). The bright area grew by about 70%, but it doubled in the other depth direction, which holds no ink: the method was selecting noise. The strokes already sit at the best depth, so the traced surface is not wandering through the ink layer there. Rejected, and the re-rendering step that depended on it is dropped.
 - **Stitched map.** Forty-six small patches were placed in one frame by 3D position. The map shows response filling the flat region and little outside it, but strokes are smeared to about twice their width. Placement is good to roughly 0.5 mm, too coarse to align letter strokes. Single patches remain the sharpest pictures.
 
-### 6.9 First look at every other scroll (confidential)
+### 6.9 First look at every other scroll
 
 Each scroll had one scout of up to 48 patches. A first scout is a small sample: it shows where not to spend the next night, and does not rule a scroll out the way 1,150 patches did for PHerc. 0813.
 
@@ -470,7 +473,52 @@ We considered training a model on its own confident marks from the candidate scr
 
 ---
 
+### 6.11 The last eight days and the outcome (2026-12-22 to 12-30)
+
+**Third area of PHerc. 0257.** Six patches from the aimed scout of 2026-12-21 were taken through the full tests on 12-22 and all six met every threshold. Three more aimed scouts followed (226, 227 and 237 patches kept). Eight further patches were tested by 12-28. Totals: 50 patches tested, 48 meeting the thresholds. The best single result was a run of five compact shapes, 1 to 2.5 mm each, on patch 20261223015639792: four-model agreement on 84% of the marked area against 2.4% elsewhere, every shape passing the gap check, and the same sheet seen in four other tracings at 0.73 to 0.90 agreement. A neighbouring patch (20261224000132603) reached 92% agreement.
+
+**Patch rotation.** Auto-grown patches are not all turned the same way. The direction of the scroll's axis in each picture was measured from the grid's z coordinate. On several third-area patches a run that looked vertical on screen lay around the scroll, the direction a line of writing takes. Any reading of shapes must begin with this measurement.
+
+**Fibre angle.** At stroke pixels, 21 to 25% of strokes lay within 15 degrees of the local fibre and 14 to 18% at right angles to it; chance is 17% for each. The strokes were not generally following the weave.
+
+**Two imaging tests, both negative.**
+
+| Test | Result |
+|---|---|
+| Tile overlap raised from 0.75 to 0.875 (reader-v3, three depths, one patch) | Pictures agree with the originals at 0.999 to 1.000; fine detail unchanged; 522 s per picture against about 110 s |
+| Reading at 13 depths instead of 5 | Not run: it averages the same output and was dropped after the overlap result |
+
+**A claim made and withdrawn (2026-12-29).** A comparison of edge steepness reported that the model draws known ink about six times more sharply than anything on PHerc. 0257, and the 8 am report concluded that the response on this scroll was faint everywhere. The comparison was unfair: the known-ink picture was the viewer's copy, stored at half size, which doubles edge steepness per pixel. Three hours later the same measure was applied to a proper benchmark, page w035 traced and rendered through our own pipeline on 2026-12-04 and read by the same model at the same pixel size:
+
+| Picture | Sharpest-edge score (99.9th percentile of gradient at half resolution) |
+|---|---|
+| Known ink through our pipeline (w035) | 0.082 |
+| Best of 7,312 pictures on PHerc. 0257 | 0.066 |
+| Typical PHerc. 0257 picture | 0.028 |
+
+The softness of our pictures is normal for this model. The earlier statement is withdrawn. Lesson: compare pictures only at equal pixel size, and find the benchmark before drawing the conclusion.
+
+**The page test.** Side by side at the same scale, known ink shows lines of writing across the full width of a patch, about 4.8 mm apart, with strong ink on 3 to 6% of the area. Our best third-area run is a single run with nothing beside it and 1.4% strong ink. A line-spacing score (autocorrelation of the ink profile across 18 directions) gave 0.47 to 0.61 on dense known text, 0.45 on the first-area patch 20261210215935698, and 0.16 to 0.21 on the third-area patches. The score is rough and sparse patches can score high by chance, so the pictures were inspected as well. A final aimed scout of the first area (169 patches) and an averaged mosaic of 13 tracings, about 48 by 38 mm, showed the four stacked marks persisting in a strip about 6 mm wide and nothing extending sideways into lines.
+
+**Other scrolls by the same measures.** No scroll sampled showed a page-like patch. The samples other than PHerc. 0125 (about 1,360 patches) were 3 to 32 patches each, too few to rule anything out.
+
+**Outcome.** On 2026-12-17 the organisers awarded PHerc. 358, a scroll on our list, and said four First Letters prizes remained. On 2026-12-28 they announced the last four: PHerc. 125, 257, 1218 and 1545. This project learned of both announcements on 12-28 and 12-30; the organisers' pages had not been checked since before 12-17.
+
+**How the winning entries differed from ours.**
+
+| | This project | Winning entries (from the organisers' announcements) |
+|---|---|---|
+| Ink model | reader-v3, with four others as cross-checks | The public Studio model, alone or combined with reader-v3; on PHerc. 257, Studio models without extra training |
+| Surface | Auto-grown patches about 19 mm across | Large continuous surfaces: a spiral fitted to the scroll's full height (PHerc. 125); surfaces grown and repaired in an iterative loop and checked against the raw scan (PHerc. 257) |
+| False-positive check | Layer-direction test, depth test, model agreement, gap check, repeat across tracings | The layer-direction test is reported for PHerc. 358 |
+
+**What this does and does not show.** There is legible writing in PHerc. 0257 and PHerc. 0125. Our method did not find it. We do not know whether our candidate areas coincide with the regions the winners read; that comparison has not been made. Passing every test in section 5.5 was not sufficient for legibility, and section 5.5 should be read with that in mind.
+
+---
+
 ## 7. Open questions and plan
+
+*Revision 1.8: this section is kept as written on 2026-12-22. The First Letters prize it plans for closed on 2026-12-28. Current direction: publish this record and the repository, submit the macOS fixes, the laptop scout and the checks to the organisers' monthly Progress Prizes, and scope an Apple Silicon run of the Studio model with side-by-side comparisons.*
 
 ### 7.1 Open questions
 
@@ -602,6 +650,16 @@ Dated entries, oldest first. Each ends with what was learned where there was a l
 
 **2026-12-22. The third area.** Pointed at the third area from a pool of three patches, the scout kept 214 in one evening. Sixteen exceed 1% and several show columns of compact shapes on sheet that measures as intact, the best first looks so far. Five second-area patches passed the tests, one of them a shapeless field of blobs. *Learned: a threshold that a blank-looking patch can pass is a floor, not a verdict.*
 
+**2026-12-22 to 12-24. Tests pass; the pictures stay soft.** Six third-area patches met every threshold, then four more. Patch rotation was measured for the first time and several runs of shapes proved to lie in the line direction. An upright view of the best run showed five rounded shapes and no strokes.
+
+**2026-12-25 to 12-27. A pause.** The Mac was unreachable for two days over Christmas and no job ran for three nights. On 12-27 a test of finer tile overlap changed nothing at five times the cost.
+
+**2026-12-28. Reading what others did.** A measurement suggested the model was responding only faintly. The organisers' pages showed PHerc. 358 awarded on 12-17 to a team using a model we had not tried.
+
+**2026-12-29. A wrong claim and its correction.** The morning report said known ink was six times sharper than anything on PHerc. 0257. By 11 am a fair benchmark showed the two were about equal, and the claim was withdrawn. The real difference was layout: known ink comes as several evenly spaced lines.
+
+**2026-12-30. The prize closes.** The organisers had announced the last four First Letters prizes on 12-28, PHerc. 0257 and 0125 among them. Philip chose to publish the record and to aim a contribution at the Progress Prizes.
+
 ---
 
 ## 9. Standing rules
@@ -629,11 +687,9 @@ Dated entries, oldest first. Each ends with what was learned where there was a l
 
 ## 10. Confidentiality
 
-The prize rules require that a discovery is not made public before the organisers announce it.
+Until 2026-12-28 the prize rules required that a discovery was not made public before the organisers announced it, and this record named candidate scrolls that could not be shared. On 2026-12-28 the organisers announced the last First Letters prizes, including those for PHerc. 0257 and PHerc. 0125. No discovery of ours is pending, so the restriction no longer applies. Philip cleared the record and the repository for publication on 2026-12-30.
 
-- The repository is private. Nothing goes in Discord, GitHub issues or articles. The viewers are local only.
-- No scroll's standing may be given outside this record: not which scroll is a candidate, which were set aside, or which patches or regions look promising. As of revision 1.7 that covers sections 6.6 to 6.9, the plan in section 7.2, and the entries in section 8 from 2026-12-07 onward.
-- This holds until the organisers announce a result or the candidate is abandoned.
+The organisers' other rules still apply: their Discord does not accept AI-generated posts outside its designated channel, and pull-request commentary must be written by a person.
 
 ---
 
