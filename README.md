@@ -11,7 +11,7 @@ by a command-line newcomer working with an AI assistant. See `AI_DISCLOSURE.md` 
 
 | Part | Where | What it gives you |
 |---|---|---|
-| macOS build and run fixes | `LOG.md`, `errors/`, `screenshots/`, `scripts/mac-uv-sync.sh`, `notes/pr-tutorial-macos-draft.md` | Four build and launch failures of villa and volume-cartographer on macOS, each with the full error, the fix, and a before/after screenshot |
+| macOS build and run fixes | `LOG.md`, `errors/`, `screenshots/`, `scripts/mac-uv-sync.sh`, `notes/pr-tutorial-macos-draft.md` | Four build and launch failures of villa and volume-cartographer on macOS, each with the full error text and the fix; before/after screenshots cover the build and the VC3D launch crash |
 | Laptop scout | `scripts/scout-night.sh`, `scripts/scout-near.sh`, `scripts/texture_gate.py`, `scripts/pause.sh`, `scripts/resume.sh` | Grows tifxyz patches from seeds with `vc_grow_seg_from_seed`, renders them, rejects patches that are not papyrus sheet, and reads the rest with reader-v3 in both layer directions. Runs for a set number of hours, can be paused, and can be aimed at the neighbourhood of chosen patches |
 | False-positive checks | `scripts/crosscheck.sh`, `scripts/depth.sh`, `scripts/ensemble.sh`, `scripts/gap_check.py`, `scripts/confirm_tested.py` | Agreement of five models, one-direction and thin-layer tests, repeat across independent tracings, and a close-range check for gaps in the sheet under a stroke, with written pass thresholds |
 | Local viewer | `viewer/`, `scripts/build_viewer.py`, `scripts/build_viewer_scout.py` | A keyboard-accessible, offline page for stepping through layers and overlays of each patch |
